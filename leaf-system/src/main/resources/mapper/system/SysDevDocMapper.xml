@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="leaf.system.biz.devdoc.mapper.SysDevDocMapper">
+    <select id="getDBTableInfoList" resultType="leaf.system.biz.devdoc.domain.po.SysDBInfoPO">
+        select
+            table_name 'tableName',
+            table_comment 'tableComment',
+            table_schema 'tableSchema',
+            create_time 'createTime',
+            update_time 'updateTime',
+            table_rows 'tableRows',
+            auto_increment 'autoIncrement'
+        from information_schema.tables
+        where
+            table_schema = (select database())
+            <if test="dto.tableName != null and dto.tableName != ''">
+                and table_name like concat('%', #{dto.tableName}, '%')
+            </if>
+            <if test="dto.tableComment != null and dto.tableComment != ''">
+                and table_comment like concat('%', #{dto.tableComment}, '%')
+            </if>
+        order by
+            ${dto.sortColum} ${dto.sortOrder}
+    </select>
+    <select id="getDBTableFieldInfo" resultType="leaf.system.biz.devdoc.domain.po.SysDBInfoPO">
+        select
+            table_name 'tableName',
+            column_name 'columnName',
+            column_comment 'columnComment',
+            column_type 'columnType',
+            is_nullable 'isNullable',
+            column_default 'columnDefault',
+            column_key 'columnKey',
+            column_default 'columnDefault'
+        from information_schema.columns
+        where
+            table_schema = (select database())
+           <if test="tableNameList != null and tableNameList.size() > 0">
+               and table_name in
+               <foreach collection="tableNameList" item="tableName" open="(" separator="," close=")">
+                   #{tableName}
+               </foreach>
+           </if>
+        order by ordinal_position
+    </select>
+</mapper>

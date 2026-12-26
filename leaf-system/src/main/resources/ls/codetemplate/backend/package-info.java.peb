@@ -1,0 +1,6 @@
+/**
+ * {$ tableDesc $}模块
+ *
+ * @author {$ authorName $}
+ */
+package {$ packageName $};

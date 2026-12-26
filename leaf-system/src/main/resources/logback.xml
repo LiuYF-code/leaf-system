@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <!-- 日志位置 -->
+    <property name="LOG_HOME" value="./resources/log" />
+    <!-- 定义辨别键和默认值 -->
+    <!-- 文件名 -->
+    <discriminator>
+        <key>LOG_FILE_NAME</key>
+        <!-- 未指定时使用的默认文件名 -->
+        <defaultValue>app</defaultValue>
+    </discriminator>
+
+    <!-- 控制台输出配置 -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <!-- 输出格式 -->
+<!--            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>-->
+            <pattern>[%X{LOG_FILE_NAME} - %d{yyyy-MM-dd HH:mm:ss.SSS}] %msg%n</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- 滚动文件输出配置 -->
+<!--    <appender name="ROLLING" class="ch.qos.logback.core.rolling.RollingFileAppender">-->
+<!--        &lt;!&ndash; 活跃文件 &ndash;&gt;-->
+<!--        <file>${LOG_HOME}/app.log</file>-->
+
+<!--        &lt;!&ndash; 归档配置 &ndash;&gt;-->
+<!--        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">-->
+<!--            &lt;!&ndash; 只保留一组 %d{}，用 yyyy/MM/dd 生成目录，文件名用 %i 区分 &ndash;&gt;-->
+<!--            <fileNamePattern>${LOG_HOME}/%d{yyyy/MM/dd}/app_%i.log</fileNamePattern>-->
+<!--            <maxFileSize>5KB</maxFileSize>-->
+<!--            <maxHistory>30</maxHistory>-->
+<!--            <totalSizeCap>1GB</totalSizeCap>-->
+<!--        </rollingPolicy>-->
+
+<!--        &lt;!&ndash; 输出格式 &ndash;&gt;-->
+<!--        <encoder>-->
+<!--            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS}%n%msg%n%n%X{LOG_FILE_NAME}</pattern>-->
+<!--            <charset>UTF-8</charset>-->
+<!--        </encoder>-->
+<!--    </appender>-->
+    <!-- 用 SiftingAppender 根据 MDC 动态分流 -->
+    <appender name="SIFT" class="ch.qos.logback.classic.sift.SiftingAppender">
+        <discriminator>
+            <key>LOG_FILE_NAME</key>
+            <defaultValue>app</defaultValue>
+        </discriminator>
+        <sift>
+            <appender name="ROLLING-${LOG_FILE_NAME}" class="ch.qos.logback.core.rolling.RollingFileAppender">
+                <!-- 活跃文件按变量命名 -->
+                <file>${LOG_HOME}/app/${LOG_FILE_NAME}.log</file>
+
+                <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+                    <fileNamePattern>${LOG_HOME}/%d{yyyy/MM/dd}/${LOG_FILE_NAME}_%i.log</fileNamePattern>
+                    <maxFileSize>5MB</maxFileSize>
+                    <maxHistory>30</maxHistory>
+                    <totalSizeCap>1GB</totalSizeCap>
+                </rollingPolicy>
+
+                <encoder>
+                    <pattern>[%X{LOG_FILE_NAME} - %d{yyyy-MM-dd HH:mm:ss.SSS}]%n%msg%n%n</pattern>
+                    <charset>UTF-8</charset>
+                </encoder>
+            </appender>
+        </sift>
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="CONSOLE" />
+<!--        <appender-ref ref="ROLLING" />-->
+        <appender-ref ref="SIFT" />
+    </root>
+</configuration>

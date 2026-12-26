@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="leaf.system.biz.message.mapper.SysMessageRangeMapper">
+    <select id="getListByMessageId" resultType="leaf.system.biz.message.domain.po.SysMessageRangePO">
+        select a.id, a.receive_type, a.receive_id, b.name as receive_name
+        from sys_message_range a
+        join sys_user b
+            on a.receive_id = b.user_id
+                and b.ls_deleted = 0
+        where
+            a.receive_type = '1'
+            and a.message_id = #{messageId}
+
+        union all
+
+        select a.id, a.receive_type, a.receive_id, b.role_name as receive_name
+        from sys_message_range a
+        join sys_role b
+            on a.receive_id = b.role_id
+                and b.ls_deleted = 0
+        where
+            a.receive_type = '2'
+            and a.message_id = #{messageId}
+
+        union all
+
+        select a.id, a.receive_type, a.receive_id, b.dept_name as receive_name
+        from sys_message_range a
+        join sys_dept b
+            on a.receive_id = b.id
+                and b.ls_deleted = 0
+        where
+            a.receive_type = '3'
+            and a.message_id = #{messageId}
+    </select>
+</mapper>

@@ -1,0 +1,48 @@
+spring:
+  profiles:
+    # 激活环境
+    active: dev
+
+  servlet:
+    multipart:
+      # 上传单个文件大小
+      max-file-size: -1
+      # 总上传文件大小
+      max-request-size: -1
+  mvc:
+    # URL响应地址（Springboot默认为/**)
+    static-path-pattern: /**
+  web:
+    resources:
+      static-locations: file:./resources/
+
+mybatis-plus:
+  # 指定 MyBatis 的 Mapper XML文件位置
+  mapper-locations: classpath:mapper/**/*.xml
+  # 指定 MyBatis 的 TypeHandler
+#  type-handlers-package: leaf.system.config.typehandler
+  configuration:
+    # 关闭一级缓存
+    local-cache-scope: statement
+    # 打印SQL
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    # 开启驼峰命名转换（如：user_name -> userName）
+    map-underscore-to-camel-case: true
+
+# 启动日志保存位置
+#logging:
+#  file:
+#    path: D:/spring-start-log
+
+leaf:
+  # 系统标识符  目前用于 Redis 前缀
+  systemCode: leaf-system
+  # 如果是 debug 模式，则日志不保存在文件
+  debug: true
+  resource: /resources/
+  # 是否开启全局跨域
+  global.cors: false
+  validateCode:
+    # 验证码有效时间（秒） 默认:180
+    duration: 600
+

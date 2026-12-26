@@ -1,0 +1,198 @@
+package {$ packageName $}.service;
+
+import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
+import com.baomidou.mybatisplus.core.conditions.update.LambdaUpdateWrapper;
+import com.baomidou.mybatisplus.core.toolkit.support.SFunction;
+import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
+import org.apache.commons.lang3.StringUtils;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+import leaf.system.enums.CommonEnum;
+import leaf.system.constant.message.ResponseMessage;
+import leaf.system.model.ApiResponse;
+import {$ packageName $}.domain.dto.{$ classNameBigHump $}DTO;
+import {$ packageName $}.domain.vo.{$ classNameBigHump $}VO;
+import {$ packageName $}.domain.po.{$ classNameBigHump $}PO;
+import {$ packageName $}.mapper.{$ classNameBigHump $}Mapper;
+
+import java.time.LocalDateTime;
+import java.util.*;
+import java.util.stream.Collectors;
+
+/**
+ * {$ tableDesc $}模块 服务类
+ *
+ * @author {$ authorName $}
+
+ * @since {$ currentData $}
+
+ */
+@Service
+public class {$ classNameBigHump $}Service {
+    @Autowired
+    private {$ classNameBigHump $}Mapper mapper;
+
+    /**
+     * 获取单个
+     *
+     * @param id 数据标识符
+     * @return ApiResponse
+     */
+    public ApiResponse get(String id) {
+        {$ classNameBigHump $}PO po = mapper.selectOne(
+                new LambdaQueryWrapper<{$ classNameBigHump $}PO>()
+                        .select(
+{# 遍历非公共字段select #}
+{% for item in columnInfoList %}
+{% if item.isPrimaryKey %}
+                                {$ classNameBigHump $}PO::getId{$ loop.last ? '' : ',' $}
+
+{% endif %}
+{% if not item.isPrimaryKey and not item.isPublicField %}
+                                {$ classNameBigHump $}PO::get{$ item.columnBigHump $}{$ loop.last ? '' : ',' $}
+
+{% endif %}
+{% endfor %}
+                        )
+                        .eq({$ classNameBigHump $}PO::getId, id)
+                        .last("limit 1")
+        );
+        return ApiResponse.success(new {$ classNameBigHump $}VO(po));
+    }
+
+    /**
+     * 获取分页
+     *
+     * @param dto {$ classNameBigHump $}DTO
+     * @return ApiResponse
+     */
+    public ApiResponse getPage({$ classNameBigHump $}DTO dto) {
+        // 主表条件构造器
+        LambdaQueryWrapper<{$ classNameBigHump $}PO> queryWrapper = new LambdaQueryWrapper<{$ classNameBigHump $}PO>()
+                .select(
+{# 遍历非公共字段select #}
+{% for item in columnInfoList %}
+{% if item.isPrimaryKey %}
+                        {$ classNameBigHump $}PO::getId{$ loop.last ? '' : ',' $}
+
+{% endif %}
+{% if not item.isPrimaryKey and not item.isPublicField %}
+                        {$ classNameBigHump $}PO::get{$ item.columnBigHump $}{$ loop.last ? '' : ',' $}
+
+{% endif %}
+{% endfor %}
+                )
+{# 查询 #}
+{% for item in columnInfoList %}
+{% if item.isSearch %}
+{% if item.isPrimaryKey %}
+                .like(StringUtils.isNotEmpty(dto.getId()), {$ classNameBigHump $}PO::getId, dto.getId())
+{% elseif item.columnType == 'String' %}
+                .like(StringUtils.isNotEmpty(dto.get{$ item.columnBigHump $}()), {$ classNameBigHump $}PO::get{$ item.columnBigHump $}, dto.get{$ item.columnBigHump $}())
+{% else %}
+                .like(dto.get{$ item.columnBigHump $}() != null, {$ classNameBigHump $}PO::get{$ item.columnBigHump $}, dto.get{$ item.columnBigHump $}())
+{% endif %}
+{% endif %}
+{% endfor %}
+                .orderBy(true, CommonEnum.Sort.ASC.getCode().equals(dto.getSortOrder()), this.getSortField(dto.getSortColum()));
+
+        // 查询主表
+        Page<{$ classNameBigHump $}PO> mainPage = mapper.selectPage(new Page<>(dto.getPageNum(), dto.getPageSize()), queryWrapper);
+        List<{$ classNameBigHump $}VO> mainList = mainPage.getRecords().stream()
+                .map({$ classNameBigHump $}VO::new)
+                .collect(Collectors.toList());
+
+        return ApiResponse.success(mainList).count(mainPage.getTotal());
+    }
+
+    /**
+     * 添加
+     *
+     * @param dto {$ classNameBigHump $}DTO
+     * @return ApiResponse
+     */
+    @Transactional(rollbackFor = Exception.class)
+    public ApiResponse add({$ classNameBigHump $}DTO dto) {
+        {$ classNameBigHump $}PO po = new {$ classNameBigHump $}PO();
+{# 编辑 #}
+{% for item in columnInfoList %}
+{% if item.isEdit %}
+        po.set{$ item.columnBigHump $}(dto.get{$ item.columnBigHump $}());
+{% endif %}
+{% endfor %}
+        int n = mapper.insert(po);
+        return n > 0 ? ApiResponse.success(new {$ classNameBigHump $}VO(po)) : ApiResponse.error("操作失败");
+    }
+
+    /**
+     * 修改
+     *
+     * @param dto {$ classNameBigHump $}DTO
+     * @return ApiResponse
+     */
+    @Transactional(rollbackFor = Exception.class)
+    public ApiResponse update({$ classNameBigHump $}DTO dto) {
+        // 校验请求参数
+        if (StringUtils.isEmpty(dto.getId())) {
+            return ApiResponse.error(ResponseMessage.ID_EMPTY);
+        }
+
+        int n = mapper.update(
+                // 必须传 PO 才能触发修改时间的自动填充
+                new {$ classNameBigHump $}PO(),
+                new LambdaUpdateWrapper<{$ classNameBigHump $}PO>()
+{# 编辑 #}
+{% for item in columnInfoList %}
+{% if item.isEdit %}
+                        .set({$ classNameBigHump $}PO::get{$ item.columnBigHump $}, dto.get{$ item.columnBigHump $}())
+{% endif %}
+{% endfor %}
+                        .eq({$ classNameBigHump $}PO::getId, dto.getId())
+        );
+        return n > 0 ? ApiResponse.success() : ApiResponse.error("操作失败");
+    }
+
+    /**
+     * 删除
+     *
+     * @param id id 数据标识符
+     * @return ApiResponse
+     */
+    @Transactional(rollbackFor = Exception.class)
+    public ApiResponse delete(String id) {
+        int n = mapper.delete(
+                new LambdaQueryWrapper<{$ classNameBigHump $}PO>()
+                        .eq({$ classNameBigHump $}PO::getId, id)
+        );
+        return n > 0 ? ApiResponse.success() : ApiResponse.error("操作失败");
+    }
+
+    /**
+     * 将前端字段名映射到实体属性
+     * 防止SQL注入和非法的字段访问
+     *
+     * @param fieldName 字段名
+     * @return SFunction
+     */
+    private SFunction<{$ classNameBigHump $}PO, ?> getSortField(String fieldName) {
+        if (StringUtils.isEmpty(fieldName)) {
+            return {$ classNameBigHump $}PO::getId;
+        }
+        return switch (fieldName) {
+{# 排序 #}
+{% for item in columnInfoList %}
+{% if item.isSort %}
+{% if item.isPrimaryKey %}
+            case "id" -> {$ classNameBigHump $}PO::getId;
+{% endif %}
+{% if not item.isPrimaryKey %}
+            case "{$ item.columnSmallHump $}" -> {$ classNameBigHump $}PO::get{$ item.columnBigHump $};
+{% endif %}
+{% endif %}
+{% endfor %}
+            // 默认排序字段
+            default -> {$ classNameBigHump $}PO::getId;
+        };
+    }
+}

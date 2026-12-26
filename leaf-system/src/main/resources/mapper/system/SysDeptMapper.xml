@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="leaf.system.biz.dept.mapper.SysDeptMapper">
+    <update id="batchUpdateIdPath">
+        <foreach collection="list" item="dept" separator=";">
+            update sys_dept set id_path = #{dept.idPath} where id = #{dept.id}
+        </foreach>
+    </update>
+</mapper>

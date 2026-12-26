@@ -1,0 +1,60 @@
+package {$ packageName $}.domain.vo;
+
+import {$ packageName $}.domain.{$ classNameBigHump $};
+import {$ packageName $}.domain.po.{$ classNameBigHump $}PO;
+import com.fasterxml.jackson.annotation.JsonFormat;
+import lombok.NoArgsConstructor;
+import lombok.Getter;
+import lombok.Setter;
+import org.springframework.beans.BeanUtils;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.LocalTime;
+
+/**
+ * {$ tableDesc $}模块 VO
+ *
+ * @author {$ authorName $}
+
+ * @since {$ currentData $}
+
+ */
+@Getter
+@Setter
+@NoArgsConstructor
+public class {$ classNameBigHump $}VO extends {$ classNameBigHump $} {
+    public {$ classNameBigHump $}VO({$ classNameBigHump $}PO po) {
+        BeanUtils.copyProperties(po, this);
+    }
+{# 遍历 LocalDate LocalDateTime LocalTime #}
+{% for item in columnInfoList %}
+{% if not item.isPublicField %}
+{% if item.columnType == 'LocalDate' %}
+
+    /**
+     * {$ item.columnTitle $}
+
+     */
+    @JsonFormat(pattern="yyyy-MM-dd")
+    private LocalDate {$ item.columnSmallHump $};
+{% elseif item.columnType == 'LocalDateTime' %}
+
+    /**
+     * {$ item.columnTitle $}
+
+     */
+    @JsonFormat(pattern="yyyy-MM-dd HH:mm:ss")
+    private LocalDateTime {$ item.columnSmallHump $};
+{% elseif item.columnType == 'LocalTime' %}
+
+    /**
+     * {$ item.columnTitle $}
+
+     */
+    @JsonFormat(pattern="HH:mm:ss")
+    private LocalTime {$ item.columnSmallHump $};
+{% endif %}
+{% endif %}
+{% endfor %}
+}

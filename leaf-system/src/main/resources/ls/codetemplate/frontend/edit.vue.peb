@@ -1,0 +1,239 @@
+<template>
+    <div class="container">
+        <div class="container-header">
+            <a-button type="primary" @click="handleSave" :loading="loading">保存</a-button>
+            <a-button @click="handleBack">返回</a-button>
+        </div>
+        <a-form
+            class="container-form"
+            ref="formRef"
+            :model="form"
+            layout="vertical"
+            :rules="rules"
+            autoComplete="off"
+        >
+            <a-row :gutter="16">
+{% for item in columnInfoList %}
+{% if item.isEdit %}
+{% if item.controlType == 1 %}
+                <a-col :span="12">
+                    <a-form-item name="{$ item.columnSmallHump $}" label="{$ item.columnTitle $}">
+                        <a-input
+                            v-model:value="form.{$ item.columnSmallHump $}"
+                            :disabled="formDisabled"
+                        />
+                    </a-form-item>
+                </a-col>
+{% endif %}
+{% if item.controlType == 2 %}
+                <a-col :span="12">
+                    <a-form-item name="{$ item.columnSmallHump $}" label="{$ item.columnTitle $}">
+                        <a-input-password
+                            v-model:value="form.{$ item.columnSmallHump $}"
+                            :disabled="formDisabled"
+                        />
+                    </a-form-item>
+                </a-col>
+{% endif %}
+{% if item.controlType == 3 %}
+                <a-col :span="12">
+                    <a-form-item name="{$ item.columnSmallHump $}" label="{$ item.columnTitle $}">
+                        <a-date-picker
+                            v-model:value="form.{$ item.columnSmallHump $}"
+                            :disabled="formDisabled"
+                            format="YYYY年MM月DD日"
+                            value-format="YYYY-MM-DD"
+                            style="width: 100%"
+                        />
+                    </a-form-item>
+                </a-col>
+{% endif %}
+{% if item.controlType == 4 %}
+                <a-col :span="12">
+                    <a-form-item name="{$ item.columnSmallHump $}" label="{$ item.columnTitle $}">
+                        <a-date-picker
+                            v-model:value="form.{$ item.columnSmallHump $}"
+                            :disabled="formDisabled"
+                            format="YYYY年MM月DD日 HH:mm:ss"
+                            value-format="YYYY-MM-DD HH:mm:ss"
+                            :show-time="{ format: 'HH:mm:ss' }"
+                            style="width: 100%"
+                        />
+                    </a-form-item>
+                </a-col>
+{% endif %}
+{% if item.controlType == 5 %}
+                <a-col :span="12">
+                    <a-form-item name="{$ item.columnSmallHump $}" label="{$ item.columnTitle $}">
+                        <a-select
+                            v-model:value="form.{$ item.columnSmallHump $}"
+                            :disabled="formDisabled"
+                            style="width: 100%"
+                        >
+                            <a-select-option value="1">选项1</a-select-option>
+                            <a-select-option value="2">选项2</a-select-option>
+                        </a-select>
+                    </a-form-item>
+                </a-col>
+{% endif %}
+{% if item.controlType == 6 %}
+                <a-col :span="12">
+                    <a-form-item name="{$ item.columnSmallHump $}" label="{$ item.columnTitle $}">
+                        <a-switch
+                            v-model:checked="form.{$ item.columnSmallHump $}"
+                            checkedValue="1"
+                            unCheckedValue="0"
+                            :disabled="formDisabled"
+                        />
+                    </a-form-item>
+                </a-col>
+{% endif %}
+{% endif %}
+{% endfor %}
+            </a-row>
+        </a-form>
+    </div>
+</template>
+<script setup>
+import { ref, onMounted, computed } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
+import { message } from 'ant-design-vue'
+
+// 工具类
+import { path } from '@/utils/_ls/path'
+
+// 接口
+import { get, update, add } from '@{$ apiPath $}{$ className $}'
+
+// 组件
+
+// 路由
+const route = useRoute()
+const router = useRouter()
+
+// 加载
+const loading = ref(false)
+
+// 编辑类型  add-添加 update-修改 view-查看
+const type = route.params.type
+
+const id = route.params.id
+
+// 表单禁用
+const formDisabled = computed(() => type === 'view')
+
+// 表单数据
+const form = ref({})
+const formRef = ref(null)
+
+// 表单验证规则
+const rules = computed(() => {
+    const baseRules = {
+{% for item in columnInfoList %}
+{% if item.isEdit %}
+        {$ item.columnSmallHump $}: [
+{% if item.isNotNull %}
+            { required: true, message: '此项为必填项', trigger: 'change' },
+{% endif %}
+{# 输入框 & 字符串类型 & 数据库有长度限制 #}
+{% if item.controlType == 1 and item.columnType == 'String' and item.columnLength is not empty %}
+            { max: {$ item.columnLength $}, message: '长度不能超过 {$ item.columnLength $} 个字符', trigger: 'change' },
+{% endif %}
+        ],
+{% endif %}
+{% endfor %}
+    }
+    return baseRules
+})
+
+// 初始化
+onMounted(async () => {
+    if (type !== 'add') {
+        await loadData()
+    } else {
+        form.value = {
+{# 开关默认值 #}
+{% for item in columnInfoList %}
+{% if item.isEdit and item.controlType == 6 %}
+            {$ item.columnSmallHump $}: '0',
+{% endif %}
+{% endfor %}
+        }
+    }
+})
+
+// 加载数据
+const loadData = async () => {
+    loading.value = true
+    const resp = await get(id)
+
+    if (!resp.success) {
+        message.error(resp.msg)
+        loading.value = false
+        return
+    }
+
+    form.value = resp.data || {}
+    loading.value = false
+}
+
+// 保存
+const handleSave = async () => {
+    // 表单验证
+    try {
+        await formRef.value.validate()
+    } catch (error) {
+        return
+    }
+
+    loading.value = true
+    if (type === 'add') {
+        const resp = await add(form.value)
+        if (!resp.success) {
+            message.error(resp.msg)
+            return
+        }
+    } else {
+        const resp = await update(form.value)
+        if (!resp.success) {
+            message.error(resp.msg)
+            return
+        }
+    }
+    message.success('保存成功')
+    loading.value = false
+    handleBack()
+}
+
+// 返回
+const handleBack = () => {
+    router.push({
+        path: path(route, 2),
+    })
+}
+</script>
+
+<style scoped>
+.container {
+    margin: 3px 5px 0;
+    padding: 10px;
+    height: calc(100% - 10px);
+    background-color: #fff;
+    border-radius: 5px;
+}
+
+.container .container-header {
+    padding: 10px 0;
+    height: 52px;
+}
+
+.container .container-header button {
+    margin-right: 10px;
+}
+
+.container .container-form {
+    height: calc(100% - 60px);
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+</style>

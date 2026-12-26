@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="leaf.system.biz.message.mapper.SysMessageMapper">
+    <!-- 用户和角色条件 -->
+    <sql id="conditionUser">
+        where a.ls_deleted = 0
+            and a.status = '1'
+            and (b.deleted is null or b.deleted = '0')
+            -- 过滤该用户可查看的消息
+            and (
+                -- 全部用户
+                a.visible_range = '1'
+                -- 用户
+                or exists (
+                    select 1
+                    from sys_message_range c
+                    where a.id = c.message_id
+                        and c.receive_type = '1'
+                        and c.receive_id = #{userId}
+                )
+                -- 角色
+                <if test="roleIdList != null and roleIdList.size > 0">
+                    or exists (
+                        select 1
+                        from sys_message_range d
+                        join sys_role db
+                            on d.receive_id = db.role_id
+                                and db.ls_deleted = 0
+                                and db.is_disable = 0
+                        where a.id = d.message_id
+                            and d.receive_type = '2'
+                            and d.receive_id in
+                            <foreach collection="roleIdList" item="item" index="index" open="(" separator="," close=")">
+                                #{item}
+                            </foreach>
+                    )
+                </if>
+                -- 部门
+                or exists (
+                    select 1
+                    from sys_message_range e
+                    join sys_dept eb
+                        on e.receive_id = eb.id
+                            and eb.ls_deleted = 0
+                            and eb.is_disable = 0
+                    join sys_dept cur
+                        on cur.id = #{deptId}
+                            and cur.ls_deleted = 0
+                            and cur.is_disable = 0
+                    where a.id = e.message_id
+                        and e.receive_type = '3'
+                        -- 当前部门路径 以 配置部门路径 开头 => 配置部门是当前部门的祖先或自身
+                        and cur.id_path like concat(eb.id_path, '%')
+                )
+            )
+    </sql>
+    <select id="getByUser" resultType="leaf.system.biz.message.domain.po.SysMessagePO">
+        select
+            a.id,
+            a.title,
+            a.content,
+            a.type,
+            a.sender_id,
+            a.send_time,
+            a.read_count,
+            b.read_count as user_read_count
+        from sys_message a
+        left join sys_message_user b
+            on a.id = b.message_id and b.user_id = #{userId}
+        <include refid="conditionUser"/>
+            and a.id = #{messageId}
+        order by a.id desc
+        limit 1
+    </select>
+    <select id="getCountByUser" resultType="map">
+        select
+            count(1) as total,
+            sum(case when b.read_count > 0 then 0 else 1 end) as unread
+        from sys_message a
+        left join sys_message_user b
+            on a.id = b.message_id and b.user_id = #{userId}
+        <include refid="conditionUser"/>
+    </select>
+    <select id="getPageByUser" resultType="leaf.system.biz.message.domain.po.SysMessagePO">
+        select
+            a.id,
+            a.title,
+            a.content,
+            a.type,
+            a.sender_id,
+            a.send_time,
+            a.read_count,
+            b.read_count as user_read_count
+        from sys_message a
+        left join sys_message_user b
+            on a.id = b.message_id and b.user_id = #{userId}
+        <include refid="conditionUser"/>
+        <if test="params.type != null and params.type != ''">
+            and a.type = #{params.type}
+        </if>
+        <if test="lastId != null and lastId != 0">
+            and a.id &lt; #{lastId}
+        </if>
+        order by a.id desc
+        limit #{pageSize}
+    </select>
+</mapper>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>leaf</groupId>
+        <artifactId>leaf-system-master</artifactId>
+        <version>1.0</version>
+    </parent>
+
+    <artifactId>leaf-system</artifactId>
+
+    <dependencies>
+        <!-- 邮箱 -->
+        <dependency>
+            <groupId>javax.mail</groupId>
+            <artifactId>mail</artifactId>
+            <version>1.4.3</version>
+        </dependency>
+
+        <!-- 图形验证码 -->
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-captcha</artifactId>
+            <version>5.8.44</version>
+        </dependency>
+
+        <!-- pebble 代码生成使用模板 -->
+        <dependency>
+            <groupId>io.pebbletemplates</groupId>
+            <artifactId>pebble</artifactId>
+            <version>4.1.0</version>
+        </dependency>
+
+        <!-- 任务调度器（定时任务） -->
+        <dependency>
+            <groupId>org.quartz-scheduler</groupId>
+            <artifactId>quartz</artifactId>
+            <version>2.5.0</version>
+        </dependency>
+    </dependencies>
+
+    <!-- 跳过测试代码 -->
+    <properties>
+        <skipTests>true</skipTests>
+    </properties>
+
+</project>

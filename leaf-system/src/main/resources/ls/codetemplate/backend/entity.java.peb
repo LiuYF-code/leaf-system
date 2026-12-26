@@ -1,0 +1,38 @@
+package {$ packageName $}.domain;
+
+import lombok.Getter;
+import lombok.Setter;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.LocalTime;
+
+
+/**
+ * {$ tableDesc $}模块 实体类
+ *
+ * @author {$ authorName $}
+
+ * @since {$ currentData $}
+
+ */
+@Getter
+@Setter
+public class {$ classNameBigHump $} {
+    /**
+     * ID
+     */
+    private String id;
+{% for item in columnInfoList %}
+{# 遍历非主键和非公共字段 #}
+{% if not item.isPrimaryKey and not item.isPublicField %}
+
+    /**
+     * {$ item.columnTitle $}
+
+     */
+    private {$ item.columnType $} {$ item.columnSmallHump $};
+{% endif %}
+{% endfor %}
+}

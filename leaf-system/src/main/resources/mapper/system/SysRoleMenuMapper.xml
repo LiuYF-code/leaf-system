@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="leaf.system.biz.role.mapper.SysRoleMenuMapper">
+    <select id="getCountByRoleAndPermissionKey" resultType="integer">
+        select count(a.permission_key) 'count'
+        from sys_menu a
+        join sys_role_menu b on a.menu_id = b.menu_id
+        where a.ls_deleted = 0
+            and a.permission_key = #{permissionKey}
+            and b.role_id in
+            <foreach collection="roleIdList" item="item" index="index" open="(" separator="," close=")">
+                #{item}
+            </foreach>
+    </select>
+</mapper>

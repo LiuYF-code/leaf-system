@@ -1,0 +1,82 @@
+server:
+  port: 8081
+
+spring:
+  # 数据库配置
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3307/leaf.system.vue?characterEncoding=UTF-8&serverTimezone=UTC&allowMultiQueries=true
+#    url: jdbc:mysql://8.134.179.57:3306/leaf.system.vue?characterEncoding=UTF-8&serverTimezone=UTC&allowMultiQueries=true
+    username: root
+    password: 123456
+#    type: com.alibaba.druid.pool.DruidDataSource
+    hikari:
+      # 最小空闲连接数
+      minimum-idle: 5
+      # 最大连接池大小
+      maximum-pool-size: 20
+      # 空闲连接最大存活时间（毫秒）
+      idle-timeout: 30000
+      # 连接最大存活时间（毫秒）
+      max-lifetime: 1800000
+      # 获取连接超时时间（毫秒）
+      connection-timeout: 20000
+      # 连接池名称
+      pool-name: HikariCP
+  # Quartz调度器
+  quartz:
+    job-store-type: memory  # 或 jdbc
+    jdbc:
+      initialize-schema: always  # 如果使用数据库存储
+  # redis
+  redis:
+    host: 127.0.0.1
+    port: 6379
+#   password: 123456
+    # Redis 数据库索引
+    database: 0
+    # Redis 连接超时时间
+    timeout: 5s
+    # Redis 建立连接超时时间
+    connect-timeout: 5s
+    # Lettuce 客户端配置
+    lettuce:
+      # 是否关闭连接时的连接池
+      pool:
+        # 最大连接数
+        max-active: 16
+        # 最大空闲连接数
+        max-idle: 8
+        # 最小空闲连接数
+        min-idle: 2
+        # 最大阻塞等待时间，-1 表示不限制
+        max-wait: 3s
+        # 空闲连接检测间隔
+        time-between-eviction-runs: 60s
+      # 关闭连接超时
+      shutdown-timeout: 100ms
+  # 邮箱
+  mail:
+    host: smtp.qq.com
+    port: 465
+    username: 111@qq.com
+    password: 111
+
+# 密钥
+security:
+  aes:
+    key: 1234567887654321
+  rsa:
+    # 1024位 测试公钥私钥
+    public-key: |
+      -----BEGIN PUBLIC KEY-----
+      MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCpuKFbGoQIhuwuWMQ+5xeP8YhauMQGX0FVeynmuc5ri7f8B8iOgolF4Ie4aEWz/LtCRD1mSGzPXe8xqDxP86c009NFSMa1G3i/TMOk/jG0vjVDBaK3G2gVa2fIgMogWx8qv1KaWyIiJhhUqraGDmkQPEBRjnldlWwJ5wXAF56NWwIDAQAB
+      -----END PUBLIC KEY-----
+
+    private-key: |
+      -----BEGIN PRIVATE KEY-----
+      MIICdgIBADANBgkqhkiG9w0BAQEFAASCAmAwggJcAgEAAoGBAKm4oVsahAiG7C5YxD7nF4/xiFq4xAZfQVV7Kea5zmuLt/wHyI6CiUXgh7hoRbP8u0JEPWZIbM9d7zGoPE/zpzTT00VIxrUbeL9Mw6T+MbS+NUMForcbaBVrZ8iAyiBbHyq/UppbIiImGFSqtoYOaRA8QFGOeV2VbAnnBcAX
+      no1bAgMBAAECgYAMWgD4Md5RBoyytMgXcdb/pUrQm2i8s/r7vxpmDbitj/4ETAa3BF38JWKLM597AVYZdQDo7DVrBAGP4hf9k5Rj/2CBn3pZM5lxqd9zaoT7DTOuXtlrlxsBUI4LCvSs2vVPWER/9gJ3rTNbIZZoz0ZaQEuNxadV5QqQ8P4PgyXUSQJBAKqIJOxqfr3sVRQEpC+KMcBU8wpw
+      dTyiFxuRtxh6s/CknGjTmX5/MzwdDJYbEpS3bWqtx2vPnPfc9y76bCd8ItMCQQD+yHuiin80UZm7u3jTJEYkWSgLvUAY+mklw1tzixe8x4//ZBLJ4Y+vxRs2NIk0H4huBFNgWyTHSvYUmwpyVIZZAkBvwZsZCE2ZH7k9zjDfKtyh48oHDF34Z21nVt47/6XOzcHm/Mz51lh4S71E3ecWaQMe
+      x1YKdFu1IC0pr1mTosmbAkEA/LEMZiYkiVhRN+90ozy70HsYi6QUeXGKbai2//64+UOYHr07ITz0TGkaVwV9+tM3dZ4Wr19WN86yB7fJgaExaQJAGQWhFW/wv7DdB1WfUl9hcAioreJShFjIkR5C5Epa53S3P1gseMS4Xt8ba/e39p/BDlegEeTltWnUE+E3brncIw==
+      -----END PRIVATE KEY-----

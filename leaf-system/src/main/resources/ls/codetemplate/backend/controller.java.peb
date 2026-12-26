@@ -1,0 +1,78 @@
+package {$ packageName $}.controller;
+
+import leaf.system.model.ApiResponse;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.*;
+import org.springframework.validation.annotation.Validated;
+import {$ packageName $}.domain.dto.{$ classNameBigHump $}DTO;
+import {$ packageName $}.service.{$ classNameBigHump $}Service;
+
+/**
+ * {$ tableDesc $}模块 控制器
+ *
+ * @author {$ authorName $}
+
+ * @since {$ currentData $}
+
+ */
+@RestController
+@RequestMapping("{$ apiRootPath $}")
+public class {$ classNameBigHump $}Controller {
+    @Autowired
+    private {$ classNameBigHump $}Service service;
+
+    /**
+     * 获取单个
+     *
+     * @param id 数据标识
+     * @return ApiResponse
+     */
+    @GetMapping("/get/{id}")
+    public ApiResponse get(@PathVariable String id) {
+        return service.get(id);
+    }
+
+    /**
+     * 分页
+     *
+     * @param dto {$ classNameBigHump $}DTO
+     * @return ApiResponse
+     */
+    @GetMapping("/getPage")
+    public ApiResponse getPage({$ classNameBigHump $}DTO dto) {
+        return service.getPage(dto);
+    }
+
+    /**
+     * 添加
+     *
+     * @param dto {$ classNameBigHump $}DTO
+     * @return ApiResponse 添加后的VO
+     */
+    @PostMapping("/add")
+    public ApiResponse add(@RequestBody @Validated {$ classNameBigHump $}DTO dto) {
+        return service.add(dto);
+    }
+
+    /**
+     * 修改
+     *
+     * @param dto {$ classNameBigHump $}DTO
+     * @return ApiResponse
+     */
+    @PostMapping("/update")
+    public ApiResponse update(@RequestBody @Validated {$ classNameBigHump $}DTO dto) {
+        return service.update(dto);
+    }
+
+    /**
+     * 删除
+     *
+     * @param id 数据标识
+     * @return ApiResponse
+     */
+    @PostMapping("/delete/{id}")
+    public ApiResponse delete(@PathVariable String id) {
+        return service.delete(id);
+    }
+}

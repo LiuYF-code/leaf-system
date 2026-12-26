@@ -1,0 +1,17 @@
+package {$ packageName $}.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import {$ packageName $}.domain.po.{$ classNameBigHump $}PO;
+import org.apache.ibatis.annotations.Mapper;
+
+/**
+ * {$ tableDesc $}模块 Mapper
+ *
+ * @author {$ authorName $}
+
+ * @since {$ currentData $}
+
+ */
+@Mapper
+public interface {$ classNameBigHump $}Mapper extends BaseMapper<{$ classNameBigHump $}PO> {
+}

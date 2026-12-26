@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="leaf.system.biz.user.mapper.SysUserMapper">
+    <select id="getPage" resultType="leaf.system.biz.user.domain.po.SysUserPO">
+        select distinct
+            a.user_id 'id', a.dept_id, a.post_id, a.name, a.account,
+            a.personal_signature, a.avatar, a.birthday,
+            a.phone, a.email, a.real_name,
+            a.idcard, a.sex, a.is_disable,
+            a.login_ip, a.login_time
+        from sys_user a
+        left join sys_user_role b
+            on a.user_id = b.user_id
+        left join sys_dept c
+            on a.dept_id = c.id
+            and c.ls_deleted = 0
+            and c.is_disable = 0
+        ${ew.customSqlSegment}
+    </select>
+</mapper>

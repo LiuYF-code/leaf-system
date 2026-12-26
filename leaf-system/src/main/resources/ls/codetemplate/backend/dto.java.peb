@@ -1,0 +1,88 @@
+package {$ packageName $}.domain.dto;
+
+import {$ packageName $}.domain.{$ classNameBigHump $};
+import jakarta.validation.constraints.*;
+import com.fasterxml.jackson.annotation.JsonFormat;
+import lombok.Getter;
+import lombok.Setter;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.LocalTime;
+
+/**
+ * {$ tableDesc $}模块 DTO
+ *
+ * @author {$ authorName $}
+
+ * @since {$ currentData $}
+
+ */
+@Getter
+@Setter
+public class {$ classNameBigHump $}DTO extends {$ classNameBigHump $} {
+{# 遍历 LocalDate LocalDateTime LocalTime #}
+{% for item in columnInfoList %}
+{# 不是公共字段 & 可编辑 #}
+{% if not item.isPublicField and item.isEdit %}
+{# 计算：该字段是否会生成至少一个注解 #}
+{% set hasAnnotation = (item.columnType == 'String' and item.columnLength is not empty)
+    or (item.isNotNull)
+    or (item.columnType == 'LocalDate')
+    or (item.columnType == 'LocalDateTime')
+    or (item.columnType == 'LocalTime') %}
+{# 有注解才显示 #}
+{% if hasAnnotation %}
+
+    /**
+     * {$ item.columnTitle $}
+
+     */
+{# 字符串长度 #}
+{% if item.columnType == 'String' and item.columnLength is not empty %}
+    @Size(max = {$ item.columnLength $})
+{% endif %}
+{% if item.isNotNull %}
+{# 非空 #}
+{% if item.columnType == 'String' %}
+    @NotEmpty
+{% else %}
+    @NotNull
+{% endif %}
+{% endif %}
+{# 时间格式转换 #}
+{% if item.columnType == 'LocalDate' %}
+    @JsonFormat(pattern="yyyy-MM-dd")
+{% endif %}
+{% if item.columnType == 'LocalDateTime' %}
+    @JsonFormat(pattern="yyyy-MM-dd HH:mm:ss")
+{% endif %}
+{% if item.columnType == 'LocalTime' %}
+    @JsonFormat(pattern="HH:mm:ss")
+{% endif %}
+    private {$ item.columnType $} {$ item.columnSmallHump $};
+{% endif %}
+{% endif %}
+{% endfor %}
+
+    // ========== 分页/排序属性 ==========
+    /**
+     * 页号
+     */
+    private Integer pageNum = 1;
+
+    /**
+     * 页大小
+     */
+    private Integer pageSize = 10;
+
+    /**
+     * 排序字段
+     */
+    private String sortColum;
+
+    /**
+     * 排序
+     */
+    private String sortOrder;
+}

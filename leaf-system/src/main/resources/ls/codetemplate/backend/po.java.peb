@@ -1,0 +1,53 @@
+package {$ packageName $}.domain.po;
+
+import com.baomidou.mybatisplus.annotation.*;
+import {$ packageName $}.domain.{$ classNameBigHump $};
+import lombok.Getter;
+import lombok.Setter;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.LocalTime;
+
+/**
+ * {$ tableDesc $}模块 PO
+ *
+ * @author {$ authorName $}
+
+ * @since {$ currentData $}
+
+ */
+@Getter
+@Setter
+@TableName("{$ tableName $}")
+public class {$ classNameBigHump $}PO extends {$ classNameBigHump $} {
+    /**
+     * ID
+     */
+    @TableId(value = "{$ primaryKeyColumnName $}", type = IdType.AUTO)
+    private String id;
+
+    // ========== 公共字段 ==========
+{% for item in columnInfoList %}
+{# 遍历非主键和公共字段 #}
+{% if not item.isPrimaryKey and item.isPublicField %}
+
+    /**
+     * {$ item.columnTitle $}
+
+     */
+{% if item.columnUnderLine == 'ls_create_time' or item.columnUnderLine == 'ls_create_by' %}
+    @TableField(value = "{$ item.columnUnderLine $}", fill = FieldFill.INSERT)
+{% elseif item.columnUnderLine == 'ls_update_time' or item.columnUnderLine == 'ls_update_by' %}
+    @TableField(value = "{$ item.columnUnderLine $}", fill = FieldFill.INSERT_UPDATE)
+{% else %}
+    @TableField("{$ item.columnUnderLine $}")
+{% endif %}
+{% if item.columnUnderLine == 'ls_deleted' %}
+    @TableLogic(value = "0", delval = "1")  // 添加逻辑删除注解
+{% endif %}
+    private {$ item.columnType $} {$ item.columnSmallHump $};
+{% endif %}
+{% endfor %}
+}

@@ -1,0 +1,8 @@
+/target/
+
+/.idea/
+/resources/log/
+/resources/upload/
+
+/**/target/
+/**/test/
