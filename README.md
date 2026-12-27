@@ -12,6 +12,10 @@ http://39.106.54.126:8081/backend
 
 http://leaf.iamliuyf.cn:8081/backend
 
+账号: zhangsan
+
+密码: test
+
 ## 系统截图
 
 <table>
