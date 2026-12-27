@@ -5,28 +5,34 @@ Leaf System 是一套基于 Spring Boot 3 的后台管理系统后端工程，�
 管理端前端项目：[LiuYF-code/leaf-ui-vue3](https://github.com/LiuYF-code/leaf-ui-vue3/)
 
 > 当前仓库为后端工程，不包含管理端前端源码。初始化菜单数据中保留了前端路由信息，页面项目请访问上方的前端仓库。
->
+
+演示地址: 
+
+http://39.106.54.126:8081/backend
+
+http://leaf.iamliuyf.cn:8081/backend
 
 ## 系统截图
 
 <table>
   <tr>
-    <td align="center" width="50%"><a href="img/1.png"><img src="img/1.png" alt="系统截图 1" width="100%" /></a></td>
-    <td align="center" width="50%"><a href="img/2.png"><img src="img/2.png" alt="系统截图 2" width="100%" /></a></td>
+    <td align="center" width="50%"><a href="imgs/1.png"><img src="imgs/1.png" alt="系统截图 1" width="100%" /></a></td>
+    <td align="center" width="50%"><a href="imgs/2.png"><img src="imgs/2.png" alt="系统截图 2" width="100%" /></a></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><a href="img/3.png"><img src="img/3.png" alt="系统截图 3" width="100%" /></a></td>
-    <td align="center" width="50%"><a href="img/4.png"><img src="img/4.png" alt="系统截图 4" width="100%" /></a></td>
+    <td align="center" width="50%"><a href="imgs/3.png"><img src="imgs/3.png" alt="系统截图 3" width="100%" /></a></td>
+    <td align="center" width="50%"><a href="imgs/4.png"><img src="imgs/4.png" alt="系统截图 4" width="100%" /></a></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><a href="img/5.png"><img src="img/5.png" alt="系统截图 5" width="100%" /></a></td>
-    <td align="center" width="50%"><a href="img/6.png"><img src="img/6.png" alt="系统截图 6" width="100%" /></a></td>
+    <td align="center" width="50%"><a href="imgs/5.png"><img src="imgs/5.png" alt="系统截图 5" width="100%" /></a></td>
+    <td align="center" width="50%"><a href="imgs/6.png"><img src="imgs/6.png" alt="系统截图 6" width="100%" /></a></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><a href="img/7.png"><img src="img/7.png" alt="系统截图 7" width="100%" /></a></td>
-    <td align="center" width="50%"><a href="img/8.png"><img src="img/8.png" alt="系统截图 8" width="100%" /></a></td>
+    <td align="center" width="50%"><a href="imgs/7.png"><img src="imgs/7.png" alt="系统截图 7" width="100%" /></a></td>
+    <td align="center" width="50%"><a href="imgs/8.png"><img src="imgs/8.png" alt="系统截图 8" width="100%" /></a></td>
   </tr>
 </table>
+
 
 ## 功能特性
 
@@ -101,22 +107,7 @@ leaf-system-master/
 
 ### 1. 初始化数据库
 
-`db/mysql/leaf.system.vue.sql` 会先执行 `DROP TABLE`，仅适合在空的开发库或测试库中导入，不要直接用于已有数据的生产库。
-
-使用 MySQL 客户端执行：
-
-```sql
-CREATE DATABASE IF NOT EXISTS `leaf.system.vue`
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_0900_ai_ci;
-```
-
-然后选中 `leaf.system.vue` 数据库并导入 `db/mysql/leaf.system.vue.sql`。也可以从项目根目录使用命令行：
-
-```bash
-mysql -u root -p -e 'CREATE DATABASE IF NOT EXISTS `leaf.system.vue` CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;'
-mysql -u root -p --default-character-set=utf8mb4 leaf.system.vue -e "SOURCE db/mysql/leaf.system.vue.sql"
-```
+选中 `leaf.system.vue` 数据库并导入 `db/mysql/leaf.system.vue.sql`。
 
 脚本包含 17 张 `sys_*` 系统表以及演示用户、角色、菜单、配置等初始化数据。初始化数据自带演示账号，例如 `system / system`，仅用于本地验证；导入后应修改密码或清理演示账号。初始化配置默认启用了后台登录验证码（`ls-enableBackendLoginValid = 1`）。
 
@@ -151,16 +142,9 @@ mysql -u root -p --default-character-set=utf8mb4 leaf.system.vue -e "SOURCE db/m
 
 ### 3. 构建与启动
 
-在项目根目录执行：
-
-```bash
-mvn clean package -DskipTests
-java -jar application/target/application-1.0.jar --spring.profiles.active=dev
-```
-
-启动成功后服务监听 `http://localhost:8081`。
-
 也可以直接运行 `leaf.application.LeafApplication`。无论使用 IDE 还是 JAR，都建议将项目根目录作为工作目录，因为 `application.yml`、`application-dev.yml`、上传目录和日志目录都以当前工作目录为基准解析。
+
+如果已将管理端 Vue 构建产物放入根目录的 `resources/`，可以直接访问 `http://localhost:8081/backend/home`。后端已为 `/backend/**` 配置 Vue History 路由回退，直接打开或刷新前端路由时会返回 `resources/index.html`。
 
 ## 配置说明
 
@@ -189,6 +173,43 @@ java -jar application/target/application-1.0.jar --spring.profiles.active=dev
 - 会话同时校验 Cookie 内令牌、过期时间、用户禁用状态、Redis 中的角色权限缓存以及数据库中的 `tokenVersion`。
 - 修改密码、禁用用户等操作会递增 `tokenVersion`，使旧令牌失效。相关说明见 `doc/登录.md`。
 - 未登录时 HTTP 状态码为 `403`，响应体中的 `code` 为字符串 `"401"`；已登录但缺少权限时同样返回 HTTP `403`。
+
+## Vue History 路由回退配置说明
+
+**背景**
+
+前端采用 Vue Router 的 **History 模式**，路由路径由浏览器直接发起请求。当用户直接访问或刷新 `/backend/**` 这类前端路由时，请求会落到 Spring Boot 后端。由于后端不存在对应的 Controller 或静态资源，默认会返回 404 或空响应。
+
+**解决方案**
+
+在 Spring Boot 中通过 `WebMvcConfigurer#addViewControllers` 注册视图控制器，将前端路由路径统一 `forward` 到入口页 `index.html`，由 Vue Router 接管后续渲染。
+
+**配置代码**
+
+```
+/**
+ * Vue History 路由回退
+ * 前端构建产物中的页面路由由 Vue Router 处理，直接访问或刷新
+ * /backend/** 时统一返回入口页，避免后端因找不到静态资源而返回空响应。
+ */
+@Override
+public void addViewControllers(ViewControllerRegistry registry) {
+    registry.addViewController("/backend")
+            .setViewName("forward:/index.html");
+    registry.addViewController("/backend/**")
+            .setViewName("forward:/index.html");
+    registry.addViewController("/index")
+            .setViewName("forward:/index.html");
+}
+```
+
+**路径映射说明**
+
+| 请求路径      | 处理方式                | 说明                         |
+| :------------ | :---------------------- | :--------------------------- |
+| `/backend`    | forward → `/index.html` | 匹配无尾斜杠的根路由         |
+| `/backend/**` | forward → `/index.html` | 匹配所有子路由，覆盖刷新场景 |
+| `/index`      | forward → `/index.html` | 兼容显式访问入口页           |
 
 ## 接口约定
 
@@ -258,12 +279,87 @@ java -jar application/target/application-1.0.jar --spring.profiles.active=dev
 - 代码生成模板位于 `leaf-system/src/main/resources/ls/codetemplate/backend` 和 `frontend`，模板引擎为 Pebble，生成配置保存在数据库配置中。
 - `leaf-system/pom.xml` 默认设置 `skipTests=true`。需要运行模块测试时应显式传入 `-DskipTests=false`，并准备测试所需的外部环境。
 
-## 部署注意事项
+## 部署说明
 
 - 开发配置文件包含示例数据库、Redis、邮箱和 AES/RSA 密钥，必须全部替换为独立的生产凭据。
-- 初始化 SQL 自带演示账号和弱口令，首次部署后应立即修改或删除。
-- 当前登录 Cookie 只设置了名称、路径和有效期，未设置 `HttpOnly`、`Secure` 或 `SameSite`；公网部署建议在应用代码或反向代理层补齐这些属性并启用 HTTPS。
-- 当前密码摘要使用固定盐 MD5（`SysUserManager.md5Pwd`），适合演示或内部系统。对公网生产系统建议升级为 bcrypt、scrypt 或 Argon2。
-- 文件上传默认关闭大小限制并保存到本地 `resources/upload`。生产环境应限制文件大小、校验文件内容，并在多实例部署时改用共享对象存储。
 - Quartz 使用内存 JobStore，任务定义和执行日志保存在 MySQL；多实例部署前应评估任务重复执行与调度一致性问题。
-- 日志、上传文件和 `application*.yml` 中的敏感信息不应进入版本库或公开镜像。
+
+### Linux启动脚本
+
+**1.给脚本添加权限**
+
+```
+chmod +x start.sh stop.sh
+```
+
+**2. 启动应用：**
+
+```
+./start.sh
+```
+
+**3. 停止应用：**
+
+```
+./stop.sh
+```
+
+### 可能存在问题
+
+**1.生产环境没有安装fontconfig字体包或字体配置文件损坏**
+
+```
+Failure in @ExceptionHandler leaf.system.config.GlobalExceptionConfig#handleException(Exception)
+
+java.lang.RuntimeException: java.lang.RuntimeException: Fontconfig head is null, check your fonts or fonts configuration
+	at leaf.system.config.GlobalExceptionConfig.handleException(GlobalExceptionConfig.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+```
+
+**异常链路：**
+
+1. 前端请求验证码接口 `/system/api/ls/auth/getValidateCode`。
+
+2. [SysAuthService.java (line 195)](D:/MyFile/ProjectSourceCode/LiuYF-code/leaf-system-master/leaf-system/src/main/java/leaf/system/biz/auth/service/SysAuthService.java:195) 调用 Hutool 的 `LineCaptcha.createImage()` 绘制验证码文字。
+
+3. Hutool 底层使用 Java AWT/Java2D 绘制文字。日志中出现 `X11FontManager`，说明后端运行在 Linux、WSL 或 Linux 容器环境。
+
+4. Java 无法读取有效的系统字体配置，于是在 `FontConfiguration.readFontConfigFile()` 处抛出：
+
+   ```
+   Fontconfig head is null, check your fonts or fonts configuration
+   ```
+
+5. 该异常先被 [GlobalExceptionConfig.java (line 62)](D:/MyFile/ProjectSourceCode/LiuYF-code/leaf-system-master/leaf-system/src/main/java/leaf/system/config/GlobalExceptionConfig.java:62) 捕获。因为当前 `leaf.debug=true`，处理器内部又执行了 `throw new RuntimeException(e)`，Spring 因此记录：
+
+   ```
+   Failure in @ExceptionHandler GlobalExceptionConfig#handleException(Exception)
+   ```
+
+**解决方案：**
+
+Ubuntu/Debian：
+
+```
+sudo apt-get update
+sudo apt-get install -y fontconfig fonts-dejavu-core
+fc-cache -fv
+fc-list
+```
+
+CentOS 7：
+
+```
+yum install -y fontconfig dejavu-sans-fonts
+fc-cache -fv
+```
+
+CentOS Stream 8/9：
+
+```
+dnf install -y fontconfig dejavu-sans-fonts
+fc-cache -fv
+```

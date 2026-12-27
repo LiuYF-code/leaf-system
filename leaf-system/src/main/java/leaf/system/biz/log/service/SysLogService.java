@@ -172,12 +172,189 @@ public class SysLogService {
     }
 
     /**
+     * 清理指定天数之前的日志
+     *
+     * @param day 多少天之前
+     * @return 清理信息
+     */
+    public String clearLogBeforeDay(int day) {
+        if (day < 0) {
+            return "清理天数不能小于 0";
+        }
+
+        java.time.LocalDate cutoffDate = java.time.LocalDate.now().minusDays(day);
+        File logDir = new File(SysLog.logPath + "/log/");
+
+        if (!logDir.exists() || !logDir.isDirectory()) {
+            return "清理日志失败，文件夹不存在：" + logDir.getPath();
+        }
+
+        File[] yearDirs = logDir.listFiles();
+        if (yearDirs == null) {
+            return "清理日志失败，无法读取日志目录：" + logDir.getPath();
+        }
+
+        int deletedDateDirCount = 0;
+        long deletedFileCount = 0;
+        List<String> failedPaths = new ArrayList<>();
+        java.util.Set<java.nio.file.Path> affectedMonths = new java.util.HashSet<>();
+        java.util.Set<java.nio.file.Path> affectedYears = new java.util.HashSet<>();
+
+        for (File yearDir : yearDirs) {
+            // 只处理 yyyy/MM/dd 格式的归档日志，跳过 app 活跃日志目录和普通文件
+            if (!yearDir.isDirectory() || !yearDir.getName().matches("\\d{4}")) {
+                continue;
+            }
+
+            int year;
+            try {
+                year = Integer.parseInt(yearDir.getName());
+            } catch (NumberFormatException e) {
+                continue;
+            }
+
+            File[] monthDirs = yearDir.listFiles();
+            if (monthDirs == null) {
+                failedPaths.add(yearDir.getPath() + "（无法读取目录）");
+                continue;
+            }
+
+            for (File monthDir : monthDirs) {
+                if (!monthDir.isDirectory() || !monthDir.getName().matches("\\d{2}")) {
+                    continue;
+                }
+
+                int month;
+                try {
+                    month = Integer.parseInt(monthDir.getName());
+                } catch (NumberFormatException e) {
+                    continue;
+                }
+
+                File[] dayDirs = monthDir.listFiles();
+                if (dayDirs == null) {
+                    failedPaths.add(monthDir.getPath() + "（无法读取目录）");
+                    continue;
+                }
+
+                for (File dayDir : dayDirs) {
+                    if (!dayDir.isDirectory() || !dayDir.getName().matches("\\d{2}")) {
+                        continue;
+                    }
+
+                    int dayOfMonth;
+                    try {
+                        dayOfMonth = Integer.parseInt(dayDir.getName());
+                    } catch (NumberFormatException e) {
+                        continue;
+                    }
+
+                    java.time.LocalDate logDate;
+                    try {
+                        logDate = java.time.LocalDate.of(year, month, dayOfMonth);
+                    } catch (java.time.DateTimeException e) {
+                        continue;
+                    }
+
+                    if (!logDate.isBefore(cutoffDate)) {
+                        continue;
+                    }
+
+                    java.nio.file.Path datePath = dayDir.toPath();
+                    affectedMonths.add(monthDir.toPath());
+                    affectedYears.add(yearDir.toPath());
+                    long[] currentDeletedFiles = {0};
+
+                    try {
+                        java.nio.file.Files.walkFileTree(datePath, new java.nio.file.SimpleFileVisitor<java.nio.file.Path>() {
+                            @Override
+                            public java.nio.file.FileVisitResult visitFile(
+                                    java.nio.file.Path file,
+                                    java.nio.file.attribute.BasicFileAttributes attrs
+                            ) throws java.io.IOException {
+                                java.nio.file.Files.delete(file);
+                                currentDeletedFiles[0]++;
+                                return java.nio.file.FileVisitResult.CONTINUE;
+                            }
+
+                            @Override
+                            public java.nio.file.FileVisitResult postVisitDirectory(
+                                    java.nio.file.Path dir,
+                                    java.io.IOException exc
+                            ) throws java.io.IOException {
+                                if (exc != null) {
+                                    throw exc;
+                                }
+                                java.nio.file.Files.delete(dir);
+                                return java.nio.file.FileVisitResult.CONTINUE;
+                            }
+                        });
+
+                        deletedDateDirCount++;
+                    } catch (java.io.IOException e) {
+                        failedPaths.add(datePath + "（" + e.getMessage() + "）");
+                    } finally {
+                        deletedFileCount += currentDeletedFiles[0];
+                    }
+                }
+            }
+        }
+
+        // 删除因清理日志而变空的月份、年份目录
+        for (java.nio.file.Path monthPath : affectedMonths) {
+            try {
+                java.nio.file.Files.deleteIfExists(monthPath);
+            } catch (java.nio.file.DirectoryNotEmptyException ignored) {
+                // 月份中仍有未到期日志或其他文件，保留该目录
+            } catch (java.io.IOException e) {
+                failedPaths.add(monthPath + "（" + e.getMessage() + "）");
+            }
+        }
+
+        for (java.nio.file.Path yearPath : affectedYears) {
+            try {
+                java.nio.file.Files.deleteIfExists(yearPath);
+            } catch (java.nio.file.DirectoryNotEmptyException ignored) {
+                // 年份中仍有其他月份或文件，保留该目录
+            } catch (java.io.IOException e) {
+                failedPaths.add(yearPath + "（" + e.getMessage() + "）");
+            }
+        }
+
+        if (deletedDateDirCount == 0 && failedPaths.isEmpty()) {
+            return "无需清理，未找到早于 " + cutoffDate + " 的日志";
+        }
+
+        StringBuilder message = new StringBuilder();
+        if (deletedDateDirCount == 0) {
+            message.append("日志清理失败");
+        } else {
+            message.append("清理完成：已删除早于 ")
+                    .append(cutoffDate)
+                    .append(" 的日志目录 ")
+                    .append(deletedDateDirCount)
+                    .append(" 个，日志文件 ")
+                    .append(deletedFileCount)
+                    .append(" 个");
+        }
+
+        if (!failedPaths.isEmpty()) {
+            message.append("；失败 ")
+                    .append(failedPaths.size())
+                    .append(" 项：")
+                    .append(String.join("；", failedPaths));
+        }
+
+        return message.toString();
+    }
+
+    /**
      * 通过文件路径获取文件目录
      *
      * @param filePath 文件路径
      * @return 文件目录
      */
-    public String getFileDirByFilePath(String filePath) {
+    private String getFileDirByFilePath(String filePath) {
         String[] split = filePath.split("/");
         StringBuilder fileDir = new StringBuilder();
 

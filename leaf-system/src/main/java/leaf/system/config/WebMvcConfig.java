@@ -8,6 +8,7 @@ import org.springframework.context.annotation.Configuration;
 import org.springframework.core.env.Environment;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;
 import org.springframework.web.servlet.config.annotation.InterceptorRegistry;
+import org.springframework.web.servlet.config.annotation.ViewControllerRegistry;
 import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
 /**
@@ -17,6 +18,22 @@ import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
  */
 @Configuration
 public class WebMvcConfig implements WebMvcConfigurer {
+
+    /**
+     * Vue History 路由回退
+     * 前端构建产物中的页面路由由 Vue Router 处理，直接访问或刷新
+     * /backend/** 时统一返回入口页，避免后端因找不到静态资源而返回空响应。
+     */
+    @Override
+    public void addViewControllers(ViewControllerRegistry registry) {
+        registry.addViewController("/backend")
+                .setViewName("forward:/index.html");
+        registry.addViewController("/backend/**")
+                .setViewName("forward:/index.html");
+        registry.addViewController("/index")
+                .setViewName("forward:/index.html");
+    }
+
     /**
      * application配置文件参数
      */

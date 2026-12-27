@@ -1,5 +1,6 @@
 package leaf.system.biz.timedtask.method;
 
+import leaf.system.biz.log.service.SysLogService;
 import leaf.system.biz.timedtask.service.SysTimedTaskService;
 import leaf.system.core.SysLog;
 import leaf.system.model.ApiResponse;
@@ -19,6 +20,18 @@ import java.time.LocalDateTime;
 public class SysTimedTaskMethod {
     @Autowired
     private SysTimedTaskService service;
+    @Autowired
+    private SysLogService logService;
+
+    /**
+     * 清理指定天数之前的日志
+     *
+     * @param day 多少天之前
+     * @return 清理信息
+     */
+    public String clearLogBeforeDay(int day) {
+        return logService.clearLogBeforeDay(day);
+    }
 
     /**
      * 定时任务demo

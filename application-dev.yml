@@ -6,7 +6,6 @@ spring:
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://127.0.0.1:3307/leaf.system.vue?characterEncoding=UTF-8&serverTimezone=UTC&allowMultiQueries=true
-#    url: jdbc:mysql://8.134.179.57:3306/leaf.system.vue?characterEncoding=UTF-8&serverTimezone=UTC&allowMultiQueries=true
     username: root
     password: 123456
 #    type: com.alibaba.druid.pool.DruidDataSource
