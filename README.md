@@ -19,6 +19,9 @@ http://leaf.iamliuyf.cn:8081/backend
 ## 系统截图
 
 <table>
+   <tr>
+    <td align="center" width="50%" colspan="2"><a href="imgs/home.png"><img src="imgs/home.png" alt="系统截图 home" width="100%" /></a></td>
+  </tr>
   <tr>
     <td align="center" width="50%"><a href="imgs/1.png"><img src="imgs/1.png" alt="系统截图 1" width="100%" /></a></td>
     <td align="center" width="50%"><a href="imgs/2.png"><img src="imgs/2.png" alt="系统截图 2" width="100%" /></a></td>
