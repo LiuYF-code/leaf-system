@@ -123,7 +123,7 @@ public class SysUserController {
      * @return ApiResponse
      */
     @PostMapping("/updatePersonal")
-    @LoginToken
+    @LoginToken(permissionKey = "lspk:ls:function:updatePersonalInfo")
     public ApiResponse updatePersonal(SysUserDTO dto) {
         return service.updatePersonal(dto);
     }
@@ -135,7 +135,7 @@ public class SysUserController {
      * @return ApiResponse
      */
     @PostMapping("/updatePassword")
-    @LoginToken
+    @LoginToken(permissionKey = "lspk:ls:function:updatePersonalInfo")
     public ApiResponse updatePassword(SysUserDTO dto) {
         return service.updatePassword(dto);
     }
@@ -147,7 +147,7 @@ public class SysUserController {
      * @return ApiResponse
      */
     @PostMapping("/updateAvatar")
-    @LoginToken
+    @LoginToken(permissionKey = "lspk:ls:function:updatePersonalInfo")
     public ApiResponse updateAvatar(SysUserDTO dto) {
         return service.updateAvatar(dto);
     }
