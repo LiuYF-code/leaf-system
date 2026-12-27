@@ -1,6 +1,6 @@
 # Leaf System
 
-Leaf System 是一套基于 Spring Boot 3 的后台管理系统后端工程，采用 Maven 多模块组织。项目围绕 RBAC 权限、菜单与组织管理、系统配置、消息通知、定时任务、代码生成和运维监控等后台通用能力展开，同时提供 AI 协议模拟接口与文档模块。
+Leaf System 是一套基于 Spring Boot 3 的后台管理系统后端工程，采用 Maven 多模块组织。项目围绕 RBAC 权限、菜单与组织管理、系统配置、消息通知、定时任务、代码生成和运维监控等后台通用能力展开。
 
 管理端前端项目：[LiuYF-code/leaf-ui-vue3](https://github.com/LiuYF-code/leaf-ui-vue3/)
 
