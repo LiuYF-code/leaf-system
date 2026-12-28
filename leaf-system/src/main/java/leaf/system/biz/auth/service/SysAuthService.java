@@ -9,13 +9,13 @@ import com.baomidou.mybatisplus.core.conditions.update.LambdaUpdateWrapper;
 import leaf.system.biz.auth.domain.vo.SysAuthUserVO;
 import leaf.system.biz.dept.domain.po.SysDeptPO;
 import leaf.system.biz.dept.mapper.SysDeptMapper;
+import leaf.system.biz.loginlog.service.SysLoginLogService;
 import leaf.system.biz.menu.mapper.SysMenuMapper;
 import leaf.system.biz.post.domain.po.SysPostPO;
 import leaf.system.biz.post.mapper.SysPostMapper;
 import leaf.system.constant.SysRedisKeyConstant;
 import leaf.system.enums.CommonEnum;
-import leaf.system.util.CryptoUtil;
-import leaf.system.util.ServletUtil;
+import leaf.system.util.*;
 import leaf.system.util.base.RdmUtil;
 import leaf.system.util.base.StringUtil;
 import leaf.system.biz.auth.domain.dto.SysAuthDTO;
@@ -26,11 +26,9 @@ import leaf.system.biz.user.domain.po.SysUserPO;
 import leaf.system.biz.user.domain.vo.SysUserVO;
 import leaf.system.biz.user.mapper.SysUserMapper;
 import leaf.system.biz.user.mapper.SysUserRoleMapper;
-import leaf.system.util.HttpUtil;
 import leaf.system.core.SysUserManager;
 import leaf.system.constant.SysConfigKeyConstant;
 import leaf.system.model.ApiResponse;
-import leaf.system.util.RedisUtil;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.core.env.Environment;
@@ -78,6 +76,8 @@ public class SysAuthService {
     private SysPostMapper postMapper;
     @Autowired
     private SysConfigService configService;
+    @Autowired
+    private SysLoginLogService loginLogService;
 
     /**
      * 登录
@@ -110,12 +110,23 @@ public class SysAuthService {
         // 1. 查询用户ID
         SysUserPO user = userMapper.selectOne(
                 new LambdaQueryWrapper<SysUserPO>()
-                        .select(SysUserPO::getId, SysUserPO::getIsDisable, SysUserPO::getTokenVersion)
+                        .select(
+                                SysUserPO::getId,
+                                SysUserPO::getPassword,
+                                SysUserPO::getIsDisable,
+                                SysUserPO::getTokenVersion
+                        )
                         .eq(SysUserPO::getAccount, dto.getAccount())
-                        .eq(SysUserPO::getPassword, password)
         );
 
         if (user == null) {
+            return ApiResponse.error("账号或密码错误");
+        }
+
+        // 比对密码
+        if (password == null || !password.equals(user.getPassword())) {
+            // 记录登录日志
+            loginLogService.write(user.getId(), dto.getAccount(), "2", "密码错误");
             return ApiResponse.error("账号或密码错误");
         }
 
@@ -145,10 +156,13 @@ public class SysAuthService {
         // 修改登录IP 和 登录时间
         userMapper.update(
                 new LambdaUpdateWrapper<SysUserPO>()
-                        .set(SysUserPO::getLoginIp, ServletUtil.getIpAddrress(HttpUtil.request()))
+                        .set(SysUserPO::getLoginIp, ClientIpUtil.getClientIp(HttpUtil.request()))
                         .set(SysUserPO::getLoginTime, LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")))
                         .eq(SysUserPO::getId, user.getId())
         );
+
+        // 记录登录日志
+        loginLogService.write(user.getId(), dto.getAccount(), "1", "账号密码登录");
 
         // 重置登录用户
         this.clearRedisLoginUser(user.getId());

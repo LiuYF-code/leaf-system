@@ -8,15 +8,15 @@ Leaf System 是一套基于 Spring Boot 3 的后台管理系统后端工程，�
 
 演示地址: 
 
-http://39.106.54.126:8081/backend
+http://39.106.54.126:8081/
 
-http://leaf.iamliuyf.cn:8081/backend
+http://leaf.iamliuyf.cn:8081
 
 账号: zhangsan
 
 密码: test
 
-## 系统截图
+## 一、系统截图
 
 <table>
    <tr>
@@ -41,7 +41,7 @@ http://leaf.iamliuyf.cn:8081/backend
 </table>
 
 
-## 功能特性
+## 二、功能特性
 
 - **认证与会话**：账号密码登录、图形验证码、加密 Cookie 令牌、Redis 会话缓存、`tokenVersion` 会话失效机制。
 - **权限管理**：用户、角色、菜单、权限标识、部门、岗位及用户角色关系。
@@ -51,7 +51,7 @@ http://leaf.iamliuyf.cn:8081/backend
 - **运维能力**：服务器、CPU、内存信息，Redis 监控，应用日志查询、删除与重命名，文件上传。
 - **基础组件**：统一响应模型、全局异常处理、参数校验、AES/RSA 加解密、Redis 工具、邮件工具、Redisson 分布式锁。
 
-## 技术栈
+## 三、技术栈
 
 | 分类 | 技术 |
 | --- | --- |
@@ -64,7 +64,7 @@ http://leaf.iamliuyf.cn:8081/backend
 | 邮件 | JavaMail 1.4.3 |
 | 构建 | Maven 多模块、Spring Boot Maven Plugin |
 
-## 项目结构
+## 四、项目结构
 
 ```text
 leaf-system-master/
@@ -92,24 +92,23 @@ leaf-system-master/
 └── pom.xml                       # Maven 聚合工程
 ```
 
-## 环境要求
+## 五、快速开始
 
-| 组件 | 要求 |
-| --- | --- |
-| JDK | JDK 21。 |
-| Maven | Maven 3.9+，项目未包含 Maven Wrapper，需要预先安装 |
+### 1.环境要求
+
+| 组件  | 要求                                                    |
+| ----- | ------------------------------------------------------- |
+| JDK   | JDK 21。                                                |
 | MySQL | MySQL 8.x，初始化脚本使用 `utf8mb4_0900_ai_ci` 排序规则 |
-| Redis | Redis，用于登录会话、权限缓存、验证码和部分业务缓存 |
+| Redis | Redis，用于登录会话、权限缓存、验证码和部分业务缓存     |
 
-## 快速开始
-
-### 1. 初始化数据库
+### 2. 初始化数据库
 
 选中 `leaf.system.vue` 数据库并导入 `db/mysql/leaf.system.vue.sql`。
 
 脚本包含 17 张 `sys_*` 系统表以及演示用户、角色、菜单、配置等初始化数据。初始化数据自带演示账号，例如 `system / system`，仅用于本地验证；导入后应修改密码或清理演示账号。初始化配置默认启用了后台登录验证码（`ls-enableBackendLoginValid = 1`）。
 
-### 2. 配置运行环境
+### 3. 配置运行环境
 
 默认激活 `dev` Profile，公共配置位于项目根目录：
 
@@ -138,13 +137,13 @@ leaf-system-master/
 
 如果前后端分开部署并跨域访问，按需将 `leaf.global.cors` 设为 `true`；同源反向代理部署可保持 `false`。
 
-### 3. 构建与启动
+### 4. 构建与启动
 
 也可以直接运行 `leaf.application.LeafApplication`。无论使用 IDE 还是 JAR，都建议将项目根目录作为工作目录，因为 `application.yml`、`application-dev.yml`、上传目录和日志目录都以当前工作目录为基准解析。
 
 如果已将管理端 Vue 构建产物放入根目录的 `resources/`，可以直接访问 `http://localhost:8081/backend/home`。后端已为 `/backend/**` 配置 Vue History 路由回退，直接打开或刷新前端路由时会返回 `resources/index.html`。
 
-## 配置说明
+### 5.配置说明
 
 | 配置键 | 默认值/说明 |
 | --- | --- |
@@ -161,9 +160,11 @@ leaf-system-master/
 | `spring.servlet.multipart.*` | 单文件和请求总大小均为 `-1`，表示不限制，生产环境应配合网关或反向代理限制 |
 | `spring.quartz.job-store-type` | `memory`，Quartz 调度器使用内存 JobStore |
 
-## 认证与权限
+## 六、业务逻辑说明
 
-### 权限校验
+### 1.认证与权限
+
+**权限校验**
 
 - 受保护接口使用 `@LoginToken` 标注；需要细粒度权限时同时指定 `permissionKey`。
 - 拦截器只检查处理器方法上的注解。新增需要登录的接口时必须显式添加 `@LoginToken`，否则该接口不会进入登录校验。
@@ -172,7 +173,7 @@ leaf-system-master/
 - 修改密码、禁用用户等操作会递增 `tokenVersion`，使旧令牌失效。相关说明见 `doc/登录.md`。
 - 未登录时 HTTP 状态码为 `403`，响应体中的 `code` 为字符串 `"401"`；已登录但缺少权限时同样返回 HTTP `403`。
 
-## Vue History 路由回退配置说明
+### 2.Vue History 路由回退配置说明
 
 **背景**
 
@@ -209,12 +210,12 @@ public void addViewControllers(ViewControllerRegistry registry) {
 | `/backend/**` | forward → `/index.html` | 匹配所有子路由，覆盖刷新场景 |
 | `/index`      | forward → `/index.html` | 兼容显式访问入口页           |
 
-## 部署说明
+## 七、部署说明
 
 - 开发配置文件包含示例数据库、Redis、邮箱和 AES/RSA 密钥，必须全部替换为独立的生产凭据。
 - Quartz 使用内存 JobStore，任务定义和执行日志保存在 MySQL；多实例部署前应评估任务重复执行与调度一致性问题。
 
-### Linux启动脚本
+### 1.Linux启动脚本
 
 **1.给脚本添加权限**
 
@@ -234,7 +235,35 @@ chmod +x start.sh stop.sh
 ./stop.sh
 ```
 
-### 可能存在问题
+### 2.Nginx 客户端 IP 透传配置
+
+**核心原则**
+
+反向代理必须**覆盖写入** `X-Forwarded-For`，不能用追加模式。否则客户端自带的伪造头会被保留并传给后端。
+
+**配置示例**
+
+```nginx
+server {
+    listen 80;
+    server_name example.com;
+
+    location / {
+        proxy_pass http://backend;
+
+        # 关键：用 $remote_addr 覆盖，不是 $proxy_add_x_forwarded_for
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Real-IP $remote_addr;
+
+        # 其他常用透传头
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header X-Forwarded-Port $server_port;
+    }
+}
+```
+
+### 3.可能存在问题
 
 **1.生产环境没有安装fontconfig字体包或字体配置文件损坏**
 
