@@ -88,6 +88,11 @@ public class SysMenuDTO extends SysMenu {
      */
     private String newSort;
 
+    /**
+     * 是否修改父级菜单
+     */
+    private Boolean isUpdateParent;
+
     // ========== 分页/排序属性 ==========
     /**
      * 页号

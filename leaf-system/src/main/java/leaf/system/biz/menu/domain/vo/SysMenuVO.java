@@ -20,7 +20,9 @@ import java.util.List;
 @NoArgsConstructor
 public class SysMenuVO extends SysMenu {
     public SysMenuVO(SysMenuPO po) {
-        BeanUtils.copyProperties(po, this);
+        if (po != null) {
+            BeanUtils.copyProperties(po, this);
+        }
     }
 
     /**

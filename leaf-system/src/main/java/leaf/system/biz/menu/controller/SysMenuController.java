@@ -111,8 +111,10 @@ public class SysMenuController {
      */
     @PostMapping("/sort")
     @LoginToken(permissionKey = "lspk:ls:menu:sort")
-    public ApiResponse sort(@RequestBody SysMenuDTO dto) {
-        return service.sort(dto);
+    public ApiResponse sort(
+            @RequestParam("isUpdateParent") Boolean isUpdateParent,
+            @RequestBody SysMenuDTO dto) {
+        return service.sort(isUpdateParent, dto);
     }
 
     /**

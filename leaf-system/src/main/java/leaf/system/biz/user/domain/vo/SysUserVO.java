@@ -22,7 +22,9 @@ import java.util.List;
 @NoArgsConstructor
 public class SysUserVO extends SysUser {
     public SysUserVO(SysUserPO po) {
-        BeanUtils.copyProperties(po, this);
+        if (po != null) {
+            BeanUtils.copyProperties(po, this);
+        }
     }
 
     /**

@@ -320,7 +320,7 @@ public class SysMenuService {
             failStrategy = DistributedLockEnum.FailStrategy.RETURN
     )
     @Transactional(rollbackFor = Exception.class)
-    public ApiResponse sort(SysMenuDTO dto) {
+    public ApiResponse sort(boolean isUpdateParent, SysMenuDTO dto) {
         synchronized (this) {
             if(StringUtils.isEmpty(dto.getId())) {
                 return ApiResponse.error(ResponseMessage.ID_EMPTY);
@@ -378,7 +378,7 @@ public class SysMenuService {
                     new SysMenuPO(),
                     new LambdaUpdateWrapper<SysMenuPO>()
                             .set(SysMenuPO::getSort, dto.getNewSort())
-                            .set(StringUtils.isNotBlank(dto.getParentMenuId()), SysMenuPO::getParentMenuId, dto.getParentMenuId())
+                            .set(isUpdateParent, SysMenuPO::getParentMenuId, dto.getParentMenuId())
                             .eq(SysMenuPO::getId, dto.getId())
             );
             return ApiResponse.success();

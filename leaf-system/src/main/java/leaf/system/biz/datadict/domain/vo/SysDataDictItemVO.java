@@ -18,6 +18,8 @@ import org.springframework.beans.BeanUtils;
 @NoArgsConstructor
 public class SysDataDictItemVO extends SysDataDictItem {
     public SysDataDictItemVO(SysDataDictItemPO po) {
-        BeanUtils.copyProperties(po, this);
+        if (po != null) {
+            BeanUtils.copyProperties(po, this);
+        }
     }
 }

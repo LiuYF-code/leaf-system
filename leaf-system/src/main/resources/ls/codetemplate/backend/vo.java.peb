@@ -25,7 +25,9 @@ import java.time.LocalTime;
 @NoArgsConstructor
 public class {$ classNameBigHump $}VO extends {$ classNameBigHump $} {
     public {$ classNameBigHump $}VO({$ classNameBigHump $}PO po) {
-        BeanUtils.copyProperties(po, this);
+        if (po != null) {
+            BeanUtils.copyProperties(po, this);
+        }
     }
 {# 遍历 LocalDate LocalDateTime LocalTime #}
 {% for item in columnInfoList %}

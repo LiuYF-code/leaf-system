@@ -18,6 +18,8 @@ import org.springframework.beans.BeanUtils;
 @NoArgsConstructor
 public class SysRoleVO extends SysRole {
     public SysRoleVO(SysRolePO po) {
-        BeanUtils.copyProperties(po, this);
+        if (po != null) {
+            BeanUtils.copyProperties(po, this);
+        }
     }
 }

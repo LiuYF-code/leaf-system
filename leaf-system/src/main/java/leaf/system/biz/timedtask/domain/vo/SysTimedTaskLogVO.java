@@ -8,9 +8,7 @@ import lombok.Getter;
 import lombok.Setter;
 import org.springframework.beans.BeanUtils;
 
-import java.time.LocalDate;
 import java.time.LocalDateTime;
-import java.time.LocalTime;
 
 /**
  * 系统-定时任务日志模块 VO
@@ -23,7 +21,9 @@ import java.time.LocalTime;
 @NoArgsConstructor
 public class SysTimedTaskLogVO extends SysTimedTaskLog {
     public SysTimedTaskLogVO(SysTimedTaskLogPO po) {
-        BeanUtils.copyProperties(po, this);
+        if (po != null) {
+            BeanUtils.copyProperties(po, this);
+        }
     }
 
     /**

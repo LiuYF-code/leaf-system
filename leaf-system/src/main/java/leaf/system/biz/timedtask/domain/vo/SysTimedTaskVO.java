@@ -18,7 +18,9 @@ import org.springframework.beans.BeanUtils;
 @NoArgsConstructor
 public class SysTimedTaskVO extends SysTimedTask {
     public SysTimedTaskVO(SysTimedTaskPO po) {
-        BeanUtils.copyProperties(po, this);
+        if (po != null) {
+            BeanUtils.copyProperties(po, this);
+        }
     }
 
     /**

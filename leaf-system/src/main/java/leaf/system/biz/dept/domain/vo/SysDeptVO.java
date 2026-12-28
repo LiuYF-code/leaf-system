@@ -8,9 +8,6 @@ import lombok.Getter;
 import lombok.Setter;
 import org.springframework.beans.BeanUtils;
 
-import java.time.LocalDate;
-import java.time.LocalDateTime;
-import java.time.LocalTime;
 import java.util.List;
 
 /**
@@ -24,7 +21,9 @@ import java.util.List;
 @NoArgsConstructor
 public class SysDeptVO extends SysDept {
     public SysDeptVO(SysDeptPO po) {
-        BeanUtils.copyProperties(po, this);
+        if (po != null) {
+            BeanUtils.copyProperties(po, this);
+        }
     }
 
     /**

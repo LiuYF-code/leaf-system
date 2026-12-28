@@ -21,7 +21,9 @@ import java.time.LocalDate;
 @NoArgsConstructor
 public class SysUpdateLogVO extends SysUpdateLog {
     public SysUpdateLogVO(SysUpdateLogPO po) {
-        BeanUtils.copyProperties(po, this);
+        if (po != null) {
+            BeanUtils.copyProperties(po, this);
+        }
     }
 
     /**

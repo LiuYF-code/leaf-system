@@ -18,6 +18,8 @@ import org.springframework.beans.BeanUtils;
 @NoArgsConstructor
 public class SysRoleMenuVO extends SysRoleMenu {
     public SysRoleMenuVO(SysRoleMenuPO po) {
-        BeanUtils.copyProperties(po, this);
+        if (po != null) {
+            BeanUtils.copyProperties(po, this);
+        }
     }
 }

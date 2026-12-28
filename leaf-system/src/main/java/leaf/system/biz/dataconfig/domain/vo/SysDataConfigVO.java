@@ -18,6 +18,8 @@ import org.springframework.beans.BeanUtils;
 @NoArgsConstructor
 public class SysDataConfigVO extends SysDataConfig {
     public SysDataConfigVO(SysDataConfigPO po) {
-        BeanUtils.copyProperties(po, this);
+        if (po != null) {
+            BeanUtils.copyProperties(po, this);
+        }
     }
 }

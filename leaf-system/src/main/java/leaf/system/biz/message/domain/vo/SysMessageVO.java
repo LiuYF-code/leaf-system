@@ -23,7 +23,9 @@ import java.util.Map;
 @NoArgsConstructor
 public class SysMessageVO extends SysMessage {
     public SysMessageVO(SysMessagePO po) {
-        BeanUtils.copyProperties(po, this);
+        if (po != null) {
+            BeanUtils.copyProperties(po, this);
+        }
     }
 
     /**
