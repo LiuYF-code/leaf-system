@@ -11,7 +11,7 @@
  Target Server Version : 80028 (8.0.28)
  File Encoding         : 65001
 
- Date: 27/12/2026 14:38:42
+ Date: 28/12/2026 14:40:32
 */
 
 SET NAMES utf8mb4;
@@ -179,6 +179,27 @@ INSERT INTO `sys_dept` VALUES (9, '2026-12-23 15:02:28', '1', '2026-12-23 15:02:
 INSERT INTO `sys_dept` VALUES (10, '2026-12-23 15:02:49', '1', '2026-12-23 15:02:49', '1', '0', NULL, 3, '/1/3/10/', '测试部', NULL, '0', NULL, NULL);
 
 -- ----------------------------
+-- Table structure for sys_login_info
+-- ----------------------------
+DROP TABLE IF EXISTS `sys_login_info`;
+CREATE TABLE `sys_login_info`  (
+  `id` bigint NOT NULL AUTO_INCREMENT COMMENT 'ID',
+  `user_id` int NOT NULL COMMENT '用户ID',
+  `account` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '账号',
+  `login_time` datetime NULL DEFAULT NULL COMMENT '登录时间',
+  `login_ip` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '登录IP',
+  `login_ip_region` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '登录IP地区',
+  `user_agent` text CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL COMMENT 'user-agent',
+  `result` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '结果',
+  `memo` varchar(500) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '备注',
+  PRIMARY KEY (`id`) USING BTREE
+) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '系统-登录日志表' ROW_FORMAT = Dynamic;
+
+-- ----------------------------
+-- Records of sys_login_info
+-- ----------------------------
+
+-- ----------------------------
 -- Table structure for sys_menu
 -- ----------------------------
 DROP TABLE IF EXISTS `sys_menu`;
@@ -210,81 +231,81 @@ CREATE TABLE `sys_menu`  (
 -- ----------------------------
 -- Records of sys_menu
 -- ----------------------------
-INSERT INTO `sys_menu` VALUES (1, NULL, NULL, '2026-12-25 17:25:21', '1', '0', NULL, NULL, NULL, '首页', 'DashboardOutlined', '/backend/home', '/backend/home/index.vue', NULL, 2, NULL, 1, 1, 74, NULL);
-INSERT INTO `sys_menu` VALUES (2, '2025-10-31 21:26:53', '1', '2026-08-29 11:54:32', '1', '0', NULL, NULL, NULL, '功能权限', '', '', NULL, NULL, 6, NULL, 0, NULL, 1, '');
-INSERT INTO `sys_menu` VALUES (3, NULL, NULL, '2026-11-19 17:56:46', '1', '0', NULL, NULL, NULL, '开发', 'ToolOutlined', '', NULL, NULL, 1, NULL, 1, NULL, 2, NULL);
-INSERT INTO `sys_menu` VALUES (4, NULL, NULL, '2026-11-19 17:56:11', '1', '0', NULL, NULL, NULL, '服务器管理', 'DatabaseOutlined', '', NULL, NULL, 1, NULL, 1, NULL, 3, '');
-INSERT INTO `sys_menu` VALUES (5, NULL, NULL, '2026-12-25 23:50:11', '1', '0', NULL, NULL, NULL, '系统管理', 'SettingOutlined', '', NULL, NULL, 1, NULL, 1, NULL, 8, NULL);
-INSERT INTO `sys_menu` VALUES (6, NULL, NULL, '2026-12-26 17:11:37', '1', '0', NULL, '3', NULL, '开发文档', 'AppstoreOutlined', '/backend/ls/developer/devDoc', '/backend/_ls/developer/devDoc/index.vue', NULL, 2, 'lspk:ls:devDoc:get', 1, 1, 4, NULL);
-INSERT INTO `sys_menu` VALUES (7, NULL, NULL, '2026-05-27 19:43:43', '1', '0', NULL, '5', NULL, '菜单管理', 'BarsOutlined', '', NULL, NULL, 1, NULL, 1, NULL, 41, NULL);
-INSERT INTO `sys_menu` VALUES (8, NULL, NULL, '2026-12-01 17:12:22', '1', '0', NULL, '7', NULL, '菜单列表', '', '/backend/ls/systemManage/menu', '/backend/_ls/systemManage/menu/index.vue', NULL, 2, 'lspk:ls:menu:get', 1, 1, 40, NULL);
-INSERT INTO `sys_menu` VALUES (9, NULL, NULL, '2026-11-29 13:52:45', '1', '0', NULL, '8', '8', '菜单详情', '', '/backend/ls/systemManage/menu/:type/:id', '/backend/_ls/systemManage/menu/edit.vue', NULL, 2, NULL, 0, 0, 39, NULL);
-INSERT INTO `sys_menu` VALUES (10, NULL, NULL, '2026-12-26 14:22:06', '1', '0', NULL, '7', NULL, '菜单树', '', '/backend/ls/systemManage/menu/tree', '/backend/_ls/systemManage/menu/tree.vue', NULL, 2, 'lspk:ls:menu:get', 1, 1, 38, NULL);
-INSERT INTO `sys_menu` VALUES (11, NULL, NULL, '2026-11-25 11:40:00', '1', '0', NULL, '7', NULL, '菜单管理/修改', '', '', NULL, NULL, 6, 'lspk:ls:menu:update', 0, NULL, 37, NULL);
-INSERT INTO `sys_menu` VALUES (12, NULL, NULL, '2026-08-29 12:00:46', '1', '0', NULL, '7', NULL, '菜单管理/添加', '', '', NULL, NULL, 6, 'lspk:ls:menu:add', 0, NULL, 36, NULL);
-INSERT INTO `sys_menu` VALUES (13, NULL, NULL, '2026-08-29 12:00:50', '1', '0', NULL, '7', NULL, '菜单管理/删除', '', '', NULL, NULL, 6, 'lspk:ls:menu:delete', 0, NULL, 35, NULL);
-INSERT INTO `sys_menu` VALUES (14, NULL, NULL, '2026-12-26 14:22:43', '1', '0', NULL, '7', NULL, '菜单管理/排序', '', '', NULL, NULL, 6, 'lspk:ls:menu:sort', 0, NULL, 34, NULL);
-INSERT INTO `sys_menu` VALUES (15, NULL, NULL, '2026-11-25 11:40:16', '1', '0', NULL, '7', NULL, '菜单管理/是否显示', '', '', NULL, NULL, 6, 'lspk:ls:menu:update:isShow', 0, NULL, 33, NULL);
-INSERT INTO `sys_menu` VALUES (16, NULL, NULL, '2026-12-26 14:04:34', '1', '0', NULL, '5', NULL, '角色管理', 'TeamOutlined', '/backend/ls/systemManage/role', '/backend/_ls/systemManage/role/index.vue', NULL, 2, 'lspk:ls:role:get', 1, 1, 58, NULL);
-INSERT INTO `sys_menu` VALUES (17, NULL, NULL, '2026-12-26 13:54:17', '1', '0', NULL, '16', NULL, '角色管理/修改', '', '', NULL, NULL, 6, 'lspk:ls:role:update', 0, NULL, 57, NULL);
-INSERT INTO `sys_menu` VALUES (18, NULL, NULL, '2026-12-26 13:54:24', '1', '0', NULL, '16', NULL, '角色管理/增加', '', '', NULL, NULL, 6, 'lspk:ls:role:add', 0, NULL, 56, NULL);
-INSERT INTO `sys_menu` VALUES (19, NULL, NULL, '2026-12-26 13:54:29', '1', '0', NULL, '16', NULL, '角色管理/删除', '', '', NULL, NULL, 6, 'lspk:ls:role:delete', 0, NULL, 55, NULL);
-INSERT INTO `sys_menu` VALUES (20, NULL, NULL, '2026-12-26 13:54:44', '1', '0', NULL, '16', NULL, '角色管理/配置权限', '', '', NULL, NULL, 6, 'lspk:ls:role:permission', 0, NULL, 54, NULL);
-INSERT INTO `sys_menu` VALUES (21, NULL, NULL, '2026-12-26 13:55:15', '1', '0', NULL, '16', NULL, '角色管理/分配用户', '', '', NULL, NULL, 6, 'lspk:ls:role:addUser', 0, NULL, 53, NULL);
-INSERT INTO `sys_menu` VALUES (22, NULL, NULL, '2026-12-26 13:55:22', '1', '0', NULL, '16', NULL, '角色管理/删除用户', '', '', NULL, NULL, 6, 'lspk:ls:role:deleteUser', 0, NULL, 52, NULL);
-INSERT INTO `sys_menu` VALUES (23, NULL, NULL, '2026-12-22 14:33:03', '1', '0', NULL, '5', NULL, '用户管理', 'user-outlined', '/backend/ls/systemManage/user', '/backend/_ls/systemManage/user/index.vue', NULL, 2, 'lspk:ls:user:get', 1, 1, 73, NULL);
-INSERT INTO `sys_menu` VALUES (24, NULL, NULL, '2026-11-25 11:40:06', '1', '0', NULL, '23', NULL, '用户管理/修改', '', '', NULL, NULL, 6, 'lspk:ls:user:update', 0, NULL, 72, NULL);
-INSERT INTO `sys_menu` VALUES (25, NULL, NULL, '2026-08-29 11:53:25', '1', '0', NULL, '23', NULL, '用户管理/增加', '', '', NULL, NULL, 6, 'lspk:ls:user:add', 0, NULL, 71, NULL);
-INSERT INTO `sys_menu` VALUES (26, NULL, NULL, '2026-08-29 11:53:48', '1', '0', NULL, '23', NULL, '用户管理/删除', '', '', NULL, NULL, 6, 'lspk:ls:user:delete', 0, NULL, 70, NULL);
-INSERT INTO `sys_menu` VALUES (27, NULL, NULL, '2026-11-25 11:39:45', '1', '0', NULL, '23', NULL, '用户管理/是否禁用', '', '', NULL, NULL, 6, 'lspk:ls:user:update:isDisable', 0, NULL, 69, NULL);
-INSERT INTO `sys_menu` VALUES (28, NULL, NULL, '2026-11-26 11:50:19', '1', '0', NULL, '23', NULL, '用户管理/重置密码', '', '', NULL, NULL, 6, 'lspk:ls:user:update:resetPwd', 0, NULL, 68, NULL);
-INSERT INTO `sys_menu` VALUES (29, NULL, NULL, '2026-12-08 17:33:29', '1', '0', NULL, '5', NULL, '系统配置', 'ProfileOutlined', '/backend/ls/systemManage/config', '/backend/_ls/systemManage/config/index.vue', NULL, 2, 'lspk:ls:config:get', 1, 1, 47, NULL);
-INSERT INTO `sys_menu` VALUES (30, NULL, NULL, '2026-11-29 13:52:26', '1', '0', NULL, '29', NULL, '系统配置详情', '', '/backend/ls/systemManage/config/:type/:id', '/backend/_ls/systemManage/config/edit.vue', NULL, 2, NULL, 0, 0, 46, NULL);
-INSERT INTO `sys_menu` VALUES (31, NULL, NULL, '2026-11-28 17:07:28', '1', '0', NULL, '29', NULL, '系统配置管理/修改', '', '', NULL, NULL, 6, 'lspk:ls:config:update', 0, NULL, 45, NULL);
-INSERT INTO `sys_menu` VALUES (32, NULL, NULL, '2026-11-28 17:07:25', '1', '0', NULL, '29', NULL, '系统配置管理/增加', '', '', NULL, NULL, 6, 'lspk:ls:config:add', 0, NULL, 44, NULL);
-INSERT INTO `sys_menu` VALUES (33, NULL, NULL, '2026-11-28 17:07:21', '1', '0', NULL, '29', NULL, '系统配置管理/删除', '', '', NULL, NULL, 6, 'lspk:ls:config:delete', 0, NULL, 43, NULL);
-INSERT INTO `sys_menu` VALUES (34, NULL, NULL, '2026-11-28 17:07:11', '1', '0', NULL, '29', NULL, '保存系统配置', NULL, NULL, NULL, NULL, 6, 'lspk:ls:config:save', 0, NULL, 42, NULL);
-INSERT INTO `sys_menu` VALUES (35, NULL, NULL, '2026-12-08 17:33:48', '1', '0', NULL, '4', NULL, '系统日志', 'FileSearchOutlined', '/backend/_ls/serverManage/log', '/backend/_ls/serverManage/log/index.vue', NULL, 5, 'lspk:ls:log:get', 1, NULL, 13, NULL);
-INSERT INTO `sys_menu` VALUES (36, NULL, NULL, '2026-12-26 17:05:19', '1', '0', NULL, '35', NULL, '日志/重命名', '', '', NULL, NULL, 6, 'lspk:ls:log:rename', 0, NULL, 12, NULL);
-INSERT INTO `sys_menu` VALUES (37, NULL, NULL, '2026-12-26 17:05:23', '1', '0', NULL, '35', NULL, '日志/删除', '', '', NULL, NULL, 6, 'lspk:ls:log:delete', 0, NULL, 11, NULL);
-INSERT INTO `sys_menu` VALUES (38, NULL, NULL, '2026-12-26 17:06:42', '1', '0', NULL, '4', NULL, '服务器监控', 'AlertOutlined', '/backend/ls/serverManage/server', '/backend/_ls/serverManage/server/index.vue', NULL, 2, 'lspk:ls:server:get', 1, 1, 10, NULL);
-INSERT INTO `sys_menu` VALUES (39, NULL, NULL, '2026-12-26 17:07:28', '1', '0', NULL, '4', NULL, '缓存监控', 'VideoCameraOutlined', '/backend/_ls/serverManage/cache', '/backend/_ls/serverManage/cache/index.vue', NULL, 2, 'lspk:ls:cache:get', 1, 1, 9, NULL);
-INSERT INTO `sys_menu` VALUES (40, NULL, NULL, '2026-12-26 17:08:06', '1', '0', NULL, '3', NULL, '代码生成', 'CodeOutlined', '/backend/ls/developer/codeGeneration', '/backend/_ls/developer/codeGeneration/index.vue', NULL, 2, 'lspk:ls:codeGeneration:get', 1, 1, 7, NULL);
-INSERT INTO `sys_menu` VALUES (41, NULL, NULL, '2026-12-26 17:08:14', '1', '0', NULL, '40', NULL, '代码生成详情', '', '/backend/ls/developer/codeGeneration/:tableName', '/backend/_ls/developer/codeGeneration/edit.vue', NULL, 2, 'lspk:ls:codeGeneration:get', 0, 0, 6, NULL);
-INSERT INTO `sys_menu` VALUES (42, NULL, NULL, '2026-12-26 17:08:20', '1', '0', NULL, '40', NULL, '代码生成/生成', '', '', '', NULL, 6, 'lspk:ls:codeGeneration:gen', 0, NULL, 5, NULL);
-INSERT INTO `sys_menu` VALUES (43, NULL, NULL, '2026-12-26 14:42:18', '1', '0', NULL, '5', NULL, '定时任务', 'ApiOutlined', '/backend/ls/systemManage/timedTask', '/backend/_ls/systemManage/timedTask/index.vue', NULL, 2, 'lspk:ls:timedTask:get', 1, 1, 24, '');
-INSERT INTO `sys_menu` VALUES (44, NULL, NULL, '2026-12-26 14:39:02', '1', '0', NULL, '43', NULL, '定时任务/编辑', '', '', NULL, NULL, 6, 'lspk:ls:timedTask:update', 0, NULL, 23, '');
-INSERT INTO `sys_menu` VALUES (45, NULL, NULL, '2026-12-26 14:39:08', '1', '0', NULL, '43', NULL, '定时任务/增加', '', '', NULL, NULL, 6, 'lspk:ls:timedTask:add', 0, NULL, 22, NULL);
-INSERT INTO `sys_menu` VALUES (46, NULL, NULL, '2026-12-26 14:39:14', '1', '0', NULL, '43', NULL, '定时任务/删除', '', '', NULL, NULL, 6, 'lspk:ls:timedTask:delete', 0, NULL, 21, NULL);
-INSERT INTO `sys_menu` VALUES (47, NULL, NULL, '2026-12-26 14:39:24', '1', '0', NULL, '43', NULL, '定时任务/执行', '', '', NULL, NULL, 6, 'lspk:ls:timedTask:exec', 0, NULL, 20, NULL);
-INSERT INTO `sys_menu` VALUES (48, NULL, NULL, '2026-12-26 14:46:34', '1', '0', NULL, '43', NULL, '执行日志', '', '/backend/ls/systemManage/timedTaskLog/:id', '/backend/_ls/systemManage/timedTaskLog/index.vue', NULL, 2, 'lspk:ls:timedTask:log:get', 0, NULL, 19, '');
-INSERT INTO `sys_menu` VALUES (49, '2025-10-04 14:17:28', '1', '2026-12-26 14:39:40', '1', '0', NULL, '48', NULL, '执行日志/删除', '', '', NULL, NULL, 6, 'lspk:ls:timedTask:log:delete', 0, NULL, 18, '');
-INSERT INTO `sys_menu` VALUES (50, NULL, NULL, '2026-12-26 14:29:45', '1', '0', NULL, '5', NULL, '数据字典', 'BookOutlined', '/backend/ls/systemManage/dataDict', '/backend/_ls/systemManage/dataDict/index.vue', NULL, 2, 'lspk:ls:dataDict:get', 1, 1, 32, NULL);
-INSERT INTO `sys_menu` VALUES (51, NULL, NULL, '2026-12-26 14:29:53', '1', '0', NULL, '50', NULL, '数据字典管理/修改', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:update', 0, NULL, 31, NULL);
-INSERT INTO `sys_menu` VALUES (52, NULL, NULL, '2026-12-26 14:29:59', '1', '0', NULL, '50', NULL, '数据字典管理/增加', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:add', 0, NULL, 30, NULL);
-INSERT INTO `sys_menu` VALUES (53, NULL, NULL, '2026-12-26 14:30:05', '1', '0', NULL, '50', NULL, '数据字典管理/删除', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:delete', 0, NULL, 29, NULL);
-INSERT INTO `sys_menu` VALUES (54, NULL, NULL, '2026-12-26 14:30:50', '1', '0', NULL, '50', NULL, '数据字典管理/数据字典项', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:item:get', 0, NULL, 28, NULL);
-INSERT INTO `sys_menu` VALUES (55, NULL, NULL, '2026-12-26 14:30:41', '1', '0', NULL, '54', NULL, '数据字典管理/数据字典项/修改', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:item:update', 0, NULL, 27, NULL);
-INSERT INTO `sys_menu` VALUES (56, NULL, NULL, '2026-12-26 14:30:46', '1', '0', NULL, '54', NULL, '数据字典管理/数据字典项/增加', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:item:add', 0, NULL, 26, NULL);
-INSERT INTO `sys_menu` VALUES (57, NULL, NULL, '2026-12-26 14:30:58', '1', '0', NULL, '54', NULL, '数据字典管理/数据字典项/删除', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:item:delete', 0, NULL, 25, NULL);
-INSERT INTO `sys_menu` VALUES (58, NULL, NULL, '2026-12-26 14:09:19', '1', '0', NULL, '5', NULL, '系统消息', 'BellOutlined', '/backend/ls/systemManage/message', '/backend/_ls/systemManage/message/index.vue', NULL, 2, 'lspk:ls:message:get', 1, 1, 51, NULL);
-INSERT INTO `sys_menu` VALUES (59, NULL, NULL, '2026-12-26 14:09:32', '1', '0', NULL, '58', NULL, '系统消息/发布', NULL, NULL, NULL, NULL, 6, 'lspk:ls:message:add', 0, NULL, 50, NULL);
-INSERT INTO `sys_menu` VALUES (60, '2026-01-18 13:10:53', '1', '2026-12-26 14:09:37', '1', '0', NULL, '58', NULL, '系统消息/修改', NULL, '', '', NULL, 6, 'lspk:ls:message:update', 0, NULL, 49, '');
-INSERT INTO `sys_menu` VALUES (61, '2026-08-29 13:35:22', '1', '2026-12-26 14:09:43', '1', '0', NULL, '58', NULL, '系统消息/删除', NULL, '', '', NULL, 6, 'lspk:ls:message:delete', 0, NULL, 48, NULL);
-INSERT INTO `sys_menu` VALUES (62, '2026-12-21 19:35:23', '1', '2026-12-26 13:41:24', '1', '0', NULL, '5', NULL, '部门管理', 'ApartmentOutlined', '/backend/ls/systemManage/dept', '/backend/_ls/systemManage/dept/index.vue', NULL, 2, 'lspk:ls:dept:get', 1, 1, 62, NULL);
-INSERT INTO `sys_menu` VALUES (63, '2026-12-21 19:35:23', '1', '2026-12-26 13:41:30', '1', '0', NULL, '62', NULL, '部门管理/修改', NULL, '', '', NULL, 6, 'lspk:ls:dept:update', 0, NULL, 61, NULL);
-INSERT INTO `sys_menu` VALUES (64, '2026-12-21 19:35:23', '1', '2026-12-26 13:41:35', '1', '0', NULL, '62', NULL, '部门管理/增加', NULL, '', '', NULL, 6, 'lspk:ls:dept:add', 0, NULL, 60, NULL);
-INSERT INTO `sys_menu` VALUES (65, '2026-12-21 19:35:23', '1', '2026-12-26 13:41:40', '1', '0', NULL, '62', NULL, '部门管理/删除', NULL, '', '', NULL, 6, 'lspk:ls:dept:delete', 0, NULL, 59, NULL);
-INSERT INTO `sys_menu` VALUES (66, '2026-12-21 19:35:23', '1', '2026-12-26 13:36:24', '1', '0', NULL, '5', NULL, '岗位管理', 'IdcardOutlined', '/backend/ls/systemManage/post', '/backend/_ls/systemManage/post/index.vue', NULL, 2, 'lspk:ls:post:get', 1, 1, 67, NULL);
-INSERT INTO `sys_menu` VALUES (67, '2026-12-21 19:35:23', '1', '2026-12-26 13:36:57', '1', '0', NULL, '66', NULL, '岗位管理/修改', NULL, '', '', NULL, 6, 'lspk:ls:post:update', 0, NULL, 66, NULL);
-INSERT INTO `sys_menu` VALUES (68, '2026-12-21 19:35:23', '1', '2026-12-26 13:37:03', '1', '0', NULL, '66', NULL, '岗位管理/增加', NULL, '', '', NULL, 6, 'lspk:ls:post:add', 0, NULL, 65, NULL);
-INSERT INTO `sys_menu` VALUES (69, '2026-12-21 19:35:23', '1', '2026-12-26 13:37:13', '1', '0', NULL, '66', NULL, '岗位管理/删除', NULL, '', '', NULL, 6, 'lspk:ls:post:delete', 0, NULL, 64, NULL);
-INSERT INTO `sys_menu` VALUES (70, '2026-12-21 19:35:23', '1', '2026-12-26 13:37:20', '1', '0', NULL, '66', NULL, '岗位管理/排序', NULL, '', '', NULL, 6, 'lspk:ls:post:sort', 0, NULL, 63, NULL);
-INSERT INTO `sys_menu` VALUES (71, '2026-12-26 19:35:23', '1', '2026-12-26 16:56:20', '1', '0', NULL, '5', NULL, '更新日志', 'IdcardOutlined', '/backend/ls/systemManage/updateLog', '/backend/_ls/systemManage/updateLog/index.vue', NULL, 2, 'lspk:ls:updateLog:get', 1, 1, 17, NULL);
-INSERT INTO `sys_menu` VALUES (72, '2026-12-26 19:35:23', '1', '2026-12-26 16:56:29', '1', '0', NULL, '71', NULL, '更新日志/修改', NULL, '', '', NULL, 6, 'lspk:ls:updateLog:update', 0, NULL, 16, NULL);
-INSERT INTO `sys_menu` VALUES (73, '2026-12-26 19:35:23', '1', '2026-12-26 16:56:58', '1', '0', NULL, '71', NULL, '更新日志/增加', NULL, '', '', NULL, 6, 'lspk:ls:updateLog:add', 0, NULL, 15, NULL);
-INSERT INTO `sys_menu` VALUES (74, '2026-12-26 19:35:23', '1', '2026-12-26 16:57:06', '1', '0', NULL, '71', NULL, '更新日志/删除', NULL, '', '', NULL, 6, 'lspk:ls:updateLog:delete', 0, NULL, 14, NULL);
-INSERT INTO `sys_menu` VALUES (75, '2026-12-27 14:36:20', '1', '2026-12-27 14:37:11', '1', '0', NULL, '2', NULL, '修改个人信息', NULL, NULL, NULL, NULL, 6, 'lspk:ls:function:updatePersonalInfo', 1, NULL, 75, NULL);
+INSERT INTO `sys_menu` VALUES (1, NULL, NULL, '2026-12-28 14:34:45', '1', '0', NULL, NULL, NULL, '首页', 'DashboardOutlined', '/backend/home', '/backend/home/index.vue', NULL, 2, NULL, 1, 1, 75, NULL);
+INSERT INTO `sys_menu` VALUES (2, '2025-10-31 21:26:53', '1', '2026-08-29 11:54:32', '1', '0', NULL, NULL, NULL, '功能权限', '', '', NULL, NULL, 6, NULL, 0, NULL, 2, '');
+INSERT INTO `sys_menu` VALUES (3, NULL, NULL, '2026-11-19 17:56:46', '1', '0', NULL, NULL, NULL, '开发', 'ToolOutlined', '', NULL, NULL, 1, NULL, 1, NULL, 3, NULL);
+INSERT INTO `sys_menu` VALUES (4, NULL, NULL, '2026-11-19 17:56:11', '1', '0', NULL, NULL, NULL, '服务器管理', 'DatabaseOutlined', '', NULL, NULL, 1, NULL, 1, NULL, 4, '');
+INSERT INTO `sys_menu` VALUES (5, NULL, NULL, '2026-12-25 23:50:11', '1', '0', NULL, NULL, NULL, '系统管理', 'SettingOutlined', '', NULL, NULL, 1, NULL, 1, NULL, 9, NULL);
+INSERT INTO `sys_menu` VALUES (6, NULL, NULL, '2026-12-26 17:11:37', '1', '0', NULL, '3', NULL, '开发文档', 'AppstoreOutlined', '/backend/ls/developer/devDoc', '/backend/_ls/developer/devDoc/index.vue', NULL, 2, 'lspk:ls:devDoc:get', 1, 1, 5, NULL);
+INSERT INTO `sys_menu` VALUES (7, NULL, NULL, '2026-05-27 19:43:43', '1', '0', NULL, '5', NULL, '菜单管理', 'BarsOutlined', '', NULL, NULL, 1, NULL, 1, NULL, 42, NULL);
+INSERT INTO `sys_menu` VALUES (8, NULL, NULL, '2026-12-01 17:12:22', '1', '0', NULL, '7', NULL, '菜单列表', '', '/backend/ls/systemManage/menu', '/backend/_ls/systemManage/menu/index.vue', NULL, 2, 'lspk:ls:menu:get', 1, 1, 41, NULL);
+INSERT INTO `sys_menu` VALUES (9, NULL, NULL, '2026-11-29 13:52:45', '1', '0', NULL, '8', '8', '菜单详情', '', '/backend/ls/systemManage/menu/:type/:id', '/backend/_ls/systemManage/menu/edit.vue', NULL, 2, NULL, 0, 0, 40, NULL);
+INSERT INTO `sys_menu` VALUES (10, NULL, NULL, '2026-12-26 14:22:06', '1', '0', NULL, '7', NULL, '菜单树', '', '/backend/ls/systemManage/menu/tree', '/backend/_ls/systemManage/menu/tree.vue', NULL, 2, 'lspk:ls:menu:get', 1, 1, 39, NULL);
+INSERT INTO `sys_menu` VALUES (11, NULL, NULL, '2026-11-25 11:40:00', '1', '0', NULL, '7', NULL, '菜单管理/修改', '', '', NULL, NULL, 6, 'lspk:ls:menu:update', 0, NULL, 38, NULL);
+INSERT INTO `sys_menu` VALUES (12, NULL, NULL, '2026-08-29 12:00:46', '1', '0', NULL, '7', NULL, '菜单管理/添加', '', '', NULL, NULL, 6, 'lspk:ls:menu:add', 0, NULL, 37, NULL);
+INSERT INTO `sys_menu` VALUES (13, NULL, NULL, '2026-08-29 12:00:50', '1', '0', NULL, '7', NULL, '菜单管理/删除', '', '', NULL, NULL, 6, 'lspk:ls:menu:delete', 0, NULL, 36, NULL);
+INSERT INTO `sys_menu` VALUES (14, NULL, NULL, '2026-12-26 14:22:43', '1', '0', NULL, '7', NULL, '菜单管理/排序', '', '', NULL, NULL, 6, 'lspk:ls:menu:sort', 0, NULL, 35, NULL);
+INSERT INTO `sys_menu` VALUES (15, NULL, NULL, '2026-11-25 11:40:16', '1', '0', NULL, '7', NULL, '菜单管理/是否显示', '', '', NULL, NULL, 6, 'lspk:ls:menu:update:isShow', 0, NULL, 34, NULL);
+INSERT INTO `sys_menu` VALUES (16, NULL, NULL, '2026-12-26 14:04:34', '1', '0', NULL, '5', NULL, '角色管理', 'TeamOutlined', '/backend/ls/systemManage/role', '/backend/_ls/systemManage/role/index.vue', NULL, 2, 'lspk:ls:role:get', 1, 1, 59, NULL);
+INSERT INTO `sys_menu` VALUES (17, NULL, NULL, '2026-12-26 13:54:17', '1', '0', NULL, '16', NULL, '角色管理/修改', '', '', NULL, NULL, 6, 'lspk:ls:role:update', 0, NULL, 58, NULL);
+INSERT INTO `sys_menu` VALUES (18, NULL, NULL, '2026-12-26 13:54:24', '1', '0', NULL, '16', NULL, '角色管理/增加', '', '', NULL, NULL, 6, 'lspk:ls:role:add', 0, NULL, 57, NULL);
+INSERT INTO `sys_menu` VALUES (19, NULL, NULL, '2026-12-26 13:54:29', '1', '0', NULL, '16', NULL, '角色管理/删除', '', '', NULL, NULL, 6, 'lspk:ls:role:delete', 0, NULL, 56, NULL);
+INSERT INTO `sys_menu` VALUES (20, NULL, NULL, '2026-12-26 13:54:44', '1', '0', NULL, '16', NULL, '角色管理/配置权限', '', '', NULL, NULL, 6, 'lspk:ls:role:permission', 0, NULL, 55, NULL);
+INSERT INTO `sys_menu` VALUES (21, NULL, NULL, '2026-12-26 13:55:15', '1', '0', NULL, '16', NULL, '角色管理/分配用户', '', '', NULL, NULL, 6, 'lspk:ls:role:addUser', 0, NULL, 54, NULL);
+INSERT INTO `sys_menu` VALUES (22, NULL, NULL, '2026-12-26 13:55:22', '1', '0', NULL, '16', NULL, '角色管理/删除用户', '', '', NULL, NULL, 6, 'lspk:ls:role:deleteUser', 0, NULL, 53, NULL);
+INSERT INTO `sys_menu` VALUES (23, NULL, NULL, '2026-12-22 14:33:03', '1', '0', NULL, '5', NULL, '用户管理', 'user-outlined', '/backend/ls/systemManage/user', '/backend/_ls/systemManage/user/index.vue', NULL, 2, 'lspk:ls:user:get', 1, 1, 74, NULL);
+INSERT INTO `sys_menu` VALUES (24, NULL, NULL, '2026-11-25 11:40:06', '1', '0', NULL, '23', NULL, '用户管理/修改', '', '', NULL, NULL, 6, 'lspk:ls:user:update', 0, NULL, 73, NULL);
+INSERT INTO `sys_menu` VALUES (25, NULL, NULL, '2026-08-29 11:53:25', '1', '0', NULL, '23', NULL, '用户管理/增加', '', '', NULL, NULL, 6, 'lspk:ls:user:add', 0, NULL, 72, NULL);
+INSERT INTO `sys_menu` VALUES (26, NULL, NULL, '2026-08-29 11:53:48', '1', '0', NULL, '23', NULL, '用户管理/删除', '', '', NULL, NULL, 6, 'lspk:ls:user:delete', 0, NULL, 71, NULL);
+INSERT INTO `sys_menu` VALUES (27, NULL, NULL, '2026-11-25 11:39:45', '1', '0', NULL, '23', NULL, '用户管理/是否禁用', '', '', NULL, NULL, 6, 'lspk:ls:user:update:isDisable', 0, NULL, 70, NULL);
+INSERT INTO `sys_menu` VALUES (28, NULL, NULL, '2026-11-26 11:50:19', '1', '0', NULL, '23', NULL, '用户管理/重置密码', '', '', NULL, NULL, 6, 'lspk:ls:user:update:resetPwd', 0, NULL, 69, NULL);
+INSERT INTO `sys_menu` VALUES (29, NULL, NULL, '2026-12-08 17:33:29', '1', '0', NULL, '5', NULL, '系统配置', 'ProfileOutlined', '/backend/ls/systemManage/config', '/backend/_ls/systemManage/config/index.vue', NULL, 2, 'lspk:ls:config:get', 1, 1, 48, NULL);
+INSERT INTO `sys_menu` VALUES (30, NULL, NULL, '2026-11-29 13:52:26', '1', '0', NULL, '29', NULL, '系统配置详情', '', '/backend/ls/systemManage/config/:type/:id', '/backend/_ls/systemManage/config/edit.vue', NULL, 2, NULL, 0, 0, 47, NULL);
+INSERT INTO `sys_menu` VALUES (31, NULL, NULL, '2026-11-28 17:07:28', '1', '0', NULL, '29', NULL, '系统配置管理/修改', '', '', NULL, NULL, 6, 'lspk:ls:config:update', 0, NULL, 46, NULL);
+INSERT INTO `sys_menu` VALUES (32, NULL, NULL, '2026-11-28 17:07:25', '1', '0', NULL, '29', NULL, '系统配置管理/增加', '', '', NULL, NULL, 6, 'lspk:ls:config:add', 0, NULL, 45, NULL);
+INSERT INTO `sys_menu` VALUES (33, NULL, NULL, '2026-11-28 17:07:21', '1', '0', NULL, '29', NULL, '系统配置管理/删除', '', '', NULL, NULL, 6, 'lspk:ls:config:delete', 0, NULL, 44, NULL);
+INSERT INTO `sys_menu` VALUES (34, NULL, NULL, '2026-11-28 17:07:11', '1', '0', NULL, '29', NULL, '保存系统配置', NULL, NULL, NULL, NULL, 6, 'lspk:ls:config:save', 0, NULL, 43, NULL);
+INSERT INTO `sys_menu` VALUES (35, NULL, NULL, '2026-12-28 14:38:34', '1', '0', NULL, '5', NULL, '系统日志', 'FileSearchOutlined', '/backend/_ls/systemManage/log', '/backend/_ls/systemManage/log/index.vue', NULL, 5, 'lspk:ls:log:get', 1, NULL, 18, NULL);
+INSERT INTO `sys_menu` VALUES (36, NULL, NULL, '2026-12-28 14:26:00', '1', '0', NULL, '35', NULL, '日志/重命名', '', '', NULL, NULL, 6, 'lspk:ls:log:rename', 0, NULL, 17, NULL);
+INSERT INTO `sys_menu` VALUES (37, NULL, NULL, '2026-12-28 14:26:05', '1', '0', NULL, '35', NULL, '日志/删除', '', '', NULL, NULL, 6, 'lspk:ls:log:delete', 0, NULL, 16, NULL);
+INSERT INTO `sys_menu` VALUES (38, NULL, NULL, '2026-12-26 17:06:42', '1', '0', NULL, '4', NULL, '服务器监控', 'AlertOutlined', '/backend/ls/serverManage/server', '/backend/_ls/serverManage/server/index.vue', NULL, 2, 'lspk:ls:server:get', 1, 1, 11, NULL);
+INSERT INTO `sys_menu` VALUES (39, NULL, NULL, '2026-12-26 17:07:28', '1', '0', NULL, '4', NULL, '缓存监控', 'VideoCameraOutlined', '/backend/_ls/serverManage/cache', '/backend/_ls/serverManage/cache/index.vue', NULL, 2, 'lspk:ls:cache:get', 1, 1, 10, NULL);
+INSERT INTO `sys_menu` VALUES (40, NULL, NULL, '2026-12-26 17:08:06', '1', '0', NULL, '3', NULL, '代码生成', 'CodeOutlined', '/backend/ls/developer/codeGeneration', '/backend/_ls/developer/codeGeneration/index.vue', NULL, 2, 'lspk:ls:codeGeneration:get', 1, 1, 8, NULL);
+INSERT INTO `sys_menu` VALUES (41, NULL, NULL, '2026-12-26 17:08:14', '1', '0', NULL, '40', NULL, '代码生成详情', '', '/backend/ls/developer/codeGeneration/:tableName', '/backend/_ls/developer/codeGeneration/edit.vue', NULL, 2, 'lspk:ls:codeGeneration:get', 0, 0, 7, NULL);
+INSERT INTO `sys_menu` VALUES (42, NULL, NULL, '2026-12-26 17:08:20', '1', '0', NULL, '40', NULL, '代码生成/生成', '', '', '', NULL, 6, 'lspk:ls:codeGeneration:gen', 0, NULL, 6, NULL);
+INSERT INTO `sys_menu` VALUES (43, NULL, NULL, '2026-12-26 14:42:18', '1', '0', NULL, '5', NULL, '定时任务', 'ApiOutlined', '/backend/ls/systemManage/timedTask', '/backend/_ls/systemManage/timedTask/index.vue', NULL, 2, 'lspk:ls:timedTask:get', 1, 1, 25, '');
+INSERT INTO `sys_menu` VALUES (44, NULL, NULL, '2026-12-26 14:39:02', '1', '0', NULL, '43', NULL, '定时任务/编辑', '', '', NULL, NULL, 6, 'lspk:ls:timedTask:update', 0, NULL, 24, '');
+INSERT INTO `sys_menu` VALUES (45, NULL, NULL, '2026-12-26 14:39:08', '1', '0', NULL, '43', NULL, '定时任务/增加', '', '', NULL, NULL, 6, 'lspk:ls:timedTask:add', 0, NULL, 23, NULL);
+INSERT INTO `sys_menu` VALUES (46, NULL, NULL, '2026-12-26 14:39:14', '1', '0', NULL, '43', NULL, '定时任务/删除', '', '', NULL, NULL, 6, 'lspk:ls:timedTask:delete', 0, NULL, 22, NULL);
+INSERT INTO `sys_menu` VALUES (47, NULL, NULL, '2026-12-26 14:39:24', '1', '0', NULL, '43', NULL, '定时任务/执行', '', '', NULL, NULL, 6, 'lspk:ls:timedTask:exec', 0, NULL, 21, NULL);
+INSERT INTO `sys_menu` VALUES (48, NULL, NULL, '2026-12-26 14:46:34', '1', '0', NULL, '43', NULL, '执行日志', '', '/backend/ls/systemManage/timedTaskLog/:id', '/backend/_ls/systemManage/timedTaskLog/index.vue', NULL, 2, 'lspk:ls:timedTask:log:get', 0, NULL, 20, '');
+INSERT INTO `sys_menu` VALUES (49, '2025-10-04 14:17:28', '1', '2026-12-26 14:39:40', '1', '0', NULL, '48', NULL, '执行日志/删除', '', '', NULL, NULL, 6, 'lspk:ls:timedTask:log:delete', 0, NULL, 19, '');
+INSERT INTO `sys_menu` VALUES (50, NULL, NULL, '2026-12-26 14:29:45', '1', '0', NULL, '5', NULL, '数据字典', 'BookOutlined', '/backend/ls/systemManage/dataDict', '/backend/_ls/systemManage/dataDict/index.vue', NULL, 2, 'lspk:ls:dataDict:get', 1, 1, 33, NULL);
+INSERT INTO `sys_menu` VALUES (51, NULL, NULL, '2026-12-26 14:29:53', '1', '0', NULL, '50', NULL, '数据字典管理/修改', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:update', 0, NULL, 32, NULL);
+INSERT INTO `sys_menu` VALUES (52, NULL, NULL, '2026-12-26 14:29:59', '1', '0', NULL, '50', NULL, '数据字典管理/增加', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:add', 0, NULL, 31, NULL);
+INSERT INTO `sys_menu` VALUES (53, NULL, NULL, '2026-12-26 14:30:05', '1', '0', NULL, '50', NULL, '数据字典管理/删除', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:delete', 0, NULL, 30, NULL);
+INSERT INTO `sys_menu` VALUES (54, NULL, NULL, '2026-12-26 14:30:50', '1', '0', NULL, '50', NULL, '数据字典管理/数据字典项', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:item:get', 0, NULL, 29, NULL);
+INSERT INTO `sys_menu` VALUES (55, NULL, NULL, '2026-12-26 14:30:41', '1', '0', NULL, '54', NULL, '数据字典管理/数据字典项/修改', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:item:update', 0, NULL, 28, NULL);
+INSERT INTO `sys_menu` VALUES (56, NULL, NULL, '2026-12-26 14:30:46', '1', '0', NULL, '54', NULL, '数据字典管理/数据字典项/增加', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:item:add', 0, NULL, 27, NULL);
+INSERT INTO `sys_menu` VALUES (57, NULL, NULL, '2026-12-26 14:30:58', '1', '0', NULL, '54', NULL, '数据字典管理/数据字典项/删除', '', '', NULL, NULL, 6, 'lspk:ls:dataDict:item:delete', 0, NULL, 26, NULL);
+INSERT INTO `sys_menu` VALUES (58, NULL, NULL, '2026-12-26 14:09:19', '1', '0', NULL, '5', NULL, '系统消息', 'BellOutlined', '/backend/ls/systemManage/message', '/backend/_ls/systemManage/message/index.vue', NULL, 2, 'lspk:ls:message:get', 1, 1, 52, NULL);
+INSERT INTO `sys_menu` VALUES (59, NULL, NULL, '2026-12-26 14:09:32', '1', '0', NULL, '58', NULL, '系统消息/发布', NULL, NULL, NULL, NULL, 6, 'lspk:ls:message:add', 0, NULL, 51, NULL);
+INSERT INTO `sys_menu` VALUES (60, '2026-01-18 13:10:53', '1', '2026-12-26 14:09:37', '1', '0', NULL, '58', NULL, '系统消息/修改', NULL, '', '', NULL, 6, 'lspk:ls:message:update', 0, NULL, 50, '');
+INSERT INTO `sys_menu` VALUES (61, '2026-08-29 13:35:22', '1', '2026-12-26 14:09:43', '1', '0', NULL, '58', NULL, '系统消息/删除', NULL, '', '', NULL, 6, 'lspk:ls:message:delete', 0, NULL, 49, NULL);
+INSERT INTO `sys_menu` VALUES (62, '2026-12-21 19:35:23', '1', '2026-12-26 13:41:24', '1', '0', NULL, '5', NULL, '部门管理', 'ApartmentOutlined', '/backend/ls/systemManage/dept', '/backend/_ls/systemManage/dept/index.vue', NULL, 2, 'lspk:ls:dept:get', 1, 1, 63, NULL);
+INSERT INTO `sys_menu` VALUES (63, '2026-12-21 19:35:23', '1', '2026-12-26 13:41:30', '1', '0', NULL, '62', NULL, '部门管理/修改', NULL, '', '', NULL, 6, 'lspk:ls:dept:update', 0, NULL, 62, NULL);
+INSERT INTO `sys_menu` VALUES (64, '2026-12-21 19:35:23', '1', '2026-12-26 13:41:35', '1', '0', NULL, '62', NULL, '部门管理/增加', NULL, '', '', NULL, 6, 'lspk:ls:dept:add', 0, NULL, 61, NULL);
+INSERT INTO `sys_menu` VALUES (65, '2026-12-21 19:35:23', '1', '2026-12-26 13:41:40', '1', '0', NULL, '62', NULL, '部门管理/删除', NULL, '', '', NULL, 6, 'lspk:ls:dept:delete', 0, NULL, 60, NULL);
+INSERT INTO `sys_menu` VALUES (66, '2026-12-21 19:35:23', '1', '2026-12-26 13:36:24', '1', '0', NULL, '5', NULL, '岗位管理', 'IdcardOutlined', '/backend/ls/systemManage/post', '/backend/_ls/systemManage/post/index.vue', NULL, 2, 'lspk:ls:post:get', 1, 1, 68, NULL);
+INSERT INTO `sys_menu` VALUES (67, '2026-12-21 19:35:23', '1', '2026-12-26 13:36:57', '1', '0', NULL, '66', NULL, '岗位管理/修改', NULL, '', '', NULL, 6, 'lspk:ls:post:update', 0, NULL, 67, NULL);
+INSERT INTO `sys_menu` VALUES (68, '2026-12-21 19:35:23', '1', '2026-12-26 13:37:03', '1', '0', NULL, '66', NULL, '岗位管理/增加', NULL, '', '', NULL, 6, 'lspk:ls:post:add', 0, NULL, 66, NULL);
+INSERT INTO `sys_menu` VALUES (69, '2026-12-21 19:35:23', '1', '2026-12-26 13:37:13', '1', '0', NULL, '66', NULL, '岗位管理/删除', NULL, '', '', NULL, 6, 'lspk:ls:post:delete', 0, NULL, 65, NULL);
+INSERT INTO `sys_menu` VALUES (70, '2026-12-21 19:35:23', '1', '2026-12-26 13:37:20', '1', '0', NULL, '66', NULL, '岗位管理/排序', NULL, '', '', NULL, 6, 'lspk:ls:post:sort', 0, NULL, 64, NULL);
+INSERT INTO `sys_menu` VALUES (71, '2026-12-26 19:35:23', '1', '2026-12-26 16:56:20', '1', '0', NULL, '5', NULL, '更新日志', 'IdcardOutlined', '/backend/ls/systemManage/updateLog', '/backend/_ls/systemManage/updateLog/index.vue', NULL, 2, 'lspk:ls:updateLog:get', 1, 1, 15, NULL);
+INSERT INTO `sys_menu` VALUES (72, '2026-12-26 19:35:23', '1', '2026-12-26 16:56:29', '1', '0', NULL, '71', NULL, '更新日志/修改', NULL, '', '', NULL, 6, 'lspk:ls:updateLog:update', 0, NULL, 14, NULL);
+INSERT INTO `sys_menu` VALUES (73, '2026-12-26 19:35:23', '1', '2026-12-26 16:56:58', '1', '0', NULL, '71', NULL, '更新日志/增加', NULL, '', '', NULL, 6, 'lspk:ls:updateLog:add', 0, NULL, 13, NULL);
+INSERT INTO `sys_menu` VALUES (74, '2026-12-26 19:35:23', '1', '2026-12-26 16:57:06', '1', '0', NULL, '71', NULL, '更新日志/删除', NULL, '', '', NULL, 6, 'lspk:ls:updateLog:delete', 0, NULL, 12, NULL);
+INSERT INTO `sys_menu` VALUES (75, '2026-12-27 14:36:20', '1', '2026-12-27 14:51:11', '1', '0', NULL, '2', NULL, '修改个人信息', NULL, NULL, NULL, NULL, 6, 'lspk:ls:function:updatePersonalInfo', 1, NULL, 1, NULL);
 
 -- ----------------------------
 -- Table structure for sys_message
