@@ -1,0 +1,3525 @@
+[ - 2026-12-27 00:00:20.302]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 00:00:20.308]
+Commencing graceful shutdown. Waiting for active requests to complete
+
+[ - 2026-12-27 00:00:20.318]
+Graceful shutdown complete
+
+[ - 2026-12-27 00:00:20.321]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 00:00:20.321]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 00:00:20.322]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 00:00:20.322]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 00:00:20.336]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 00:00:20.342]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 00:00:20.369]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 00:00:20.374]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 00:00:20.402]
+HikariCP - Shutdown completed.
+
+[ - 2026-12-27 00:00:28.446]
+HV000001: Hibernate Validator 8.0.2.Final
+
+[ - 2026-12-27 00:00:28.523]
+Starting LeafApplication using Java 21.0.7 with PID 21932 (D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master\application\target\classes started by Redmi in D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master)
+
+[ - 2026-12-27 00:00:28.524]
+The following 1 profile is active: "dev"
+
+[ - 2026-12-27 00:00:30.676]
+Multiple Spring Data modules found, entering strict repository configuration mode
+
+[ - 2026-12-27 00:00:30.680]
+Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+
+[ - 2026-12-27 00:00:30.729]
+Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+
+[ - 2026-12-27 00:00:32.343]
+Tomcat initialized with port 8081 (http)
+
+[ - 2026-12-27 00:00:32.378]
+Initializing ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 00:00:32.382]
+Starting service [Tomcat]
+
+[ - 2026-12-27 00:00:32.382]
+Starting Servlet engine: [Apache Tomcat/10.1.42]
+
+[ - 2026-12-27 00:00:32.456]
+Initializing Spring embedded WebApplicationContext
+
+[ - 2026-12-27 00:00:32.457]
+Root WebApplicationContext: initialization completed in 3870 ms
+
+[ - 2026-12-27 00:00:32.785]
+Redisson 4.8.0
+
+[ - 2026-12-27 00:00:33.558]
+1 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 00:00:33.676]
+24 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 00:00:34.499]
+class leaf.system.biz.role.domain.po.SysRoleMenuPO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 00:00:34.564]
+class leaf.system.biz.user.domain.po.SysUserRolePO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 00:00:35.294]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 00:00:35.305]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 00:00:35.306]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 00:00:35.307]
+RAMJobStore initialized.
+
+[ - 2026-12-27 00:00:35.307]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 00:00:35.307]
+Quartz scheduler 'DefaultQuartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 00:00:35.307]
+Quartz scheduler version: 2.5.0
+
+[app - 2026-12-27 00:00:35.439]
+【系统配置-init】 主类检测：leaf.application.LeafApplication
+
+[ - 2026-12-27 00:00:35.441]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 00:00:35.529]
+HikariCP - Starting...
+
+[ - 2026-12-27 00:00:35.933]
+HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@3b663112
+
+[ - 2026-12-27 00:00:35.937]
+HikariCP - Start completed.
+
+[app - 2026-12-27 00:00:36.061]
+【系统-定时任务-初始化】 初始化定时任务
+
+[ - 2026-12-27 00:00:36.159]
+Adding welcome page: URL [file:resources/index.html]
+
+[app - 2026-12-27 00:00:36.173]
+【web配置-跨源资源共享配置】系统未开启全局跨域
+
+[ - 2026-12-27 00:00:37.061]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 00:00:37.063]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 00:00:37.063]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 00:00:37.063]
+RAMJobStore initialized.
+
+[ - 2026-12-27 00:00:37.063]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 00:00:37.063]
+Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 00:00:37.063]
+Quartz scheduler version: 2.5.0
+
+[ - 2026-12-27 00:00:37.063]
+JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@3a5c6009
+
+[ - 2026-12-27 00:00:37.130]
+Starting ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 00:00:37.143]
+Tomcat started on port 8081 (http) with context path '/'
+
+[ - 2026-12-27 00:00:37.145]
+Starting Quartz Scheduler now
+
+[ - 2026-12-27 00:00:37.146]
+Scheduler quartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 00:00:37.154]
+Started LeafApplication in 9.32 seconds (process running for 10.739)
+
+[app - 2026-12-27 00:00:37.167]
+【系统启动类】 系统启动成功
+
+[ - 2026-12-27 00:00:57.858]
+Initializing Spring DispatcherServlet 'dispatcherServlet'
+
+[ - 2026-12-27 00:00:57.860]
+Initializing Servlet 'dispatcherServlet'
+
+[ - 2026-12-27 00:00:57.865]
+Completed initialization in 4 ms
+
+[ - 2026-12-27 01:03:40.092]
+HV000001: Hibernate Validator 8.0.2.Final
+
+[ - 2026-12-27 01:03:40.282]
+Starting LeafApplication v1.0 using Java 17.0.15 with PID 23172 (D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master\application-1.0.jar started by Redmi in D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master)
+
+[ - 2026-12-27 01:03:40.284]
+The following 1 profile is active: "dev"
+
+[ - 2026-12-27 01:03:42.044]
+Multiple Spring Data modules found, entering strict repository configuration mode
+
+[ - 2026-12-27 01:03:42.049]
+Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+
+[ - 2026-12-27 01:03:42.104]
+Finished Spring Data repository scanning in 23 ms. Found 0 Redis repository interfaces.
+
+[ - 2026-12-27 01:03:47.450]
+Tomcat initialized with port 8081 (http)
+
+[ - 2026-12-27 01:03:47.538]
+Initializing ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 01:03:47.549]
+Starting service [Tomcat]
+
+[ - 2026-12-27 01:03:47.551]
+Starting Servlet engine: [Apache Tomcat/10.1.42]
+
+[ - 2026-12-27 01:03:47.719]
+Initializing Spring embedded WebApplicationContext
+
+[ - 2026-12-27 01:03:47.721]
+Root WebApplicationContext: initialization completed in 7352 ms
+
+[ - 2026-12-27 01:03:48.602]
+Redisson 4.8.0
+
+[ - 2026-12-27 01:03:51.121]
+1 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 01:03:51.524]
+24 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 01:03:53.639]
+class leaf.system.biz.role.domain.po.SysRoleMenuPO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 01:03:53.783]
+class leaf.system.biz.user.domain.po.SysUserRolePO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 01:03:56.903]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 01:03:56.940]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 01:03:56.943]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 01:03:56.947]
+RAMJobStore initialized.
+
+[ - 2026-12-27 01:03:56.948]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 01:03:56.950]
+Quartz scheduler 'DefaultQuartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 01:03:56.951]
+Quartz scheduler version: 2.5.0
+
+[app - 2026-12-27 01:03:57.468]
+【系统配置-init】 主类检测：leaf.application.LeafApplication
+
+[ - 2026-12-27 01:03:57.478]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 01:03:57.824]
+HikariCP - Starting...
+
+[ - 2026-12-27 01:03:58.995]
+HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@5edaa572
+
+[ - 2026-12-27 01:03:59.002]
+HikariCP - Start completed.
+
+[app - 2026-12-27 01:03:59.346]
+【系统-定时任务-初始化】 初始化定时任务
+
+[ - 2026-12-27 01:03:59.884]
+Adding welcome page: URL [file:resources/index.html]
+
+[app - 2026-12-27 01:03:59.969]
+【web配置-跨源资源共享配置】系统未开启全局跨域
+
+[ - 2026-12-27 01:04:02.702]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 01:04:02.706]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 01:04:02.707]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 01:04:02.707]
+RAMJobStore initialized.
+
+[ - 2026-12-27 01:04:02.708]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 01:04:02.708]
+Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 01:04:02.708]
+Quartz scheduler version: 2.5.0
+
+[ - 2026-12-27 01:04:02.709]
+JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@4924ad09
+
+[ - 2026-12-27 01:04:02.836]
+Starting ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 01:04:02.880]
+Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+
+[ - 2026-12-27 01:04:02.881]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 01:04:02.882]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 01:04:02.882]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 01:04:02.885]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 01:04:02.913]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 01:04:02.916]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 01:04:02.918]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 01:04:02.925]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 01:04:02.953]
+HikariCP - Shutdown completed.
+
+[ - 2026-12-27 01:04:03.039]
+
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+
+[ - 2026-12-27 01:04:03.095]
+
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+
+[ - 2026-12-27 01:29:02.141]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 01:29:02.143]
+Commencing graceful shutdown. Waiting for active requests to complete
+
+[ - 2026-12-27 01:29:02.149]
+Graceful shutdown complete
+
+[ - 2026-12-27 01:29:02.153]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 01:29:02.153]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 01:29:02.153]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 01:29:02.153]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 01:29:02.174]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 01:29:02.174]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 01:29:02.174]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 01:29:02.175]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 01:29:02.178]
+HikariCP - Shutdown completed.
+
+[ - 2026-12-27 11:22:37.103]
+HV000001: Hibernate Validator 8.0.2.Final
+
+[ - 2026-12-27 11:22:37.169]
+Starting LeafApplication using Java 21.0.7 with PID 18100 (D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master\application\target\classes started by Redmi in D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master)
+
+[ - 2026-12-27 11:22:37.170]
+The following 1 profile is active: "dev"
+
+[ - 2026-12-27 11:22:42.161]
+Multiple Spring Data modules found, entering strict repository configuration mode
+
+[ - 2026-12-27 11:22:42.165]
+Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+
+[ - 2026-12-27 11:22:42.212]
+Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+
+[ - 2026-12-27 11:22:45.183]
+Tomcat initialized with port 8081 (http)
+
+[ - 2026-12-27 11:22:45.255]
+Initializing ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 11:22:45.259]
+Starting service [Tomcat]
+
+[ - 2026-12-27 11:22:45.260]
+Starting Servlet engine: [Apache Tomcat/10.1.42]
+
+[ - 2026-12-27 11:22:45.436]
+Initializing Spring embedded WebApplicationContext
+
+[ - 2026-12-27 11:22:45.438]
+Root WebApplicationContext: initialization completed in 8223 ms
+
+[ - 2026-12-27 11:22:46.756]
+Redisson 4.8.0
+
+[ - 2026-12-27 11:22:47.371]
+1 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 11:22:47.514]
+24 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 11:22:48.907]
+class leaf.system.biz.role.domain.po.SysRoleMenuPO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 11:22:49.013]
+class leaf.system.biz.user.domain.po.SysUserRolePO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 11:22:49.666]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 11:22:49.675]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 11:22:49.675]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 11:22:49.676]
+RAMJobStore initialized.
+
+[ - 2026-12-27 11:22:49.676]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 11:22:49.676]
+Quartz scheduler 'DefaultQuartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 11:22:49.676]
+Quartz scheduler version: 2.5.0
+
+[app - 2026-12-27 11:22:49.787]
+【系统配置-init】 主类检测：leaf.application.LeafApplication
+
+[ - 2026-12-27 11:22:49.789]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 11:22:49.854]
+HikariCP - Starting...
+
+[ - 2026-12-27 11:22:50.360]
+HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@6e96f3cd
+
+[ - 2026-12-27 11:22:50.363]
+HikariCP - Start completed.
+
+[app - 2026-12-27 11:22:50.507]
+【系统-定时任务-初始化】 初始化定时任务
+
+[ - 2026-12-27 11:22:50.652]
+Adding welcome page: URL [file:resources/index.html]
+
+[app - 2026-12-27 11:22:50.671]
+【web配置-跨源资源共享配置】系统未开启全局跨域
+
+[ - 2026-12-27 11:22:51.704]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 11:22:51.707]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 11:22:51.708]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 11:22:51.708]
+RAMJobStore initialized.
+
+[ - 2026-12-27 11:22:51.709]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 11:22:51.711]
+Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 11:22:51.711]
+Quartz scheduler version: 2.5.0
+
+[ - 2026-12-27 11:22:51.711]
+JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@38d9c9c4
+
+[ - 2026-12-27 11:22:51.817]
+Starting ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 11:22:51.835]
+Tomcat started on port 8081 (http) with context path '/'
+
+[ - 2026-12-27 11:22:51.840]
+Starting Quartz Scheduler now
+
+[ - 2026-12-27 11:22:51.841]
+Scheduler quartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 11:22:51.861]
+Started LeafApplication in 15.12 seconds (process running for 16.085)
+
+[app - 2026-12-27 11:22:51.884]
+【系统启动类】 系统启动成功
+
+[ - 2026-12-27 11:31:47.355]
+Initializing Spring DispatcherServlet 'dispatcherServlet'
+
+[ - 2026-12-27 11:31:47.356]
+Initializing Servlet 'dispatcherServlet'
+
+[ - 2026-12-27 11:31:47.358]
+Completed initialization in 2 ms
+
+[ - 2026-12-27 12:21:43.702]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 12:21:43.707]
+Commencing graceful shutdown. Waiting for active requests to complete
+
+[ - 2026-12-27 12:21:43.716]
+Graceful shutdown complete
+
+[ - 2026-12-27 12:21:43.722]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 12:21:43.722]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 12:21:43.722]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 12:21:43.723]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 12:21:43.764]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 12:21:43.764]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 12:21:43.764]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 12:21:43.768]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 12:21:43.773]
+HikariCP - Shutdown completed.
+
+[ - 2026-12-27 12:21:49.196]
+HV000001: Hibernate Validator 8.0.2.Final
+
+[ - 2026-12-27 12:21:49.262]
+Starting LeafApplication using Java 21.0.7 with PID 12672 (D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master\application\target\classes started by Redmi in D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master)
+
+[ - 2026-12-27 12:21:49.264]
+The following 1 profile is active: "dev"
+
+[ - 2026-12-27 12:21:50.286]
+Multiple Spring Data modules found, entering strict repository configuration mode
+
+[ - 2026-12-27 12:21:50.288]
+Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+
+[ - 2026-12-27 12:21:50.314]
+Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+
+[ - 2026-12-27 12:21:51.488]
+Tomcat initialized with port 8081 (http)
+
+[ - 2026-12-27 12:21:51.505]
+Initializing ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 12:21:51.507]
+Starting service [Tomcat]
+
+[ - 2026-12-27 12:21:51.507]
+Starting Servlet engine: [Apache Tomcat/10.1.42]
+
+[ - 2026-12-27 12:21:51.562]
+Initializing Spring embedded WebApplicationContext
+
+[ - 2026-12-27 12:21:51.563]
+Root WebApplicationContext: initialization completed in 2253 ms
+
+[ - 2026-12-27 12:21:51.771]
+Redisson 4.8.0
+
+[ - 2026-12-27 12:21:52.165]
+1 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 12:21:52.254]
+24 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 12:21:52.778]
+class leaf.system.biz.role.domain.po.SysRoleMenuPO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 12:21:52.828]
+class leaf.system.biz.user.domain.po.SysUserRolePO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 12:21:53.267]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 12:21:53.276]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 12:21:53.276]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 12:21:53.277]
+RAMJobStore initialized.
+
+[ - 2026-12-27 12:21:53.277]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 12:21:53.277]
+Quartz scheduler 'DefaultQuartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 12:21:53.277]
+Quartz scheduler version: 2.5.0
+
+[app - 2026-12-27 12:21:53.395]
+【系统配置-init】 主类检测：leaf.application.LeafApplication
+
+[ - 2026-12-27 12:21:53.397]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 12:21:53.494]
+HikariCP - Starting...
+
+[ - 2026-12-27 12:21:53.992]
+HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@5bc40f5d
+
+[ - 2026-12-27 12:21:53.994]
+HikariCP - Start completed.
+
+[app - 2026-12-27 12:21:54.086]
+【系统-定时任务-初始化】 初始化定时任务
+
+[ - 2026-12-27 12:21:54.150]
+Adding welcome page: URL [file:resources/index.html]
+
+[app - 2026-12-27 12:21:54.162]
+【web配置-跨源资源共享配置】系统未开启全局跨域
+
+[ - 2026-12-27 12:21:54.804]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 12:21:54.805]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 12:21:54.805]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 12:21:54.805]
+RAMJobStore initialized.
+
+[ - 2026-12-27 12:21:54.805]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 12:21:54.805]
+Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 12:21:54.805]
+Quartz scheduler version: 2.5.0
+
+[ - 2026-12-27 12:21:54.805]
+JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@5cfde2a4
+
+[ - 2026-12-27 12:21:54.860]
+Starting ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 12:21:54.874]
+Tomcat started on port 8081 (http) with context path '/'
+
+[ - 2026-12-27 12:21:54.877]
+Starting Quartz Scheduler now
+
+[ - 2026-12-27 12:21:54.877]
+Scheduler quartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 12:21:54.886]
+Started LeafApplication in 6.169 seconds (process running for 7.054)
+
+[app - 2026-12-27 12:21:54.899]
+【系统启动类】 系统启动成功
+
+[ - 2026-12-27 12:30:37.811]
+Initializing Spring DispatcherServlet 'dispatcherServlet'
+
+[ - 2026-12-27 12:30:37.811]
+Initializing Servlet 'dispatcherServlet'
+
+[ - 2026-12-27 12:30:37.813]
+Completed initialization in 2 ms
+
+[ - 2026-12-27 12:30:38.189]
+Failure in @ExceptionHandler leaf.system.config.GlobalExceptionConfig#handleException(Exception)
+
+java.lang.RuntimeException: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.config.GlobalExceptionConfig.handleException(GlobalExceptionConfig.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:471)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:73)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:182)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1359)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1161)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1104)
+	... 39 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	... 39 common frames omitted
+Caused by: java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 43 common frames omitted
+[ - 2026-12-27 12:30:38.193]
+Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil] with root cause
+
+java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[ - 2026-12-27 12:30:38.301]
+Failure in @ExceptionHandler leaf.system.config.GlobalExceptionConfig#handleException(Exception)
+
+java.lang.RuntimeException: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.config.GlobalExceptionConfig.handleException(GlobalExceptionConfig.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:471)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:73)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:182)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1359)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1161)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1104)
+	... 39 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	... 39 common frames omitted
+Caused by: java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	... 43 common frames omitted
+[ - 2026-12-27 12:30:38.302]
+Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil] with root cause
+
+java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[ - 2026-12-27 12:30:38.368]
+Failure in @ExceptionHandler leaf.system.config.GlobalExceptionConfig#handleException(Exception)
+
+java.lang.RuntimeException: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.config.GlobalExceptionConfig.handleException(GlobalExceptionConfig.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:471)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:73)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:182)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1359)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1161)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1104)
+	... 39 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	... 39 common frames omitted
+Caused by: java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	... 43 common frames omitted
+[ - 2026-12-27 12:30:38.369]
+Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil] with root cause
+
+java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[ - 2026-12-27 12:30:38.513]
+Failure in @ExceptionHandler leaf.system.config.GlobalExceptionConfig#handleException(Exception)
+
+java.lang.RuntimeException: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.config.GlobalExceptionConfig.handleException(GlobalExceptionConfig.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:471)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:73)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:182)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1359)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1161)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1104)
+	... 39 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	... 39 common frames omitted
+Caused by: java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	... 43 common frames omitted
+[ - 2026-12-27 12:30:38.513]
+Failure in @ExceptionHandler leaf.system.config.GlobalExceptionConfig#handleException(Exception)
+
+java.lang.RuntimeException: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.config.GlobalExceptionConfig.handleException(GlobalExceptionConfig.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:471)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:73)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:182)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1359)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1161)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1104)
+	... 39 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	... 39 common frames omitted
+Caused by: java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	... 43 common frames omitted
+[ - 2026-12-27 12:30:38.513]
+Failure in @ExceptionHandler leaf.system.config.GlobalExceptionConfig#handleException(Exception)
+
+java.lang.RuntimeException: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.config.GlobalExceptionConfig.handleException(GlobalExceptionConfig.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:471)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:73)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:182)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1359)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1161)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1104)
+	... 39 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	... 39 common frames omitted
+Caused by: java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	... 43 common frames omitted
+[ - 2026-12-27 12:30:38.513]
+Failure in @ExceptionHandler leaf.system.config.GlobalExceptionConfig#handleException(Exception)
+
+java.lang.RuntimeException: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.config.GlobalExceptionConfig.handleException(GlobalExceptionConfig.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:471)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:73)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:182)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1359)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1161)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1104)
+	... 39 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	... 39 common frames omitted
+Caused by: java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	... 43 common frames omitted
+[ - 2026-12-27 12:30:38.514]
+Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil] with root cause
+
+java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[ - 2026-12-27 12:30:38.514]
+Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil] with root cause
+
+java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[ - 2026-12-27 12:30:38.514]
+Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil] with root cause
+
+java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[ - 2026-12-27 12:30:38.514]
+Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil] with root cause
+
+java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[ - 2026-12-27 12:30:38.631]
+Failure in @ExceptionHandler leaf.system.config.GlobalExceptionConfig#handleException(Exception)
+
+java.lang.RuntimeException: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.config.GlobalExceptionConfig.handleException(GlobalExceptionConfig.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:471)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:73)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:182)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1359)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1161)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1104)
+	... 39 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	... 39 common frames omitted
+Caused by: java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	... 43 common frames omitted
+[ - 2026-12-27 12:30:38.633]
+Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil] with root cause
+
+java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[ - 2026-12-27 12:30:46.536]
+Failure in @ExceptionHandler leaf.system.config.GlobalExceptionConfig#handleException(Exception)
+
+java.lang.RuntimeException: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.config.GlobalExceptionConfig.handleException(GlobalExceptionConfig.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:471)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:73)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:182)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1359)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1161)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1104)
+	... 39 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	... 39 common frames omitted
+Caused by: java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	... 43 common frames omitted
+[ - 2026-12-27 12:30:46.539]
+Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil] with root cause
+
+java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[ - 2026-12-27 12:30:46.551]
+Failure in @ExceptionHandler leaf.system.config.GlobalExceptionConfig#handleException(Exception)
+
+java.lang.RuntimeException: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.config.GlobalExceptionConfig.handleException(GlobalExceptionConfig.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:471)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:73)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:182)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1359)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1161)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1104)
+	... 39 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	... 39 common frames omitted
+Caused by: java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	... 43 common frames omitted
+[ - 2026-12-27 12:30:46.552]
+Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.NoClassDefFoundError: leaf/system/util/HttpUtil] with root cause
+
+java.lang.ClassNotFoundException: leaf.system.util.HttpUtil
+	at leaf.system.biz.auth.service.SysAuthService.getUserIdByToken(SysAuthService.java:287)
+	at leaf.system.interceptor.ApiGlobalInterceptor.preHandle(ApiGlobalInterceptor.java:34)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1084)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[ - 2026-12-27 12:30:54.755]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 12:30:54.756]
+Commencing graceful shutdown. Waiting for active requests to complete
+
+[ - 2026-12-27 12:30:54.763]
+Graceful shutdown complete
+
+[ - 2026-12-27 12:30:54.765]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 12:30:54.765]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 12:30:54.765]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 12:30:54.765]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 12:30:54.774]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 12:30:54.774]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 12:30:54.774]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 12:30:54.776]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 12:30:54.782]
+HikariCP - Shutdown completed.
+
+[ - 2026-12-27 12:31:09.925]
+HV000001: Hibernate Validator 8.0.2.Final
+
+[ - 2026-12-27 12:31:09.994]
+Starting LeafApplication using Java 21.0.7 with PID 27308 (D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master\application\target\classes started by Redmi in D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master)
+
+[ - 2026-12-27 12:31:09.995]
+The following 1 profile is active: "dev"
+
+[ - 2026-12-27 12:31:12.103]
+Multiple Spring Data modules found, entering strict repository configuration mode
+
+[ - 2026-12-27 12:31:12.105]
+Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+
+[ - 2026-12-27 12:31:12.141]
+Finished Spring Data repository scanning in 17 ms. Found 0 Redis repository interfaces.
+
+[ - 2026-12-27 12:31:13.203]
+Tomcat initialized with port 8081 (http)
+
+[ - 2026-12-27 12:31:13.217]
+Initializing ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 12:31:13.219]
+Starting service [Tomcat]
+
+[ - 2026-12-27 12:31:13.220]
+Starting Servlet engine: [Apache Tomcat/10.1.42]
+
+[ - 2026-12-27 12:31:13.266]
+Initializing Spring embedded WebApplicationContext
+
+[ - 2026-12-27 12:31:13.267]
+Root WebApplicationContext: initialization completed in 3207 ms
+
+[ - 2026-12-27 12:31:13.424]
+Redisson 4.8.0
+
+[ - 2026-12-27 12:31:13.802]
+1 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 12:31:13.879]
+24 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 12:31:14.412]
+class leaf.system.biz.role.domain.po.SysRoleMenuPO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 12:31:14.441]
+class leaf.system.biz.user.domain.po.SysUserRolePO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 12:31:14.815]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 12:31:14.822]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 12:31:14.823]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 12:31:14.823]
+RAMJobStore initialized.
+
+[ - 2026-12-27 12:31:14.824]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 12:31:14.824]
+Quartz scheduler 'DefaultQuartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 12:31:14.824]
+Quartz scheduler version: 2.5.0
+
+[app - 2026-12-27 12:31:14.895]
+【系统配置-init】 主类检测：leaf.application.LeafApplication
+
+[ - 2026-12-27 12:31:14.897]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 12:31:14.948]
+HikariCP - Starting...
+
+[ - 2026-12-27 12:31:15.213]
+HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@782e0844
+
+[ - 2026-12-27 12:31:15.215]
+HikariCP - Start completed.
+
+[app - 2026-12-27 12:31:15.279]
+【系统-定时任务-初始化】 初始化定时任务
+
+[ - 2026-12-27 12:31:15.339]
+Adding welcome page: URL [file:resources/index.html]
+
+[app - 2026-12-27 12:31:15.347]
+【web配置-跨源资源共享配置】系统未开启全局跨域
+
+[ - 2026-12-27 12:31:15.992]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 12:31:15.993]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 12:31:15.993]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 12:31:15.993]
+RAMJobStore initialized.
+
+[ - 2026-12-27 12:31:15.993]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 12:31:15.994]
+Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 12:31:15.994]
+Quartz scheduler version: 2.5.0
+
+[ - 2026-12-27 12:31:15.994]
+JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@640028f2
+
+[ - 2026-12-27 12:31:16.072]
+Starting ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 12:31:16.087]
+Tomcat started on port 8081 (http) with context path '/'
+
+[ - 2026-12-27 12:31:16.092]
+Starting Quartz Scheduler now
+
+[ - 2026-12-27 12:31:16.092]
+Scheduler quartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 12:31:16.102]
+Started LeafApplication in 6.629 seconds (process running for 7.45)
+
+[app - 2026-12-27 12:31:16.119]
+【系统启动类】 系统启动成功
+
+[ - 2026-12-27 12:31:19.347]
+Initializing Spring DispatcherServlet 'dispatcherServlet'
+
+[ - 2026-12-27 12:31:19.347]
+Initializing Servlet 'dispatcherServlet'
+
+[ - 2026-12-27 12:31:19.349]
+Completed initialization in 2 ms
+
+[ - 2026-12-27 12:42:15.010]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 12:42:15.011]
+Commencing graceful shutdown. Waiting for active requests to complete
+
+[ - 2026-12-27 12:42:15.018]
+Graceful shutdown complete
+
+[ - 2026-12-27 12:42:15.020]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 12:42:15.020]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 12:42:15.020]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 12:42:15.020]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 12:42:15.029]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 12:42:15.030]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 12:42:15.030]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 12:42:15.032]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 12:42:15.038]
+HikariCP - Shutdown completed.
+
+[ - 2026-12-27 12:42:20.985]
+HV000001: Hibernate Validator 8.0.2.Final
+
+[ - 2026-12-27 12:42:21.047]
+Starting LeafApplication using Java 21.0.7 with PID 39172 (D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master\application\target\classes started by Redmi in D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master)
+
+[ - 2026-12-27 12:42:21.048]
+The following 1 profile is active: "dev"
+
+[ - 2026-12-27 12:42:21.911]
+Multiple Spring Data modules found, entering strict repository configuration mode
+
+[ - 2026-12-27 12:42:21.914]
+Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+
+[ - 2026-12-27 12:42:21.938]
+Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+
+[ - 2026-12-27 12:42:22.918]
+Tomcat initialized with port 8081 (http)
+
+[ - 2026-12-27 12:42:22.930]
+Initializing ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 12:42:22.932]
+Starting service [Tomcat]
+
+[ - 2026-12-27 12:42:22.932]
+Starting Servlet engine: [Apache Tomcat/10.1.42]
+
+[ - 2026-12-27 12:42:22.978]
+Initializing Spring embedded WebApplicationContext
+
+[ - 2026-12-27 12:42:22.978]
+Root WebApplicationContext: initialization completed in 1882 ms
+
+[ - 2026-12-27 12:42:23.112]
+Redisson 4.8.0
+
+[ - 2026-12-27 12:42:23.503]
+1 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 12:42:23.577]
+24 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 12:42:24.063]
+class leaf.system.biz.role.domain.po.SysRoleMenuPO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 12:42:24.098]
+class leaf.system.biz.user.domain.po.SysUserRolePO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 12:42:24.510]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 12:42:24.519]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 12:42:24.520]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 12:42:24.520]
+RAMJobStore initialized.
+
+[ - 2026-12-27 12:42:24.521]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 12:42:24.521]
+Quartz scheduler 'DefaultQuartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 12:42:24.521]
+Quartz scheduler version: 2.5.0
+
+[app - 2026-12-27 12:42:24.609]
+【系统配置-init】 主类检测：leaf.application.LeafApplication
+
+[ - 2026-12-27 12:42:24.611]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 12:42:24.720]
+HikariCP - Starting...
+
+[ - 2026-12-27 12:42:25.072]
+HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@4cd9ee2c
+
+[ - 2026-12-27 12:42:25.073]
+HikariCP - Start completed.
+
+[app - 2026-12-27 12:42:25.143]
+【系统-定时任务-初始化】 初始化定时任务
+
+[ - 2026-12-27 12:42:25.213]
+Adding welcome page: URL [file:resources/index.html]
+
+[app - 2026-12-27 12:42:25.224]
+【web配置-跨源资源共享配置】系统未开启全局跨域
+
+[ - 2026-12-27 12:42:25.720]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 12:42:25.721]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 12:42:25.722]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 12:42:25.722]
+RAMJobStore initialized.
+
+[ - 2026-12-27 12:42:25.722]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 12:42:25.722]
+Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 12:42:25.722]
+Quartz scheduler version: 2.5.0
+
+[ - 2026-12-27 12:42:25.722]
+JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@2c4e63b3
+
+[ - 2026-12-27 12:42:25.769]
+Starting ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 12:42:25.781]
+Tomcat started on port 8081 (http) with context path '/'
+
+[ - 2026-12-27 12:42:25.785]
+Starting Quartz Scheduler now
+
+[ - 2026-12-27 12:42:25.785]
+Scheduler quartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 12:42:25.793]
+Started LeafApplication in 5.202 seconds (process running for 6.004)
+
+[app - 2026-12-27 12:42:25.806]
+【系统启动类】 系统启动成功
+
+[ - 2026-12-27 12:43:55.684]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 12:43:55.686]
+Commencing graceful shutdown. Waiting for active requests to complete
+
+[ - 2026-12-27 12:43:55.691]
+Graceful shutdown complete
+
+[ - 2026-12-27 12:43:55.693]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 12:43:55.693]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 12:43:55.693]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 12:43:55.693]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 12:43:55.701]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 12:43:55.701]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 12:43:55.702]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 12:43:55.704]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 12:43:55.710]
+HikariCP - Shutdown completed.
+
+[ - 2026-12-27 12:43:59.962]
+HV000001: Hibernate Validator 8.0.2.Final
+
+[ - 2026-12-27 12:44:00.024]
+Starting LeafApplication using Java 21.0.7 with PID 20764 (D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master\application\target\classes started by Redmi in D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master)
+
+[ - 2026-12-27 12:44:00.025]
+The following 1 profile is active: "dev"
+
+[ - 2026-12-27 12:44:01.029]
+Multiple Spring Data modules found, entering strict repository configuration mode
+
+[ - 2026-12-27 12:44:01.033]
+Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+
+[ - 2026-12-27 12:44:01.061]
+Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+
+[ - 2026-12-27 12:44:02.325]
+Tomcat initialized with port 8081 (http)
+
+[ - 2026-12-27 12:44:02.347]
+Initializing ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 12:44:02.349]
+Starting service [Tomcat]
+
+[ - 2026-12-27 12:44:02.350]
+Starting Servlet engine: [Apache Tomcat/10.1.42]
+
+[ - 2026-12-27 12:44:02.418]
+Initializing Spring embedded WebApplicationContext
+
+[ - 2026-12-27 12:44:02.419]
+Root WebApplicationContext: initialization completed in 2342 ms
+
+[ - 2026-12-27 12:44:02.645]
+Redisson 4.8.0
+
+[ - 2026-12-27 12:44:03.226]
+1 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 12:44:03.331]
+24 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 12:44:04.036]
+class leaf.system.biz.role.domain.po.SysRoleMenuPO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 12:44:04.086]
+class leaf.system.biz.user.domain.po.SysUserRolePO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 12:44:04.679]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 12:44:04.692]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 12:44:04.693]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 12:44:04.693]
+RAMJobStore initialized.
+
+[ - 2026-12-27 12:44:04.695]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 12:44:04.695]
+Quartz scheduler 'DefaultQuartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 12:44:04.695]
+Quartz scheduler version: 2.5.0
+
+[app - 2026-12-27 12:44:04.804]
+【系统配置-init】 主类检测：leaf.application.LeafApplication
+
+[ - 2026-12-27 12:44:04.805]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 12:44:04.877]
+HikariCP - Starting...
+
+[ - 2026-12-27 12:44:05.258]
+HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@6b063695
+
+[ - 2026-12-27 12:44:05.261]
+HikariCP - Start completed.
+
+[app - 2026-12-27 12:44:05.352]
+【系统-定时任务-初始化】 初始化定时任务
+
+[ - 2026-12-27 12:44:05.428]
+Adding welcome page: URL [file:resources/index.html]
+
+[app - 2026-12-27 12:44:05.439]
+【web配置-跨源资源共享配置】系统未开启全局跨域
+
+[ - 2026-12-27 12:44:06.037]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 12:44:06.038]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 12:44:06.039]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 12:44:06.039]
+RAMJobStore initialized.
+
+[ - 2026-12-27 12:44:06.039]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 12:44:06.039]
+Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 12:44:06.039]
+Quartz scheduler version: 2.5.0
+
+[ - 2026-12-27 12:44:06.039]
+JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@2c4e63b3
+
+[ - 2026-12-27 12:44:06.115]
+Starting ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 12:44:06.130]
+Tomcat started on port 8081 (http) with context path '/'
+
+[ - 2026-12-27 12:44:06.134]
+Starting Quartz Scheduler now
+
+[ - 2026-12-27 12:44:06.134]
+Scheduler quartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 12:44:06.142]
+Started LeafApplication in 6.62 seconds (process running for 7.414)
+
+[app - 2026-12-27 12:44:06.159]
+【系统启动类】 系统启动成功
+
+[ - 2026-12-27 12:44:07.004]
+Initializing Spring DispatcherServlet 'dispatcherServlet'
+
+[ - 2026-12-27 12:44:07.004]
+Initializing Servlet 'dispatcherServlet'
+
+[ - 2026-12-27 12:44:07.005]
+Completed initialization in 1 ms
+
+[ - 2026-12-27 13:13:28.065]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 13:13:28.066]
+Commencing graceful shutdown. Waiting for active requests to complete
+
+[ - 2026-12-27 13:13:28.071]
+Graceful shutdown complete
+
+[ - 2026-12-27 13:13:28.074]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 13:13:28.074]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 13:13:28.074]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 13:13:28.074]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 13:13:28.082]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 13:13:28.082]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 13:13:28.082]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 13:13:28.084]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 13:13:28.086]
+HikariCP - Shutdown completed.
+
+[ - 2026-12-27 13:13:30.530]
+HV000001: Hibernate Validator 8.0.2.Final
+
+[ - 2026-12-27 13:13:30.585]
+Starting LeafApplication using Java 21.0.7 with PID 22788 (D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master\application\target\classes started by Redmi in D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master)
+
+[ - 2026-12-27 13:13:30.586]
+The following 1 profile is active: "dev"
+
+[ - 2026-12-27 13:13:31.403]
+Multiple Spring Data modules found, entering strict repository configuration mode
+
+[ - 2026-12-27 13:13:31.405]
+Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+
+[ - 2026-12-27 13:13:31.428]
+Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+
+[ - 2026-12-27 13:13:32.380]
+Tomcat initialized with port 8081 (http)
+
+[ - 2026-12-27 13:13:32.392]
+Initializing ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 13:13:32.393]
+Starting service [Tomcat]
+
+[ - 2026-12-27 13:13:32.393]
+Starting Servlet engine: [Apache Tomcat/10.1.42]
+
+[ - 2026-12-27 13:13:32.434]
+Initializing Spring embedded WebApplicationContext
+
+[ - 2026-12-27 13:13:32.434]
+Root WebApplicationContext: initialization completed in 1806 ms
+
+[ - 2026-12-27 13:13:32.578]
+Redisson 4.8.0
+
+[ - 2026-12-27 13:13:32.932]
+1 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 13:13:33.000]
+24 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 13:13:33.679]
+class leaf.system.biz.role.domain.po.SysRoleMenuPO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 13:13:33.727]
+class leaf.system.biz.user.domain.po.SysUserRolePO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 13:13:34.252]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 13:13:34.262]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 13:13:34.263]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 13:13:34.263]
+RAMJobStore initialized.
+
+[ - 2026-12-27 13:13:34.265]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 13:13:34.265]
+Quartz scheduler 'DefaultQuartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 13:13:34.265]
+Quartz scheduler version: 2.5.0
+
+[app - 2026-12-27 13:13:34.366]
+【系统配置-init】 主类检测：leaf.application.LeafApplication
+
+[ - 2026-12-27 13:13:34.367]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 13:13:34.443]
+HikariCP - Starting...
+
+[ - 2026-12-27 13:13:34.844]
+HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@2de82bf8
+
+[ - 2026-12-27 13:13:34.847]
+HikariCP - Start completed.
+
+[app - 2026-12-27 13:13:34.955]
+【系统-定时任务-初始化】 初始化定时任务
+
+[app - 2026-12-27 13:13:35.074]
+【web配置-跨源资源共享配置】系统未开启全局跨域
+
+[ - 2026-12-27 13:13:35.749]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 13:13:35.751]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 13:13:35.751]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 13:13:35.751]
+RAMJobStore initialized.
+
+[ - 2026-12-27 13:13:35.752]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 13:13:35.752]
+Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 13:13:35.752]
+Quartz scheduler version: 2.5.0
+
+[ - 2026-12-27 13:13:35.752]
+JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@62966c9f
+
+[ - 2026-12-27 13:13:35.819]
+Starting ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 13:13:35.833]
+Tomcat started on port 8081 (http) with context path '/'
+
+[ - 2026-12-27 13:13:35.842]
+Starting Quartz Scheduler now
+
+[ - 2026-12-27 13:13:35.842]
+Scheduler quartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 13:13:35.850]
+Started LeafApplication in 5.783 seconds (process running for 6.566)
+
+[app - 2026-12-27 13:13:35.862]
+【系统启动类】 系统启动成功
+
+[ - 2026-12-27 13:13:44.760]
+Initializing Spring DispatcherServlet 'dispatcherServlet'
+
+[ - 2026-12-27 13:13:44.761]
+Initializing Servlet 'dispatcherServlet'
+
+[ - 2026-12-27 13:13:44.763]
+Completed initialization in 2 ms
+
+[ - 2026-12-27 13:27:44.555]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 13:27:44.556]
+Commencing graceful shutdown. Waiting for active requests to complete
+
+[ - 2026-12-27 13:27:44.563]
+Graceful shutdown complete
+
+[ - 2026-12-27 13:27:44.565]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 13:27:44.565]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 13:27:44.565]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 13:27:44.565]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 13:27:44.577]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 13:27:44.577]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 13:27:44.578]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 13:27:44.580]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 13:27:44.585]
+HikariCP - Shutdown completed.
+
+[ - 2026-12-27 13:35:43.868]
+HV000001: Hibernate Validator 8.0.2.Final
+
+[ - 2026-12-27 13:35:43.918]
+Starting LeafApplication using Java 21.0.7 with PID 7612 (D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master\application\target\classes started by Redmi in D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master)
+
+[ - 2026-12-27 13:35:43.919]
+The following 1 profile is active: "dev"
+
+[ - 2026-12-27 13:35:44.720]
+Multiple Spring Data modules found, entering strict repository configuration mode
+
+[ - 2026-12-27 13:35:44.723]
+Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+
+[ - 2026-12-27 13:35:44.749]
+Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+
+[ - 2026-12-27 13:35:45.727]
+Tomcat initialized with port 8081 (http)
+
+[ - 2026-12-27 13:35:45.740]
+Initializing ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 13:35:45.741]
+Starting service [Tomcat]
+
+[ - 2026-12-27 13:35:45.742]
+Starting Servlet engine: [Apache Tomcat/10.1.42]
+
+[ - 2026-12-27 13:35:45.780]
+Initializing Spring embedded WebApplicationContext
+
+[ - 2026-12-27 13:35:45.781]
+Root WebApplicationContext: initialization completed in 1827 ms
+
+[ - 2026-12-27 13:35:45.908]
+Redisson 4.8.0
+
+[ - 2026-12-27 13:35:46.251]
+1 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 13:35:46.331]
+24 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 13:35:46.818]
+class leaf.system.biz.role.domain.po.SysRoleMenuPO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 13:35:46.845]
+class leaf.system.biz.user.domain.po.SysUserRolePO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 13:35:47.233]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 13:35:47.244]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 13:35:47.244]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 13:35:47.244]
+RAMJobStore initialized.
+
+[ - 2026-12-27 13:35:47.245]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 13:35:47.245]
+Quartz scheduler 'DefaultQuartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 13:35:47.245]
+Quartz scheduler version: 2.5.0
+
+[app - 2026-12-27 13:35:47.323]
+【系统配置-init】 主类检测：leaf.application.LeafApplication
+
+[ - 2026-12-27 13:35:47.325]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 13:35:47.388]
+HikariCP - Starting...
+
+[ - 2026-12-27 13:35:47.661]
+HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@47f416d0
+
+[ - 2026-12-27 13:35:47.663]
+HikariCP - Start completed.
+
+[app - 2026-12-27 13:35:47.744]
+【系统-定时任务-初始化】 初始化定时任务
+
+[ - 2026-12-27 13:35:47.812]
+Adding welcome page: URL [file:resources/index.html]
+
+[app - 2026-12-27 13:35:47.825]
+【web配置-跨源资源共享配置】系统未开启全局跨域
+
+[ - 2026-12-27 13:35:48.283]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 13:35:48.285]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 13:35:48.285]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 13:35:48.285]
+RAMJobStore initialized.
+
+[ - 2026-12-27 13:35:48.285]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 13:35:48.285]
+Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 13:35:48.285]
+Quartz scheduler version: 2.5.0
+
+[ - 2026-12-27 13:35:48.285]
+JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@7be3a837
+
+[ - 2026-12-27 13:35:48.333]
+Starting ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 13:35:48.343]
+Tomcat started on port 8081 (http) with context path '/'
+
+[ - 2026-12-27 13:35:48.345]
+Starting Quartz Scheduler now
+
+[ - 2026-12-27 13:35:48.346]
+Scheduler quartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 13:35:48.352]
+Started LeafApplication in 4.835 seconds (process running for 5.516)
+
+[app - 2026-12-27 13:35:48.364]
+【系统启动类】 系统启动成功
+
+[ - 2026-12-27 13:36:04.811]
+Initializing Spring DispatcherServlet 'dispatcherServlet'
+
+[ - 2026-12-27 13:36:04.811]
+Initializing Servlet 'dispatcherServlet'
+
+[ - 2026-12-27 13:36:04.814]
+Completed initialization in 1 ms
+
+[ - 2026-12-27 14:25:03.306]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 14:25:03.308]
+Commencing graceful shutdown. Waiting for active requests to complete
+
+[ - 2026-12-27 14:25:03.313]
+Graceful shutdown complete
+
+[ - 2026-12-27 14:25:03.315]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 14:25:03.316]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 14:25:03.316]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 14:25:03.316]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 14:25:03.325]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 14:25:03.326]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 14:25:03.326]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 14:25:03.327]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 14:25:03.330]
+HikariCP - Shutdown completed.
+
+[ - 2026-12-27 14:34:45.287]
+HV000001: Hibernate Validator 8.0.2.Final
+
+[ - 2026-12-27 14:34:45.361]
+Starting LeafApplication using Java 21.0.7 with PID 46680 (D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master\application\target\classes started by Redmi in D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master)
+
+[ - 2026-12-27 14:34:45.362]
+The following 1 profile is active: "dev"
+
+[ - 2026-12-27 14:34:46.166]
+Multiple Spring Data modules found, entering strict repository configuration mode
+
+[ - 2026-12-27 14:34:46.168]
+Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+
+[ - 2026-12-27 14:34:46.197]
+Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+
+[ - 2026-12-27 14:34:47.177]
+Tomcat initialized with port 8081 (http)
+
+[ - 2026-12-27 14:34:47.188]
+Initializing ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 14:34:47.189]
+Starting service [Tomcat]
+
+[ - 2026-12-27 14:34:47.189]
+Starting Servlet engine: [Apache Tomcat/10.1.42]
+
+[ - 2026-12-27 14:34:47.226]
+Initializing Spring embedded WebApplicationContext
+
+[ - 2026-12-27 14:34:47.226]
+Root WebApplicationContext: initialization completed in 1805 ms
+
+[ - 2026-12-27 14:34:47.341]
+Redisson 4.8.0
+
+[ - 2026-12-27 14:34:47.667]
+1 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 14:34:47.761]
+24 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 14:34:48.205]
+class leaf.system.biz.role.domain.po.SysRoleMenuPO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 14:34:48.232]
+class leaf.system.biz.user.domain.po.SysUserRolePO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 14:34:48.582]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 14:34:48.589]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 14:34:48.589]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 14:34:48.591]
+RAMJobStore initialized.
+
+[ - 2026-12-27 14:34:48.591]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 14:34:48.592]
+Quartz scheduler 'DefaultQuartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 14:34:48.592]
+Quartz scheduler version: 2.5.0
+
+[app - 2026-12-27 14:34:48.661]
+【系统配置-init】 主类检测：leaf.application.LeafApplication
+
+[ - 2026-12-27 14:34:48.663]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 14:34:48.711]
+HikariCP - Starting...
+
+[ - 2026-12-27 14:34:48.983]
+HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@5c13534a
+
+[ - 2026-12-27 14:34:48.984]
+HikariCP - Start completed.
+
+[app - 2026-12-27 14:34:49.046]
+【系统-定时任务-初始化】 初始化定时任务
+
+[ - 2026-12-27 14:34:49.126]
+Adding welcome page: URL [file:resources/index.html]
+
+[app - 2026-12-27 14:34:49.141]
+【web配置-跨源资源共享配置】系统未开启全局跨域
+
+[ - 2026-12-27 14:34:49.860]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 14:34:49.861]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 14:34:49.861]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 14:34:49.861]
+RAMJobStore initialized.
+
+[ - 2026-12-27 14:34:49.861]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 14:34:49.861]
+Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 14:34:49.861]
+Quartz scheduler version: 2.5.0
+
+[ - 2026-12-27 14:34:49.861]
+JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@2bb118ae
+
+[ - 2026-12-27 14:34:49.934]
+Starting ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 14:34:49.949]
+Tomcat started on port 8081 (http) with context path '/'
+
+[ - 2026-12-27 14:34:49.953]
+Starting Quartz Scheduler now
+
+[ - 2026-12-27 14:34:49.954]
+Scheduler quartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 14:34:49.962]
+Started LeafApplication in 5.103 seconds (process running for 5.826)
+
+[app - 2026-12-27 14:34:49.979]
+【系统启动类】 系统启动成功
+
+[ - 2026-12-27 14:35:34.612]
+Initializing Spring DispatcherServlet 'dispatcherServlet'
+
+[ - 2026-12-27 14:35:34.612]
+Initializing Servlet 'dispatcherServlet'
+
+[ - 2026-12-27 14:35:34.613]
+Completed initialization in 1 ms
+
+[ - 2026-12-27 14:38:14.536]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 14:38:14.538]
+Commencing graceful shutdown. Waiting for active requests to complete
+
+[ - 2026-12-27 14:38:14.545]
+Graceful shutdown complete
+
+[ - 2026-12-27 14:38:14.547]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 14:38:14.547]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 14:38:14.547]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 14:38:14.547]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 14:38:14.562]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 14:38:14.563]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 14:38:14.563]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 14:38:14.566]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 14:38:14.575]
+HikariCP - Shutdown completed.
+
+[ - 2026-12-27 14:38:19.403]
+HV000001: Hibernate Validator 8.0.2.Final
+
+[ - 2026-12-27 14:38:19.463]
+Starting LeafApplication using Java 21.0.7 with PID 40168 (D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master\application\target\classes started by Redmi in D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master)
+
+[ - 2026-12-27 14:38:19.464]
+The following 1 profile is active: "dev"
+
+[ - 2026-12-27 14:38:20.310]
+Multiple Spring Data modules found, entering strict repository configuration mode
+
+[ - 2026-12-27 14:38:20.314]
+Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+
+[ - 2026-12-27 14:38:20.342]
+Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+
+[ - 2026-12-27 14:38:21.520]
+Tomcat initialized with port 8081 (http)
+
+[ - 2026-12-27 14:38:21.545]
+Initializing ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 14:38:21.547]
+Starting service [Tomcat]
+
+[ - 2026-12-27 14:38:21.548]
+Starting Servlet engine: [Apache Tomcat/10.1.42]
+
+[ - 2026-12-27 14:38:21.620]
+Initializing Spring embedded WebApplicationContext
+
+[ - 2026-12-27 14:38:21.621]
+Root WebApplicationContext: initialization completed in 2110 ms
+
+[ - 2026-12-27 14:38:21.839]
+Redisson 4.8.0
+
+[ - 2026-12-27 14:38:22.382]
+1 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 14:38:22.483]
+24 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 14:38:23.224]
+class leaf.system.biz.role.domain.po.SysRoleMenuPO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 14:38:23.271]
+class leaf.system.biz.user.domain.po.SysUserRolePO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 14:38:23.903]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 14:38:23.919]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 14:38:23.919]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 14:38:23.921]
+RAMJobStore initialized.
+
+[ - 2026-12-27 14:38:23.921]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 14:38:23.922]
+Quartz scheduler 'DefaultQuartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 14:38:23.922]
+Quartz scheduler version: 2.5.0
+
+[app - 2026-12-27 14:38:24.042]
+【系统配置-init】 主类检测：leaf.application.LeafApplication
+
+[ - 2026-12-27 14:38:24.044]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 14:38:24.130]
+HikariCP - Starting...
+
+[ - 2026-12-27 14:38:24.557]
+HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@6520625f
+
+[ - 2026-12-27 14:38:24.560]
+HikariCP - Start completed.
+
+[app - 2026-12-27 14:38:24.654]
+【系统-定时任务-初始化】 初始化定时任务
+
+[ - 2026-12-27 14:38:24.748]
+Adding welcome page: URL [file:resources/index.html]
+
+[app - 2026-12-27 14:38:24.759]
+【web配置-跨源资源共享配置】系统未开启全局跨域
+
+[ - 2026-12-27 14:38:25.489]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 14:38:25.490]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 14:38:25.490]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 14:38:25.490]
+RAMJobStore initialized.
+
+[ - 2026-12-27 14:38:25.490]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 14:38:25.490]
+Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 14:38:25.490]
+Quartz scheduler version: 2.5.0
+
+[ - 2026-12-27 14:38:25.491]
+JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@5afaae7e
+
+[ - 2026-12-27 14:38:25.569]
+Starting ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 14:38:25.586]
+Tomcat started on port 8081 (http) with context path '/'
+
+[ - 2026-12-27 14:38:25.589]
+Starting Quartz Scheduler now
+
+[ - 2026-12-27 14:38:25.590]
+Scheduler quartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 14:38:25.597]
+Started LeafApplication in 6.668 seconds (process running for 7.503)
+
+[app - 2026-12-27 14:38:25.613]
+【系统启动类】 系统启动成功
+
+[ - 2026-12-27 14:39:10.502]
+Initializing Spring DispatcherServlet 'dispatcherServlet'
+
+[ - 2026-12-27 14:39:10.502]
+Initializing Servlet 'dispatcherServlet'
+
+[ - 2026-12-27 14:39:10.504]
+Completed initialization in 2 ms
+
+[ - 2026-12-27 14:43:22.813]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 14:43:22.814]
+Commencing graceful shutdown. Waiting for active requests to complete
+
+[ - 2026-12-27 14:43:22.820]
+Graceful shutdown complete
+
+[ - 2026-12-27 14:43:22.822]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 14:43:22.822]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 14:43:22.823]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 14:43:22.823]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 14:43:22.830]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 14:43:22.830]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 14:43:22.831]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 14:43:22.833]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 14:43:22.838]
+HikariCP - Shutdown completed.
+
+[ - 2026-12-27 14:49:37.525]
+HV000001: Hibernate Validator 8.0.2.Final
+
+[ - 2026-12-27 14:49:37.597]
+Starting LeafApplication using Java 21.0.7 with PID 42236 (D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master\application\target\classes started by Redmi in D:\MyFile\ProjectSourceCode\LiuYF-code\leaf-system-master)
+
+[ - 2026-12-27 14:49:37.598]
+The following 1 profile is active: "dev"
+
+[ - 2026-12-27 14:49:38.434]
+Multiple Spring Data modules found, entering strict repository configuration mode
+
+[ - 2026-12-27 14:49:38.437]
+Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+
+[ - 2026-12-27 14:49:38.463]
+Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+
+[ - 2026-12-27 14:49:39.454]
+Tomcat initialized with port 8081 (http)
+
+[ - 2026-12-27 14:49:39.464]
+Initializing ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 14:49:39.465]
+Starting service [Tomcat]
+
+[ - 2026-12-27 14:49:39.466]
+Starting Servlet engine: [Apache Tomcat/10.1.42]
+
+[ - 2026-12-27 14:49:39.504]
+Initializing Spring embedded WebApplicationContext
+
+[ - 2026-12-27 14:49:39.504]
+Root WebApplicationContext: initialization completed in 1851 ms
+
+[ - 2026-12-27 14:49:39.627]
+Redisson 4.8.0
+
+[ - 2026-12-27 14:49:39.952]
+1 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 14:49:40.020]
+24 connections initialized for localhost/127.0.0.1:6379
+
+[ - 2026-12-27 14:49:40.453]
+class leaf.system.biz.role.domain.po.SysRoleMenuPO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 14:49:40.479]
+class leaf.system.biz.user.domain.po.SysUserRolePO ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+
+[ - 2026-12-27 14:49:40.811]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 14:49:40.819]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 14:49:40.819]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 14:49:40.819]
+RAMJobStore initialized.
+
+[ - 2026-12-27 14:49:40.820]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 14:49:40.820]
+Quartz scheduler 'DefaultQuartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 14:49:40.820]
+Quartz scheduler version: 2.5.0
+
+[app - 2026-12-27 14:49:40.905]
+【系统配置-init】 主类检测：leaf.application.LeafApplication
+
+[ - 2026-12-27 14:49:40.906]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 14:49:40.958]
+HikariCP - Starting...
+
+[ - 2026-12-27 14:49:41.210]
+HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@71b32407
+
+[ - 2026-12-27 14:49:41.212]
+HikariCP - Start completed.
+
+[app - 2026-12-27 14:49:41.274]
+【系统-定时任务-初始化】 初始化定时任务
+
+[ - 2026-12-27 14:49:41.331]
+Adding welcome page: URL [file:resources/index.html]
+
+[app - 2026-12-27 14:49:41.339]
+【web配置-跨源资源共享配置】系统未开启全局跨域
+
+[ - 2026-12-27 14:49:41.760]
+Using default implementation for ThreadExecutor
+
+[ - 2026-12-27 14:49:41.761]
+Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+
+[ - 2026-12-27 14:49:41.761]
+Quartz Scheduler v2.5.0 created.
+
+[ - 2026-12-27 14:49:41.761]
+RAMJobStore initialized.
+
+[ - 2026-12-27 14:49:41.761]
+Scheduler meta-data: Quartz Scheduler (v2.5.0) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+
+[ - 2026-12-27 14:49:41.761]
+Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+
+[ - 2026-12-27 14:49:41.762]
+Quartz scheduler version: 2.5.0
+
+[ - 2026-12-27 14:49:41.762]
+JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@3f7f9d3f
+
+[ - 2026-12-27 14:49:41.808]
+Starting ProtocolHandler ["http-nio-8081"]
+
+[ - 2026-12-27 14:49:41.818]
+Tomcat started on port 8081 (http) with context path '/'
+
+[ - 2026-12-27 14:49:41.819]
+Starting Quartz Scheduler now
+
+[ - 2026-12-27 14:49:41.820]
+Scheduler quartzScheduler_$_NON_CLUSTERED started.
+
+[ - 2026-12-27 14:49:41.826]
+Started LeafApplication in 4.693 seconds (process running for 5.489)
+
+[app - 2026-12-27 14:49:41.837]
+【系统启动类】 系统启动成功
+
+[ - 2026-12-27 14:50:59.422]
+Initializing Spring DispatcherServlet 'dispatcherServlet'
+
+[ - 2026-12-27 14:50:59.422]
+Initializing Servlet 'dispatcherServlet'
+
+[ - 2026-12-27 14:50:59.426]
+Completed initialization in 4 ms
+
+[ - 2026-12-27 14:51:57.556]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 14:51:57.557]
+Commencing graceful shutdown. Waiting for active requests to complete
+
+[ - 2026-12-27 14:51:57.563]
+Graceful shutdown complete
+
+[ - 2026-12-27 14:51:57.564]
+Shutting down Quartz Scheduler
+
+[ - 2026-12-27 14:51:57.566]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 14:51:57.566]
+Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 14:51:57.566]
+Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 14:51:57.574]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+
+[ - 2026-12-27 14:51:57.574]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+
+[ - 2026-12-27 14:51:57.574]
+Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+
+[ - 2026-12-27 14:51:57.576]
+HikariCP - Shutdown initiated...
+
+[ - 2026-12-27 14:51:57.580]
+HikariCP - Shutdown completed.
+

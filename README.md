@@ -92,20 +92,11 @@ leaf-system-master/
 └── pom.xml                       # Maven 聚合工程
 ```
 
-各模块职责：
-
-| 模块 | 职责 |
-| --- | --- |
-| `application` | 提供 Spring Boot 启动类并负责最终可执行 JAR 打包 |
-| `leaf-system` | 提供全部系统业务接口、鉴权、数据访问、配置和通用组件 |
-| `leaf-model-ai` | 提供 `/ai`、`/v1/messages`、`/v1/chat/completions` 模拟接口 |
-| `leaf-document` | 预留文档模块，目前没有 Java 源码和业务实现 |
-
 ## 环境要求
 
 | 组件 | 要求 |
 | --- | --- |
-| JDK | JDK 21。项目中的 `leaf-document` 明确以 Java 21 编译，Spring Boot 3.5 本身要求至少 Java 17 |
+| JDK | JDK 21。 |
 | Maven | Maven 3.9+，项目未包含 Maven Wrapper，需要预先安装 |
 | MySQL | MySQL 8.x，初始化脚本使用 `utf8mb4_0900_ai_ci` 排序规则 |
 | Redis | Redis，用于登录会话、权限缓存、验证码和部分业务缓存 |
@@ -217,74 +208,6 @@ public void addViewControllers(ViewControllerRegistry registry) {
 | `/backend`    | forward → `/index.html` | 匹配无尾斜杠的根路由         |
 | `/backend/**` | forward → `/index.html` | 匹配所有子路由，覆盖刷新场景 |
 | `/index`      | forward → `/index.html` | 兼容显式访问入口页           |
-
-## 接口约定
-
-系统业务接口统一位于 `/system/api/ls/**`，返回 `ApiResponse`：
-
-```json
-{
-  "success": true,
-  "data": {},
-  "msg": null,
-  "count": null,
-  "code": null,
-  "expand": null,
-  "timestamp": null
-}
-```
-
-其中 `success` 表示业务是否成功，`msg` 为提示信息，`data` 为业务数据，`count` 常用于分页总数，`code`、`expand`、`timestamp` 为扩展字段。接口通常遵循 GET 查询、POST 修改的约定。
-
-主要接口模块：
-
-| 模块 | 基础路径（前缀 `/system/api/ls`） | 说明 |
-| --- | --- | --- |
-| 认证 | `/auth` | 验证码、登录、退出、当前用户 |
-| 用户 | `/user` | 用户 CRUD、分页、禁用、重置密码、个人资料与头像 |
-| 用户角色 | `/userRole` | 批量分配和移除用户角色 |
-| 角色 | `/role` | 角色 CRUD 与分页 |
-| 角色菜单 | `/roleMenu` | 权限标识、角色菜单查询与保存 |
-| 菜单 | `/menu` | 菜单 CRUD、树、显隐、排序 |
-| 部门 | `/dept` | 部门 CRUD 与部门树 |
-| 岗位 | `/post` | 岗位 CRUD、列表与排序 |
-| 系统配置 | `/config` | 配置 CRUD、配置 Map 与保存 |
-| 数据字典 | `/dataDict`、`/dataDictItem` | 字典及字典项维护、按编码读取字典 |
-| 系统消息 | `/message` | 消息发布、我的消息、已读与未读状态 |
-| 定时任务 | `/timedTask`、`/timedTaskLog` | 任务管理、立即执行、启停与执行日志 |
-| 代码生成 | `/codeGeneration` | 表结构读取、配置维护、生成与下载 |
-| 服务器监控 | `/server` | 服务器、CPU、内存信息 |
-| Redis 监控 | `/cache/redis` | Redis 运行信息 |
-| 日志管理 | `/log` | 日志查询、删除、重命名 |
-| 更新日志 | `/updateLog` | 更新记录 CRUD |
-| 开发文档 | `/devDoc` | 数据库元信息 |
-| 公共接口 | `/common` | 文件上传 |
-
-`/api/**` 下另有 `TestController` 提供的验签、锁、树转换等测试接口，不建议将它们作为正式业务接口使用。
-
-## 数据库说明
-
-初始化脚本包含 17 张系统表：
-
-| 领域 | 表 |
-| --- | --- |
-| 用户与权限 | `sys_user`、`sys_role`、`sys_menu`、`sys_dept`、`sys_post`、`sys_user_role`、`sys_role_menu` |
-| 配置与字典 | `sys_config`、`sys_data_config`、`sys_data_dict`、`sys_data_dict_item` |
-| 消息 | `sys_message`、`sys_message_range`、`sys_message_user` |
-| 任务与版本 | `sys_timed_task`、`sys_timed_task_log`、`sys_update_log` |
-
-表名使用 `sys_` 前缀，业务表普遍包含 `ls_create_time`、`ls_create_by`、`ls_update_time`、`ls_update_by`、`ls_deleted`、`ls_version` 等审计字段。数据库索引命名约定见 `doc/规范.md`。
-
-## 开发约定
-
-- 业务代码按 `biz/<业务域>/{controller,service,mapper,domain/{dto,vo,po}}` 分层。
-- Controller 统一返回 `ApiResponse`，异常由 `GlobalExceptionConfig` 处理。
-- 数据访问优先使用 MyBatis-Plus；复杂 SQL 写在 `leaf-system/src/main/resources/mapper/**/*.xml`。
-- 需要登录和权限的接口必须添加 `@LoginToken`，并按菜单中的权限标识填写 `permissionKey`。
-- 并发敏感业务可使用 `@DistributedLock`，切面 `DistributedLockAOP` 通过 Redisson 实现分布式锁。
-- 部门、岗位、菜单、系统消息、定时任务等部分业务已使用分布式锁或缓存；新增同类逻辑时应优先复用现有组件。
-- 代码生成模板位于 `leaf-system/src/main/resources/ls/codetemplate/backend` 和 `frontend`，模板引擎为 Pebble，生成配置保存在数据库配置中。
-- `leaf-system/pom.xml` 默认设置 `skipTests=true`。需要运行模块测试时应显式传入 `-DskipTests=false`，并准备测试所需的外部环境。
 
 ## 部署说明
 

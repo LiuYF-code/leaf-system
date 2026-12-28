@@ -1,10 +1,9 @@
 /target/
 
 /.idea/
-/resources/log/
-/resources/upload/
 
 /**/target/
 /**/test/
 
 /application-prod.yml
+/application-1.0.jar
