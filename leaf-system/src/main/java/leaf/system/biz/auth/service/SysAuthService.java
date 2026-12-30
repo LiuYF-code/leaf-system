@@ -90,6 +90,10 @@ public class SysAuthService {
             return ApiResponse.error("账号或密码不能为空");
         }
 
+        if (dto.getPassword() != null) {
+            dto.setPassword(CryptoUtil.RSA.decrypt(dto.getPassword()));
+        }
+
         // 开启验证码校验
         if(CommonEnum.YesNo.YES.eq(configService.getConfig(SysConfigKeyConstant.LS_ENABLE_BACKEND_LOGIN_VALID))) {
             int result = this.checkValidateCode(dto.getValidateParam(), dto.getCaptcha());
@@ -255,7 +259,7 @@ public class SysAuthService {
         }
 
         Map<String, String> result = new HashMap<>();
-        result.put("validateParam", CryptoUtil.AES.encrypt(validateParam));
+        result.put("validateParam", CryptoUtil.AES.encryptCBC(validateParam));
         result.put("img", base64Code);
         return ApiResponse.success(result);
     }
@@ -268,7 +272,7 @@ public class SysAuthService {
      * @return 1:验证成功 2:验证失败 3:验证超时
      */
     public int checkValidateCode(String validParam, String text) {
-        validParam = CryptoUtil.AES.decrypt(validParam);
+        validParam = CryptoUtil.AES.decryptCBC(validParam);
 
         if (validParam == null || validParam.isEmpty() || text == null || text.isEmpty()) {
             return 2;

@@ -147,7 +147,7 @@ public class SysUserManager {
                         userInfo
                 )
         );
-        return CryptoUtil.AES.encrypt(tokenJson);
+        return CryptoUtil.AES.encryptCBC(tokenJson);
     }
 
     /**
@@ -157,7 +157,7 @@ public class SysUserManager {
      * @return Token
      */
     public static Token parseToken(String token) {
-        String decrypt = CryptoUtil.AES.decrypt(token);
+        String decrypt = CryptoUtil.AES.decryptCBC(token);
 
         if (decrypt == null) {
             return null;

@@ -75,29 +75,31 @@
             @rowClick="handleRowClick"
         >
             <template #action="{ record }">
-                <a-button
-                    v-permission.disable="''"
-                    type="link"
-                    size="small"
-                    title="查看"
-                    @click="handleEdit('view', record.id)"
-                ><EyeOutlined /></a-button>
-                <a-button
-                    v-permission.disable="''"
-                    type="link"
-                    size="small"
-                    title="编辑"
-                    @click="handleEdit('update', record.id)"
-                ><EditOutlined /></a-button>
-                <a-popconfirm title="确定删除该项？" @confirm="handleDelete(record.id)" @cancel="" ok-text="确定" cancel-text="取消">
+                <LSActionCell>
                     <a-button
                         v-permission.disable="''"
                         type="link"
                         size="small"
-                        title="删除"
-                        danger
-                    ><DeleteOutlined /></a-button>
-                </a-popconfirm>
+                        title="查看"
+                        @click="handleEdit('view', record.id)"
+                    ><EyeOutlined /></a-button>
+                    <a-button
+                        v-permission.disable="''"
+                        type="link"
+                        size="small"
+                        title="编辑"
+                        @click="handleEdit('update', record.id)"
+                    ><EditOutlined /></a-button>
+                    <a-popconfirm title="确定删除该项？" @confirm="handleDelete(record.id)" @cancel="" ok-text="确定" cancel-text="取消">
+                        <a-button
+                            v-permission.disable="''"
+                            type="link"
+                            size="small"
+                            title="删除"
+                            danger
+                        ><DeleteOutlined /></a-button>
+                    </a-popconfirm>
+                </LSActionCell>
             </template>
 {% for item in columnInfoList %}
 {% if item.controlType == 6 %}
@@ -136,6 +138,7 @@ import { getPage, del } from '@{$ apiPath $}{$ className $}'
 
 // 组件
 import { AntdIcon, AntdTable, LSTableOperator } from '@/components/_ls/ls-components'
+import LSActionCell from '@/components/_ls/antd/LSActionCell.vue'
 import Edit from './components/Edit.vue'
 
 // 路由

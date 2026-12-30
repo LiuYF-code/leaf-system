@@ -1,12 +1,17 @@
 package leaf.system.util;
 
+import leaf.system.core.SysLog;
 import leaf.system.model.SecurityProperties;
 
 import javax.crypto.Cipher;
+import javax.crypto.spec.IvParameterSpec;
+import javax.crypto.spec.OAEPParameterSpec;
+import javax.crypto.spec.PSource;
 import javax.crypto.spec.SecretKeySpec;
 import java.math.BigInteger;
 import java.nio.charset.StandardCharsets;
 import java.security.*;
+import java.security.spec.MGF1ParameterSpec;
 import java.security.spec.PKCS8EncodedKeySpec;
 import java.security.spec.X509EncodedKeySpec;
 import java.util.Base64;
@@ -49,7 +54,7 @@ public class CryptoUtil {
         }
 
         /**
-         * AES 加密
+         * AES 加密(默认 ECB, 速度快但安全性低)
          *
          * @param str 需要加密的字符串
          * @return 加密后的字符串
@@ -73,7 +78,7 @@ public class CryptoUtil {
         }
 
         /**
-         * AES 解密
+         * AES 解密(默认 ECB, 速度快但安全性低)
          *
          * @param str 需要解密的字符串
          * @return 解密后的明文
@@ -91,6 +96,100 @@ public class CryptoUtil {
                 byte[] bytes = Base64.getDecoder().decode(str);
                 byte[] decryptedBytes = cipher.doFinal(bytes);
                 return new String(decryptedBytes, StandardCharsets.UTF_8);
+            } catch (Exception e) {
+                return null;
+            }
+        }
+
+        /**
+         * AES 加密(CBC, 安全性高但速度较慢, 随机 IV, 输出 Base64(IV + 密文))
+         *
+         * @param str 明文
+         * @return Base64 编码的 IV+密文，失败返回 null
+         */
+        public static String encryptCBC(String str) {
+            try {
+                byte[] iv = new byte[16];
+                new SecureRandom().nextBytes(iv);
+                Cipher cipher = Cipher.getInstance("AES/CBC/PKCS5Padding");
+                SecretKeySpec sks = new SecretKeySpec(getKey().getBytes(StandardCharsets.UTF_8), "AES");
+                cipher.init(Cipher.ENCRYPT_MODE, sks, new IvParameterSpec(iv));
+                byte[] cipherBytes = cipher.doFinal(str.getBytes(StandardCharsets.UTF_8));
+
+                // IV + 密文 拼成一个数组
+                byte[] combined = new byte[iv.length + cipherBytes.length];
+                System.arraycopy(iv, 0, combined, 0, iv.length);
+                System.arraycopy(cipherBytes, 0, combined, iv.length, cipherBytes.length);
+                return Base64.getEncoder().encodeToString(combined);
+            } catch (Exception e) {
+                return null;
+            }
+        }
+
+        /**
+         * AES 解密(CBC, 安全性高但速度较慢, 随机 IV, 输入 Base64(IV + 密文))
+         *
+         * @param str Base64 编码的 IV+密文
+         * @return 明文，失败返回 null
+         */
+        public static String decryptCBC(String str) {
+            if (str == null) {
+                return null;
+            }
+            try {
+                byte[] combined = Base64.getDecoder().decode(str);
+                if (combined.length < 16) {
+                    return null; // 至少要有 IV
+                }
+
+                byte[] iv = new byte[16];
+                System.arraycopy(combined, 0, iv, 0, 16);
+                byte[] cipherBytes = new byte[combined.length - 16];
+                System.arraycopy(combined, 16, cipherBytes, 0, cipherBytes.length);
+                Cipher cipher = Cipher.getInstance("AES/CBC/PKCS5Padding");
+                SecretKeySpec sks = new SecretKeySpec(getKey().getBytes(StandardCharsets.UTF_8), "AES");
+                cipher.init(Cipher.DECRYPT_MODE, sks, new IvParameterSpec(iv));
+                byte[] plainBytes = cipher.doFinal(cipherBytes);
+                return new String(plainBytes, StandardCharsets.UTF_8);
+            } catch (Exception e) {
+                return null;
+            }
+        }
+
+        /**
+         * AES 加密(CBC, 安全性高但速度较慢, 指定iv)
+         *
+         * @param str 需要加密的字符串
+         * @param iv iv
+         * @return 加密后的字符串
+         */
+        public static String encryptCBC(String str, String iv) {
+            try {
+                Cipher cipher = Cipher.getInstance("AES/CBC/PKCS5Padding");
+                SecretKeySpec sks = new SecretKeySpec(getKey().getBytes(StandardCharsets.UTF_8), "AES");
+                cipher.init(Cipher.ENCRYPT_MODE, sks, new IvParameterSpec(iv.getBytes(StandardCharsets.UTF_8)));
+                byte[] bytes = cipher.doFinal(str.getBytes(StandardCharsets.UTF_8));
+                return Base64.getEncoder().encodeToString(bytes);
+            } catch (Exception e) {
+                return null;
+            }
+        }
+
+        /**
+         * AES 解密(CBC, 安全性高但速度较慢， 指定iv)
+         *
+         * @param str 需要解密的字符串
+         * @param iv iv
+         * @return 解密后的明文
+         */
+        public static String decryptCBC(String str, String iv) {
+            if (str == null) return null;
+            try {
+                Cipher cipher = Cipher.getInstance("AES/CBC/PKCS5Padding");
+                SecretKeySpec sks = new SecretKeySpec(getKey().getBytes(StandardCharsets.UTF_8), "AES");
+                cipher.init(Cipher.DECRYPT_MODE, sks, new IvParameterSpec(iv.getBytes(StandardCharsets.UTF_8)));
+                byte[] bytes = Base64.getDecoder().decode(str);
+                return new String(cipher.doFinal(bytes), StandardCharsets.UTF_8);
             } catch (Exception e) {
                 return null;
             }
@@ -129,6 +228,7 @@ public class CryptoUtil {
                 throw new RuntimeException("RSA 加密失败", e);
             }
         }
+
         /**
          * RSA解密
          *
@@ -267,8 +367,15 @@ public class CryptoUtil {
          * @throws Exception 转换发生异常
          */
         private static byte[] encrypt(String plaintext, PublicKey publicKey) throws Exception {
-            Cipher cipher = Cipher.getInstance("RSA/ECB/PKCS1Padding");
-            cipher.init(Cipher.ENCRYPT_MODE, publicKey);
+//            Cipher cipher = Cipher.getInstance("RSA/ECB/PKCS1Padding");
+            Cipher cipher = Cipher.getInstance("RSA/ECB/OAEPPadding");
+            OAEPParameterSpec oaepParams = new OAEPParameterSpec(
+                    "SHA-256",
+                    "MGF1",
+                    MGF1ParameterSpec.SHA256,
+                    PSource.PSpecified.DEFAULT
+            );
+            cipher.init(Cipher.ENCRYPT_MODE, publicKey, oaepParams);
             return cipher.doFinal(plaintext.getBytes(StandardCharsets.UTF_8));
         }
 
@@ -281,8 +388,15 @@ public class CryptoUtil {
          * @throws Exception 转换发生异常
          */
         private static byte[] decrypt(byte[] ciphertext, PrivateKey privateKey) throws Exception {
-            Cipher cipher = Cipher.getInstance("RSA/ECB/PKCS1Padding");
-            cipher.init(Cipher.DECRYPT_MODE, privateKey);
+//            Cipher cipher = Cipher.getInstance("RSA/ECB/PKCS1Padding");
+            Cipher cipher = Cipher.getInstance("RSA/ECB/OAEPPadding");
+            OAEPParameterSpec oaepParams = new OAEPParameterSpec(
+                    "SHA-256",
+                    "MGF1",
+                    MGF1ParameterSpec.SHA256,
+                    PSource.PSpecified.DEFAULT
+            );
+            cipher.init(Cipher.DECRYPT_MODE, privateKey, oaepParams);
             return cipher.doFinal(ciphertext);
         }
 
